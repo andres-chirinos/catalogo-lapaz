@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c120-actividades-de-terapias-1-de-autoayuda-para-vivir-mejor",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1675,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 30
+      },
+      "target_ref": "nodes/c120-actividades-de-terapias-1-de-autoayuda-para-vivir-mejor/data.csv",
+      "target_sha256": "7bdd6e0b0fa9b465d51d6642f9bcffaf0c1221ba9f945e15f78db18be9978cbd"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

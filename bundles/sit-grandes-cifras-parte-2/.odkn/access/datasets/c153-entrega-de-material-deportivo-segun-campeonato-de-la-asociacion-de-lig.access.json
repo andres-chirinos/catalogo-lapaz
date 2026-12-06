@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig/data.csv",
+      "contract_ref": "nodes/c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-153",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/153",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/153",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

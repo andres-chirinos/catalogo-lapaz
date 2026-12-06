@@ -1,0 +1,35 @@
+name: c208-servicio-prestado-y-numero-de-muestras-procesadas-por-macrodistrito
+title: SERVICIO PRESTADO Y NÚMERO DE MUESTRAS PROCESADAS POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SERVICIO PRESTADO Y NÚMERO DE
+  MUESTRAS PROCESADAS POR MACRODISTRITO, 2015 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Resiliencia y Gestión de Vulnerabilidades - Laboratorio
+  de Suelos y Materiales.'
+resources:
+- name: c208-servicio-prestado-y-numero-de-muestras-procesadas-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: SUBALCALDÍA
+      type: string
+    - name: Nº DE SERVICIOS
+      type: string
+    - name: MUESTRAS SUELOS
+      type: string
+    - name: MUESTRAS ROCAS
+      type: string
+    - name: MUESTRAS AGREGADOS
+      type: string
+    - name: MUESTRAS HORMIGONES
+      type: string
+    - name: MUESTRAS ASFALTOS
+      type: string
+    - name: MUESTRAS MATERIALES
+      type: string
+    - name: MUESTRAS AGUAS
+      type: string
+    - name: Nº MUESTRAS TOTAL
+      type: string

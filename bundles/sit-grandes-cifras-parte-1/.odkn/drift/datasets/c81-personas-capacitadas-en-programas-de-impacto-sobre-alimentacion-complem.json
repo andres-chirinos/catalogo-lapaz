@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c81-personas-capacitadas-en-programas-de-impacto-sobre-alimentacion-complem",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2509,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/c81-personas-capacitadas-en-programas-de-impacto-sobre-alimentacion-complem/data.csv",
+      "target_sha256": "4d2b17e1e17269c2f197192b08541b072921253a49fe13d309a7696ab7106dbf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

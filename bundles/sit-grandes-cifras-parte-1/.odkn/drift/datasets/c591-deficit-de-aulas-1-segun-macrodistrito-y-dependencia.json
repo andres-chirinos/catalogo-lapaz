@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c591-deficit-de-aulas-1-segun-macrodistrito-y-dependencia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2666,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 98
+      },
+      "target_ref": "nodes/c591-deficit-de-aulas-1-segun-macrodistrito-y-dependencia/data.csv",
+      "target_sha256": "d2ad2389288f57aec9874daa5fa455d49575b1500c74707fe31613ee1a41f788"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

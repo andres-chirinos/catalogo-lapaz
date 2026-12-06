@@ -1,0 +1,21 @@
+name: c484-campanas-para-el-cuidado-del-medio-ambiente-llevadas-a-cabo-por-el-vol
+title: CAMPAÑAS PARA EL CUIDADO DEL MEDIO AMBIENTE LLEVADAS A CABO POR EL VOLUNTARIADO
+  AMBIENTAL MUNICIPAL SEGÚN TIPO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CAMPAÑAS PARA EL CUIDADO DEL
+  MEDIO AMBIENTE LLEVADAS A CABO POR EL VOLUNTARIADO AMBIENTAL MUNICIPAL SEGÚN TIPO,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c484-campanas-para-el-cuidado-del-medio-ambiente-llevadas-a-cabo-por-el-vol
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CAMPAÑA
+      type: string
+    - name: valor
+      type: string

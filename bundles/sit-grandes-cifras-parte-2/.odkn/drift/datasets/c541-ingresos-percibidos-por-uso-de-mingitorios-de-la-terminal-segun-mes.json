@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c541-ingresos-percibidos-por-uso-de-mingitorios-de-la-terminal-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11359,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 384
+      },
+      "target_ref": "nodes/c541-ingresos-percibidos-por-uso-de-mingitorios-de-la-terminal-segun-mes/data.csv",
+      "target_sha256": "fe42a6589378a6ebef1799ca2e53a2720ccad9895d2748cd0c0ead4e176d494b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c463-acciones-ejecutadas-en-el-programa-de-zonas-seguras",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 50754,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c463-acciones-ejecutadas-en-el-programa-de-zonas-seguras/data.csv",
+      "target_sha256": "ed3e26b3f2865a9cbfeaaebda9d70d7a19534caa4c848f0c5c96f2ab64552147"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

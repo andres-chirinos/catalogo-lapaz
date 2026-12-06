@@ -1,0 +1,21 @@
+name: c103-casos-atendidos-por-el-programa-brazo-social-segun-tipo-de-ayuda
+title: CASOS ATENDIDOS POR EL PROGRAMA BRAZO SOCIAL SEGÚN TIPO DE AYUDA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS ATENDIDOS POR EL PROGRAMA
+  BRAZO SOCIAL SEGÚN TIPO DE AYUDA 2011 - 2021 (p). Unidad: (En número de casos atendidos).
+  Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social
+  Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c103-casos-atendidos-por-el-programa-brazo-social-segun-tipo-de-ayuda
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

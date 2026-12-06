@@ -1,0 +1,21 @@
+name: c307-inversion-programada-y-ejecutada-en-alquiler-de-maquinaria
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN ALQUILER DE MAQUINARIA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN ALQUILER DE MAQUINARIA, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c307-inversion-programada-y-ejecutada-en-alquiler-de-maquinaria
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

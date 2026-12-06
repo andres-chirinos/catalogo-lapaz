@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c94-principales-actividades-realizadas-por-ninas-ninos-y-adolescentes-traba",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 55745,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 1305
+      },
+      "target_ref": "nodes/c94-principales-actividades-realizadas-por-ninas-ninos-y-adolescentes-traba/data.csv",
+      "target_sha256": "bc49313ef1e3299603e85ab352e0da949a2d9bd52bfdc1f7958f411ff0a11fab"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

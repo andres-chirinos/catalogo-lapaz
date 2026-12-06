@@ -1,0 +1,22 @@
+name: c148-escuelas-deportivas-segun-disciplina
+title: ESCUELAS DEPORTIVAS SEGÚN DISCIPLINA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESCUELAS DEPORTIVAS POR GESTIÓN
+  SEGÚN DISCIPLINA, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c148-escuelas-deportivas-segun-disciplina
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: DISCIPLINAS
+      type: string
+    - name: Nº DE ESCUELAS
+      type: string
+    - name: Nº DE ALUMNOS
+      type: string

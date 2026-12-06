@@ -1,0 +1,20 @@
+name: c565-volumen-de-cemento-asfaltico-adquirido-por-emavias
+title: VOLUMEN DE CEMENTO ASFÁLTICO ADQUIRIDO POR EMAVIAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VOLUMEN DE CEMENTO ASFÁLTICO
+  ADQUIRIDO POR EMAVÍAS, 2006 - 2021 (p). Unidad: (En toneladas y en bolivianos).
+  Fuente: Empresa Municipal de Asfaltos y Vías.'
+resources:
+- name: c565-volumen-de-cemento-asfaltico-adquirido-por-emavias
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

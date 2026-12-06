@@ -1,0 +1,24 @@
+name: c401-plataforma-de-empleabilidad-atenciones-del-centro-de-jovenes-y-empleo
+title: PLATAFORMA DE EMPLEABILIDAD - ATENCIONES DEL "CENTRO DE JÓVENES Y EMPLEO DE
+  LA PAZ" POR ÁREA DE SERVICIO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PLATAFORMA DE EMPLEABILIDAD -
+  ATENCIONES DEL "CENTRO DE JÓVENES Y EMPLEO DE LA PAZ" POR ÁREA DE SERVICIO, 2011
+  - 2021 (p). Unidad: (En número). Fuente: Secretaría Ejecutiva Municipal - Dirección
+  de Actividades Económicas, Promoción de Inversiones y Turismo.'
+resources:
+- name: c401-plataforma-de-empleabilidad-atenciones-del-centro-de-jovenes-y-empleo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: SERVICIOS
+      type: string
+    - name: EMPLEABILIDAD
+      type: string
+    - name: ORIENTACIÓN VOCACIONAL Y GÉNERO
+      type: string
+    - name: EMPRENDIMIENTO Y LIDERAZGO
+      type: string

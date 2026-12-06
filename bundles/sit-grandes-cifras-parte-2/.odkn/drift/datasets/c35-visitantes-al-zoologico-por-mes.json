@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c35-visitantes-al-zoologico-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3495,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c35-visitantes-al-zoologico-por-mes/data.csv",
+      "target_sha256": "cdfb22f7869dfa8d91a9cc0eced98265f0baf0fc9073fad4765c2eba60894a7f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

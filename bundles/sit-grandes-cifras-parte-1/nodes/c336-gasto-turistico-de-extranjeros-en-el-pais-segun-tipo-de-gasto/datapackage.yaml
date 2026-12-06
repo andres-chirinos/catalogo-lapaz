@@ -1,0 +1,20 @@
+name: c336-gasto-turistico-de-extranjeros-en-el-pais-segun-tipo-de-gasto
+title: GASTO TURÍSTICO DE EXTRANJEROS EN EL PAÍS SEGÚN TIPO DE GASTO
+description: 'BOLIVIA: GASTO TURÍSTICO DE EXTRANJEROS EN EL PAÍS SEGÚN TIPO DE GASTO
+  2010 - 2021 (p). Unidad: (En millones de dólares estadounidenses). Fuente: Instituto
+  Nacional de Estadística - Viceministerio de Turismo - Políticas y Estrategias Turísticas.'
+resources:
+- name: c336-gasto-turistico-de-extranjeros-en-el-pais-segun-tipo-de-gasto
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE GASTO
+      type: string
+    - name: valor
+      type: string

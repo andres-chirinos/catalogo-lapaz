@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c191-puentes-vehiculares-refaccionados-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2316,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c191-puentes-vehiculares-refaccionados-segun-macrodistrito/data.csv",
+      "target_sha256": "37eea6bae51a3a75ee1de51fbc0702e93a39eba27f358c5a3be9b8a270221b84"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,24 @@
+name: c156-entrevistas-realizadas-y-deportistas-becados-dentro-el-programa-centro
+title: ENTREVISTAS REALIZADAS Y DEPORTISTAS BECADOS DENTRO EL PROGRAMA CENTRO DE ALTO
+  RENDIMIENTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE ENTREVISTAS REALIZADAS
+  Y DEPORTISTAS BECADOS DENTRO EL PROGRAMA CENTRO DE ALTO RENDIMIENTO, 2017 - 2021
+  (p). Unidad: (En número de entrevistas y becados). Fuente: Secretaría Municipal
+  de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c156-entrevistas-realizadas-y-deportistas-becados-dentro-el-programa-centro
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c413-recaudaciones-segun-espacios-escenicos-municipales-teatros-municipales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2982,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c413-recaudaciones-segun-espacios-escenicos-municipales-teatros-municipales/data.csv",
+      "target_sha256": "1b4a9704153775e94d892a53433346ab207dd43677fbbb60ed08e7baa7f795c6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

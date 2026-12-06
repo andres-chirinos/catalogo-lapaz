@@ -1,0 +1,29 @@
+name: c478-rutas-de-transporte-publico-por-modalidad-segun-macrodistrito
+title: RUTAS DE TRANSPORTE PÚBLICO POR MODALIDAD SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RUTAS DE TRANSPORTE PÚBLICO POR
+  MODALIDAD SEGÚN MACRODISTRITO, 2021 (p). Unidad: (En número de rutas). Fuente: Secretaría
+  Municipal de Movilidad y Seguridad Ciudadana - Dirección de Planificación y Regulación
+  de la Movilidad.'
+resources:
+- name: c478-rutas-de-transporte-publico-por-modalidad-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: BUS
+      type: string
+    - name: MICRO
+      type: string
+    - name: MINIBÚS
+      type: string
+    - name: CARRY
+      type: string
+    - name: TRUFI
+      type: string
+    - name: TOTAL
+      type: string

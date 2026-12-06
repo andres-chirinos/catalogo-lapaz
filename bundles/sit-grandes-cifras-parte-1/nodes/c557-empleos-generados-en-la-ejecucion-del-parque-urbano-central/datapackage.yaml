@@ -1,0 +1,20 @@
+name: c557-empleos-generados-en-la-ejecucion-del-parque-urbano-central
+title: EMPLEOS GENERADOS EN LA EJECUCIÓN DEL PARQUE URBANO CENTRAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EMPLEOS GENERADOS EN LA EJECUCIÓN
+  DEL PARQUE URBANO CENTRAL, 2010 - 2021 (p). Unidad: (En número). Fuente: Empresa
+  Municipal de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c557-empleos-generados-en-la-ejecucion-del-parque-urbano-central
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c422-intervencion-en-bienes-muebles-e-inmuebles-por-la-escuela-taller-la-pa
+title: INTERVENCIÓN EN BIENES MUEBLES E INMUEBLES POR LA ESCUELA TALLER LA PAZ
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INTERVENCIÓN EN BIENES MUEBLES
+  E INMUEBLES POR LA ESCUELA TALLER LA PAZ, 2010 - 2021 (p). Unidad: (En número de
+  intervenciones). Fuente: Secretaría Municipal de Culturas - Dirección de Formación
+  Cultural y Fomento a la Ciudadanía.'
+resources:
+- name: c422-intervencion-en-bienes-muebles-e-inmuebles-por-la-escuela-taller-la-pa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INTERVENCIONES
+      type: string
+    - name: valor
+      type: string

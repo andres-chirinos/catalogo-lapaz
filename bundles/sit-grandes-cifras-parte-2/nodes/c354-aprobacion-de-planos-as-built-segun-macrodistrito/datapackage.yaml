@@ -1,0 +1,20 @@
+name: c354-aprobacion-de-planos-as-built-segun-macrodistrito
+title: APROBACIÓN DE PLANOS AS BUILT SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: APROBACIÓN DE PLANOS AS BUILT
+  SEGÚN MACRODISTRITO, 2013 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Desarrollo y Administración Territorial.'
+resources:
+- name: c354-aprobacion-de-planos-as-built-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

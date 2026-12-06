@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c26-reporte-de-cobertura-de-medios-de-comunicacion-al-gamlp-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 854,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c26-reporte-de-cobertura-de-medios-de-comunicacion-al-gamlp-por-mes/data.csv",
+      "target_sha256": "a054f835f70e5b3c41b9187b42562398893c04012db283ac7653392c6cb4a9b0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

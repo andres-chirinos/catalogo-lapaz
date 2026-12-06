@@ -1,0 +1,20 @@
+name: c51-puntos-de-cableado-de-red-vigentes-segun-infraestructura-municipal
+title: PUNTOS DE CABLEADO DE RED VIGENTES SEGÚN INFRAESTRUCTURA MUNICIPAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PUNTOS DE CABLEADO DE RED VIGENTES
+  SEGÚN INFRAESTRUCTURA MUNICIPAL, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Ejecutiva Municipal de Gestión Eficiente - Dirección de Tecnologías.'
+resources:
+- name: c51-puntos-de-cableado-de-red-vigentes-segun-infraestructura-municipal
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: LUGAR
+      type: string
+    - name: valor
+      type: string

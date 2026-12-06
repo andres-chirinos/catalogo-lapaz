@@ -1,0 +1,23 @@
+name: c376-vendedores-en-mercados-por-rubro-de-venta-segun-macrodistrito-y-distri
+title: VENDEDORES EN MERCADOS POR RUBRO DE VENTA SEGÚN MACRODISTRITO Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VENDEDORES EN MERCADOS POR RUBRO
+  DE VENTA SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p). Unidad: (En número de
+  vendedores). Fuente: Secretaría Municipal de Desarrollo Económico - Dirección de
+  Actividades Económicas y Mercados.'
+resources:
+- name: c376-vendedores-en-mercados-por-rubro-de-venta-segun-macrodistrito-y-distri
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

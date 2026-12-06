@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c348-certificaciones-catastrales-emitidas-1-segun-distrito-catastral",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13791,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 672
+      },
+      "target_ref": "nodes/c348-certificaciones-catastrales-emitidas-1-segun-distrito-catastral/data.csv",
+      "target_sha256": "8c816a993ef9b99dc42d630bb0d35051ab057c879364c6150801ff3ecf108b6d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

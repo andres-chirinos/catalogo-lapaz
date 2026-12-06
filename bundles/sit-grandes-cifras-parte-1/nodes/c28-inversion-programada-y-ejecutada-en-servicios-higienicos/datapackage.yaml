@@ -1,0 +1,21 @@
+name: c28-inversion-programada-y-ejecutada-en-servicios-higienicos
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN SERVICIOS HIGIÉNICOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN SERVICIOS HIGIÉNICOS, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Ejecutiva Municipal - Dirección de Actividades Económicas, Promoción de Inversiones
+  y Turismo.'
+resources:
+- name: c28-inversion-programada-y-ejecutada-en-servicios-higienicos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INVERSIÓN
+      type: string
+    - name: valor
+      type: string

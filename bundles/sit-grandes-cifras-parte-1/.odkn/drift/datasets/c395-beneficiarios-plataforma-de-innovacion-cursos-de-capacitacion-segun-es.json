@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c395-beneficiarios-plataforma-de-innovacion-cursos-de-capacitacion-segun-es",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3057,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c395-beneficiarios-plataforma-de-innovacion-cursos-de-capacitacion-segun-es/data.csv",
+      "target_sha256": "85f073b313b4a7315cace7fda9ef52e6d38c7ec7613ec71c2b14580b2ae7593d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

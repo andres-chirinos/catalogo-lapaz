@@ -1,0 +1,23 @@
+name: c458-estado-de-las-estaciones-integrales-y-modulos-policiales-segun-macrodi
+title: ESTADO DE LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESTADO DE LAS ESTACIONES INTEGRALES
+  Y MÓDULOS POLICIALES SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de
+  instalaciones policiales). Fuente: Secretaría Municipal de Movilidad y Seguridad
+  Ciudadana - Dirección de Seguridad Ciudadana - Unidad de Prevención Situacional.'
+resources:
+- name: c458-estado-de-las-estaciones-integrales-y-modulos-policiales-segun-macrodi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

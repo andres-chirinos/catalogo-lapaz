@@ -1,0 +1,22 @@
+name: c510-recoleccion-y-transporte-de-residuos-patogenos-1-a-los-rellenos-sanita
+title: RECOLECCIÓN Y TRANSPORTE DE RESIDUOS PATÓGENOS (1), A LOS RELLENOS SANITARIOS
+  "NUEVO JARDÍN DE ALPACOMA" Y "SAK´A CHURU"
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECOLECCIÓN Y TRANSPORTE DE RESIDUOS
+  PATÓGENOS (1), A LOS RELLENOS SANITARIOS "NUEVO JARDÍN DE ALPACOMA" Y "SAK´A CHURU",
+  2011 - 2021 (p). Unidad: (En toneladas). Fuente: Sistema de Regulación y Supervisión
+  Municipal.'
+resources:
+- name: c510-recoleccion-y-transporte-de-residuos-patogenos-1-a-los-rellenos-sanita
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AÑO/MES
+      type: string
+    - name: valor
+      type: string

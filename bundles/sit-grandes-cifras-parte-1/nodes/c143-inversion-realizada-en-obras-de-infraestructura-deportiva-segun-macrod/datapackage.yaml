@@ -1,0 +1,24 @@
+name: c143-inversion-realizada-en-obras-de-infraestructura-deportiva-segun-macrod
+title: INVERSIÓN REALIZADA EN OBRAS DE INFRAESTRUCTURA DEPORTIVA SEGÚN MACRODISTRITO
+  Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN REALIZADA EN OBRAS
+  DE INFRAESTRUCTURA DEPORTIVA SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p). Unidad:
+  (En bolivianos). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de
+  Salud y Deportes.'
+resources:
+- name: c143-inversion-realizada-en-obras-de-infraestructura-deportiva-segun-macrod
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

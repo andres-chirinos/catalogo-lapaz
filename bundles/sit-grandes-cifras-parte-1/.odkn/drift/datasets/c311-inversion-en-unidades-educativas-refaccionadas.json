@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c311-inversion-en-unidades-educativas-refaccionadas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 684,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c311-inversion-en-unidades-educativas-refaccionadas/data.csv",
+      "target_sha256": "112f5396b45379319aeea33260111e351874ea428bf32e481c0a8fbd20cc8866"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

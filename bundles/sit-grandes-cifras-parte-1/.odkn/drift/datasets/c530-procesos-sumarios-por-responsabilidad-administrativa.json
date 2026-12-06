@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c530-procesos-sumarios-por-responsabilidad-administrativa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1773,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c530-procesos-sumarios-por-responsabilidad-administrativa/data.csv",
+      "target_sha256": "6c47fcea67270230eb33427a8d5110e73332726144659c06e47de39cd326c0ca"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

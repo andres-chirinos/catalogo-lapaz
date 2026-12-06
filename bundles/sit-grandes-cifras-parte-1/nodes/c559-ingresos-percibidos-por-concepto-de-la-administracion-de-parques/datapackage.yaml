@@ -1,0 +1,20 @@
+name: c559-ingresos-percibidos-por-concepto-de-la-administracion-de-parques
+title: INGRESOS PERCIBIDOS POR CONCEPTO DE LA ADMINISTRACIÓN DE PARQUES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INGRESOS PERCIBIDOS POR CONCEPTO
+  DE LA ADMINISTRACIÓN DE PARQUES, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente:
+  Empresa Municipal de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c559-ingresos-percibidos-por-concepto-de-la-administracion-de-parques
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c506-reclamos-atendidos-por-el-sistema-de-regulacion-municipal-siremu
+title: RECLAMOS ATENDIDOS POR EL SISTEMA DE REGULACIÓN MUNICIPAL (SIREMU)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECLAMOS ATENDIDOS POR EL SISTEMA
+  DE REGULACIÓN MUNICIPAL (SIREMU), 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Sistema de Regulación y Supervisión Municipal.'
+resources:
+- name: c506-reclamos-atendidos-por-el-sistema-de-regulacion-municipal-siremu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

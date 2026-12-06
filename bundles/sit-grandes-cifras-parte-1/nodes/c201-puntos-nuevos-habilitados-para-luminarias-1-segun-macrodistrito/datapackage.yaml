@@ -1,0 +1,20 @@
+name: c201-puntos-nuevos-habilitados-para-luminarias-1-segun-macrodistrito
+title: PUNTOS NUEVOS HABILITADOS PARA LUMINARIAS (1) SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PUNTOS NUEVOS HABILITADOS PARA
+  LUMINARIAS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c201-puntos-nuevos-habilitados-para-luminarias-1-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

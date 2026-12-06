@@ -1,0 +1,24 @@
+name: c92-casos-atendidos-a-personas-de-escasos-recursos-en-apoyo-social-segun-ma
+title: CASOS ATENDIDOS A PERSONAS DE ESCASOS RECURSOS EN APOYO SOCIAL SEGÚN MACRODISTRITO
+  Y GÉNERO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS ATENDIDOS A PERSONAS DE
+  ESCASOS RECURSOS EN APOYO SOCIAL SEGÚN MACRODISTRITO Y GÉNERO, 2011 - 2021 (p).
+  Unidad: (En número casos). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c92-casos-atendidos-a-personas-de-escasos-recursos-en-apoyo-social-segun-ma
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

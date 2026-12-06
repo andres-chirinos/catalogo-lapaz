@@ -1,0 +1,21 @@
+name: c212-estado-de-situacion-de-autorizaciones-para-ejecucion-de-obras-civiles
+title: ESTADO DE SITUACIÓN DE AUTORIZACIONES PARA EJECUCION DE OBRAS CIVILES POR EMPRESAS
+  DE SERVICIOS SEGÚN EMPRESA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESTADO DE SITUACIÓN DE LA FISCALIZACIÓN
+  DE AUTORIZACIONES PARA EMPRESAS DE SERVICIOS SEGÚN EMPRESA, 2011 - 2021 (p). Unidad:
+  (En m2 autorizados). Fuente: SISTEMA DE REGULACION MUNICIPAL.'
+resources:
+- name: c212-estado-de-situacion-de-autorizaciones-para-ejecucion-de-obras-civiles
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESION
+      type: string
+    - name: valor
+      type: string

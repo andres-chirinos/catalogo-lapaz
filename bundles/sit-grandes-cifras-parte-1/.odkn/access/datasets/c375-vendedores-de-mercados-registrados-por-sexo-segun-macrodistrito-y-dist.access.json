@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist/data.csv",
+      "contract_ref": "nodes/c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 70584
+    },
+    {
+      "id": "sit-cuadro-375",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/375",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/375",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

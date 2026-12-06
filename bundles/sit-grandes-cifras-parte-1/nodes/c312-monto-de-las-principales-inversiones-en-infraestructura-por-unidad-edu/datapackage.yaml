@@ -1,0 +1,25 @@
+name: c312-monto-de-las-principales-inversiones-en-infraestructura-por-unidad-edu
+title: MONTO DE LAS PRINCIPALES INVERSIONES EN INFRAESTRUCTURA POR UNIDAD EDUCATIVA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MONTO DE LAS PRINCIPALES INVERSIONES
+  EN INFRAESTRUCTURA POR UNIDAD EDUCATIVA , 2010 - 2021 (p). Unidad: (En bolivianos).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Investigación, Información
+  y Estadísticas Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c312-monto-de-las-principales-inversiones-en-infraestructura-por-unidad-edu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: NOMBRE
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: MONTO
+      type: string

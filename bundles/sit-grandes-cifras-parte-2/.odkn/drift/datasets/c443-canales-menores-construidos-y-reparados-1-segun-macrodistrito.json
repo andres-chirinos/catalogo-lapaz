@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c443-canales-menores-construidos-y-reparados-1-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2037,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c443-canales-menores-construidos-y-reparados-1-segun-macrodistrito/data.csv",
+      "target_sha256": "710eacd4fc33e8520cbcdc549bb22715e7f32260d6a098c40d048c00bd4f2729"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

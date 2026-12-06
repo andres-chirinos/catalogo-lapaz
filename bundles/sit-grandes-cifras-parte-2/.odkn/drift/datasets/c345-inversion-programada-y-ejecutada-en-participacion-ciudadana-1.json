@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c345-inversion-programada-y-ejecutada-en-participacion-ciudadana-1",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 643,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c345-inversion-programada-y-ejecutada-en-participacion-ciudadana-1/data.csv",
+      "target_sha256": "f749a1d95a90375fde1a32996c24787e0dd79937497f1ffdc3cc67468be2f883"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

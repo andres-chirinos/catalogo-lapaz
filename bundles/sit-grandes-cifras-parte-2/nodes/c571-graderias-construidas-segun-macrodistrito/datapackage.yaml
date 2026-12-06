@@ -1,0 +1,19 @@
+name: c571-graderias-construidas-segun-macrodistrito
+title: GRADERÍAS CONSTRUIDAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GRADERÍAS CONSTRUIDAS SEGÚN MACRODISTRITO,
+  2010 - 2021 (p). Unidad: (En número de obras). Fuente: Subalcaldías.'
+resources:
+- name: c571-graderias-construidas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

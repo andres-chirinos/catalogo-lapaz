@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c39-gastos-de-mantenimiento-del-zoologico-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4173,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c39-gastos-de-mantenimiento-del-zoologico-segun-mes/data.csv",
+      "target_sha256": "8ad0a6b88466434fd6905791312096f8f482b728b4c33bcf873d86a3f8b404a6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

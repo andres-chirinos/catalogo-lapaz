@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c98-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-seg",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c98-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-seg/data.csv",
+      "contract_ref": "nodes/c98-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-seg/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 86984
+    },
+    {
+      "id": "sit-cuadro-98",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/98",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/98",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c98-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-seg/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

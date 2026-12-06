@@ -1,0 +1,22 @@
+name: c452-refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiale
+title: REFACCIÓN Y MANTENIMIENTO DE ESTACIONES INTEGRALES Y MÓDULOS POLICIALES POR
+  MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REFACCIÓN Y MANTENIMIENTO DE
+  ESTACIONES INTEGRALES Y MÓDULOS POLICIALES POR MACRODISTRITO, 2010 - 2021 (p). Unidad:
+  (En número de edificaciones). Fuente: Secretaría Municipal de Movilidad y Seguridad
+  Ciudadana - Dirección de Seguridad Ciudadana.'
+resources:
+- name: c452-refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiale
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

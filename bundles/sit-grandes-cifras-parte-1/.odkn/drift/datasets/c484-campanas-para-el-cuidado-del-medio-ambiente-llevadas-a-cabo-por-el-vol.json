@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c484-campanas-para-el-cuidado-del-medio-ambiente-llevadas-a-cabo-por-el-vol",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5731,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 224
+      },
+      "target_ref": "nodes/c484-campanas-para-el-cuidado-del-medio-ambiente-llevadas-a-cabo-por-el-vol/data.csv",
+      "target_sha256": "b3187a9afb6648846860e03c50e074a6b810a511a9d852a0c3c82228d58a5ede"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

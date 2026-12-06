@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c489-instrumentos-de-regulacion-de-alcance-particular-en-gestion-ambiental",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1525,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c489-instrumentos-de-regulacion-de-alcance-particular-en-gestion-ambiental/data.csv",
+      "target_sha256": "48b35ace0c0767c2ec7cb2be87dfd2b99315f7cbad9c712092bca4ef37a89836"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

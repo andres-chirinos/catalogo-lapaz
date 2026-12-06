@@ -1,0 +1,20 @@
+name: c36-animales-del-zoologico-municipal-por-numero-de-especies-y-animales
+title: ANIMALES DEL ZOOLÓGICO MUNICIPAL POR NÚMERO DE ESPECIES Y ANIMALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ANIMALES DEL ZOOLÓGICO MUNICIPAL
+  POR NÚMERO DE ESPECIES Y ANIMALES, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Bioparque Municipal Vesty Pakos.'
+resources:
+- name: c36-animales-del-zoologico-municipal-por-numero-de-especies-y-animales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

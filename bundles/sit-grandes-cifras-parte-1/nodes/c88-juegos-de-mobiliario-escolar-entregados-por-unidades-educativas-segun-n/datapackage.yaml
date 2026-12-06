@@ -1,0 +1,20 @@
+name: c88-juegos-de-mobiliario-escolar-entregados-por-unidades-educativas-segun-n
+title: JUEGOS DE MOBILIARIO ESCOLAR ENTREGADOS POR UNIDADES EDUCATIVAS SEGÚN NIVEL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: JUEGOS DE MOBILIARIO ESCOLAR
+  ENTREGADOS POR UNIDADES EDUCATIVAS SEGÚN GESTIÓN, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Educación.'
+resources:
+- name: c88-juegos-de-mobiliario-escolar-entregados-por-unidades-educativas-segun-n
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

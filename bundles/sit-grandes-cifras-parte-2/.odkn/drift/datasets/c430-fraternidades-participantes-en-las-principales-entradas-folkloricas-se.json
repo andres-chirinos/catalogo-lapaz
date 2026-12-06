@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c430-fraternidades-participantes-en-las-principales-entradas-folkloricas-se",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5077,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c430-fraternidades-participantes-en-las-principales-entradas-folkloricas-se/data.csv",
+      "target_sha256": "ebcd4dff480eb561b29da8eb31a6869f8611b7cdeac01e50a4cc75f505bb5154"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

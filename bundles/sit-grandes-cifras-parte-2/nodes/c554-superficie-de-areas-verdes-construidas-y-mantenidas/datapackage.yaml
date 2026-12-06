@@ -1,0 +1,20 @@
+name: c554-superficie-de-areas-verdes-construidas-y-mantenidas
+title: SUPERFICIE DE ÁREAS VERDES CONSTRUIDAS Y MANTENIDAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SUPERFICIE DE ÁREAS VERDES CONSTRUIDAS
+  Y MANTENIDAS, 2010 - 2021 (p). Unidad: (En metros cuadrados). Fuente: Empresa Municipal
+  de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c554-superficie-de-areas-verdes-construidas-y-mantenidas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

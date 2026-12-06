@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c18-notas-de-prensa-editadas-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3173,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c18-notas-de-prensa-editadas-por-mes/data.csv",
+      "target_sha256": "41d9f5968aa3e2fed850c1403df948adfc50d1cdcf0f0116d7fb8cbe57e5007f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

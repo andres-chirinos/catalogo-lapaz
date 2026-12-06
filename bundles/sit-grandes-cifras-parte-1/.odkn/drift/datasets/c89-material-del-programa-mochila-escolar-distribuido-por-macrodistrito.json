@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c89-material-del-programa-mochila-escolar-distribuido-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6180,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 67
+      },
+      "target_ref": "nodes/c89-material-del-programa-mochila-escolar-distribuido-por-macrodistrito/data.csv",
+      "target_sha256": "01d0da947149aa06f980380357efe40ee901813e884edc40f0a7589ab2850cfa"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

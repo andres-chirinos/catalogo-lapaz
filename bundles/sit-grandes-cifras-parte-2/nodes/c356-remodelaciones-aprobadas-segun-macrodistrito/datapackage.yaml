@@ -1,0 +1,20 @@
+name: c356-remodelaciones-aprobadas-segun-macrodistrito
+title: REMODELACIONES APROBADAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REMODELACIONES APROBADAS SEGÚN
+  MACRODISTRITO, 2010 - 2021 (1) (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Desarrollo y Administración Territorial.'
+resources:
+- name: c356-remodelaciones-aprobadas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

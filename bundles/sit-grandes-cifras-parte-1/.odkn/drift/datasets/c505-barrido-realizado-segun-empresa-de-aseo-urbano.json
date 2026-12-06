@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c505-barrido-realizado-segun-empresa-de-aseo-urbano",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2384,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c505-barrido-realizado-segun-empresa-de-aseo-urbano/data.csv",
+      "target_sha256": "3985c4afddb8e4f9c691553f0270dab6f7690201ec82cddc095198a83b087094"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

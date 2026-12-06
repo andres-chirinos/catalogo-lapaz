@@ -1,0 +1,24 @@
+name: c325-camas-habilitadas-para-la-atencion-medica-en-hospitales-y-centros-de-s
+title: CAMAS HABILITADAS PARA LA ATENCIÓN MÉDICA EN HOSPITALES Y CENTROS DE SALUD
+  POR MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: CAMAS HABILITADAS PARA LA ATENCIÓN MÉDICA EN HOSPITALES
+  Y CENTROS DE SALUD DEL MUNICIPIO POR MACRODISTRITO Y DISTRITO, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Ministerio de Salud y Deportes - Sistema Nacional de
+  Información en Salud.'
+resources:
+- name: c325-camas-habilitadas-para-la-atencion-medica-en-hospitales-y-centros-de-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c599-puntos-de-monitoreo-geodinamico-mediante-inclinometro-administrados-po",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 221,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 12
+      },
+      "target_ref": "nodes/c599-puntos-de-monitoreo-geodinamico-mediante-inclinometro-administrados-po/data.csv",
+      "target_sha256": "ab1e9367eb6ef2f5a8846d940ca017daf5ff2b9b496418673444a36298a1ba77"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

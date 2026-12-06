@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c157-cantidad-de-espacios-habilitados-y-poblacion-beneficiada-dentro-el-pro",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10264,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 108
+      },
+      "target_ref": "nodes/c157-cantidad-de-espacios-habilitados-y-poblacion-beneficiada-dentro-el-pro/data.csv",
+      "target_sha256": "950811bb979a94290d71919ffae8351d4f50f0a6304f18e1bf3fb3610e9ea2aa"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

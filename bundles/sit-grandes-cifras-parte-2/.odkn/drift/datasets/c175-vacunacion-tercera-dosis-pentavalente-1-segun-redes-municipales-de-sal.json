@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c175-vacunacion-tercera-dosis-pentavalente-1-segun-redes-municipales-de-sal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2610,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c175-vacunacion-tercera-dosis-pentavalente-1-segun-redes-municipales-de-sal/data.csv",
+      "target_sha256": "e4b8819db8a5a268119f168c016b55909ecb82ac6d3df5b44ea1d21edc665a97"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

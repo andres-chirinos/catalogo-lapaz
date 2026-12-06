@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c106-jovenes-que-participaron-en-actividades-masivas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10701,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 221
+      },
+      "target_ref": "nodes/c106-jovenes-que-participaron-en-actividades-masivas/data.csv",
+      "target_sha256": "9cc9ad0485083d976318c4f05eb6890605bf5a15ed2969fede62db88dd0b26f9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c179-mujeres-que-se-realizaron-el-cuarto-control-prenatal-segun-redes-munic",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2627,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c179-mujeres-que-se-realizaron-el-cuarto-control-prenatal-segun-redes-munic/data.csv",
+      "target_sha256": "8be31eeffd71fd6dd713532751bf7fa08c5f3cfdf0f3dfd1f477735abfe49dff"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

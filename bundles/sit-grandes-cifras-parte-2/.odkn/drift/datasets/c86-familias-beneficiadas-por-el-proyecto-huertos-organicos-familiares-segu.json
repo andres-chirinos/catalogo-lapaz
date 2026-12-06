@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c86-familias-beneficiadas-por-el-proyecto-huertos-organicos-familiares-segu",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6819,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 208
+      },
+      "target_ref": "nodes/c86-familias-beneficiadas-por-el-proyecto-huertos-organicos-familiares-segu/data.csv",
+      "target_sha256": "bbb40bb769cc60d89aef20c371694d096d9c9be5e7012e325bac36f5990d7522"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

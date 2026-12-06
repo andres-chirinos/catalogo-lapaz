@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c291-personas-que-consumieron-bebidas-alcoholicas-la-ultima-semana-segun-ma",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2423,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 60
+      },
+      "target_ref": "nodes/c291-personas-que-consumieron-bebidas-alcoholicas-la-ultima-semana-segun-ma/data.csv",
+      "target_sha256": "3e827df4de43aef082c770ec13213dc1ad9e339a7256f81128dce56258c61334"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

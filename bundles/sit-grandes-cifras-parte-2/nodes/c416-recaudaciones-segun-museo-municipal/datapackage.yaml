@@ -1,0 +1,20 @@
+name: c416-recaudaciones-segun-museo-municipal
+title: RECAUDACIONES SEGÚN MUSEO MUNICIPAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIONES SEGÚN MUSEO MUNICIPAL,
+  2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Municipal de Culturas
+  - Dirección de Espacios Culturales y Formación Cultural.'
+resources:
+- name: c416-recaudaciones-segun-museo-municipal
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MUSEO
+      type: string
+    - name: valor
+      type: string

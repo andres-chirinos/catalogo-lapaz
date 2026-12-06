@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c303-inversion-programada-y-ejecutada-en-graderias",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 663,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c303-inversion-programada-y-ejecutada-en-graderias/data.csv",
+      "target_sha256": "fd1d536d3eaaca49aa1a1ab841c36275a9f288ac7e0d40160bcfc8ee37703360"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

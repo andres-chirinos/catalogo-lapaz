@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c95-ninos-y-ninas-participantes-del-programa-atencion-y-proteccion-para-los",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11190,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 330
+      },
+      "target_ref": "nodes/c95-ninos-y-ninas-participantes-del-programa-atencion-y-proteccion-para-los/data.csv",
+      "target_sha256": "518c349fd559a23606a0d1f7b5c7f60bba1c4d5a893af1adbf6ddb92aeeaea82"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

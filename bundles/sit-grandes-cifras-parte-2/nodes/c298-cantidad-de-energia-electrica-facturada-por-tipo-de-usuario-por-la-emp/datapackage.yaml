@@ -1,0 +1,21 @@
+name: c298-cantidad-de-energia-electrica-facturada-por-tipo-de-usuario-por-la-emp
+title: CANTIDAD DE ENERGÍA ELÉCTRICA FACTURADA POR TIPO DE USUARIO, POR LA EMPRESA
+  "DELAPAZ"
+description: 'DEPARTAMENTO DE LA PAZ: CANTIDAD DE ENERGÍA ELÉCTRICA FACTURADA POR
+  TIPO DE USUARIO, POR LA EMPRESA "DELAPAZ", 2010 - 2021 (p). Unidad: (En megavatio
+  hora). Fuente: Distribuidora de Electricidad de La Paz S.A..'
+resources:
+- name: c298-cantidad-de-energia-electrica-facturada-por-tipo-de-usuario-por-la-emp
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AÑO
+      type: string
+    - name: valor
+      type: string

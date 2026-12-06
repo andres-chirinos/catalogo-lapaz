@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c403-proyectos-gestionados-en-disposicion-temporal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 953,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c403-proyectos-gestionados-en-disposicion-temporal/data.csv",
+      "target_sha256": "1841ad5e7ab3692fae95eba382fe5a0436a84c97ca867cac6e88f54f994df8c5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

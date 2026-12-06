@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c492-concentracion-en-promedio-por-ano-de-dioxido-de-nitrogeno-no2-segun-es",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11839,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 240
+      },
+      "target_ref": "nodes/c492-concentracion-en-promedio-por-ano-de-dioxido-de-nitrogeno-no2-segun-es/data.csv",
+      "target_sha256": "f152039fdd5513ad2a573857f897881fcd5e691d7dfeb3a1e8ec377f37891626"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

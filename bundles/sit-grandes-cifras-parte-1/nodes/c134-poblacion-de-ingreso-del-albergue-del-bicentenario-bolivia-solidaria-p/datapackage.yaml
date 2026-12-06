@@ -1,0 +1,24 @@
+name: c134-poblacion-de-ingreso-del-albergue-del-bicentenario-bolivia-solidaria-p
+title: POBLACIÓN DE INGRESO DEL ALBERGUE DEL BICENTENARIO BOLIVIA SOLIDARIA POR GRUPO
+  ETARIO MENSUAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: POBLACIÓN DE INGRESO DEL ALBERGUE
+  DEL BICENTENARIO BOLIVIA SOLIDARIA (1) POR GRUPO ETARIO MENSUAL, 2015 - 2021 (p).
+  Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c134-poblacion-de-ingreso-del-albergue-del-bicentenario-bolivia-solidaria-p
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GRUPO ETAREO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

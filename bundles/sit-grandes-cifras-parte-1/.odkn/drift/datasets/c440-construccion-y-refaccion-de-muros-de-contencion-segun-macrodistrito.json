@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c440-construccion-y-refaccion-de-muros-de-contencion-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2303,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c440-construccion-y-refaccion-de-muros-de-contencion-segun-macrodistrito/data.csv",
+      "target_sha256": "7e3be85707b3b319bd6b16b8d805b75cd194127db90e74c746537ea8c845a009"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

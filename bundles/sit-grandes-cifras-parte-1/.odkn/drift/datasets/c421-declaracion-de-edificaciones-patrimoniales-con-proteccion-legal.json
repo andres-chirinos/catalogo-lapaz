@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c421-declaracion-de-edificaciones-patrimoniales-con-proteccion-legal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 305,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c421-declaracion-de-edificaciones-patrimoniales-con-proteccion-legal/data.csv",
+      "target_sha256": "430128044c652f166aace572db2f2fd3dbe5859ccadf4563cbeb15ba377721ca"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

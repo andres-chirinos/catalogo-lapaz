@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c328-inversion-en-actividades-programadas-y-ejecutadas-por-la-unidad-de-ate",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 651,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c328-inversion-en-actividades-programadas-y-ejecutadas-por-la-unidad-de-ate/data.csv",
+      "target_sha256": "84763dd71ad708f94c541948ce3315e004b3e701f064b7b81ce2a5c99176ad8e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

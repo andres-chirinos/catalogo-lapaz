@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c176-ninos-controlados-en-crecimiento-y-desarrollo-1-segun-redes-municipale",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2653,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c176-ninos-controlados-en-crecimiento-y-desarrollo-1-segun-redes-municipale/data.csv",
+      "target_sha256": "2ec890dd0f365cdcdda406d5c389187f02d7fd4d5d8d6ce0d8fdf034e4cecd88"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

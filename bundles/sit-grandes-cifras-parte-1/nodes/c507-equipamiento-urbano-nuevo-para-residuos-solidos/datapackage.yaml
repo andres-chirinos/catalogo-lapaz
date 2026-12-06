@@ -1,0 +1,20 @@
+name: c507-equipamiento-urbano-nuevo-para-residuos-solidos
+title: EQUIPAMIENTO URBANO NUEVO PARA RESIDUOS SÓLIDOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EQUIPAMIENTO URBANO NUEVO PARA
+  RESIDUOS SÓLIDOS, 2010 - 2021 (p). Unidad: (En número). Fuente: Sistema de Regulación
+  y Supervisión Municipal.'
+resources:
+- name: c507-equipamiento-urbano-nuevo-para-residuos-solidos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EQUIPAMIENTO URBANO
+      type: string
+    - name: valor
+      type: string

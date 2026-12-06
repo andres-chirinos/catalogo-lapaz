@@ -1,0 +1,25 @@
+name: c400-resultados-plataforma-de-aceleracion-de-empresas-artesanos-capacitados
+title: RESULTADOS PLATAFORMA DE ACELERACIÓN DE EMPRESAS - ARTESANOS CAPACITADOS (1)
+  Y EXPOSITORES DE LA EXPO JOYERÍA Y ARTESANÍA SEGÚN RUBRO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESULTADOS PLATAFORMA DE ACELERACIÓN
+  DE EMPRESAS - ARTESANOS CAPACITADOS (1) Y EXPOSITORES DE LA EXPO JOYERÍA Y ARTESANÍA
+  SEGÚN RUBRO, 2010 - 2021 (p). Unidad: (En número de personas, Número de asistencias
+  y bolivianos). Fuente: Secretaría Municipal de Desarrollo Económico - Dirección
+  de Competitividad e Inversiones.'
+resources:
+- name: c400-resultados-plataforma-de-aceleracion-de-empresas-artesanos-capacitados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: RUBRO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

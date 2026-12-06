@@ -1,0 +1,22 @@
+name: c108-ninas-y-ninos-atendidos-en-centros-municipales-para-el-desarrollo-infa
+title: NIÑAS Y NIÑOS ATENDIDOS EN CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL
+  SEGÚN SEXO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NIÑAS (1) Y NIÑOS ATENDIDOS EN
+  CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL(2) SEGÚN SEXO, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral.'
+resources:
+- name: c108-ninas-y-ninos-atendidos-en-centros-municipales-para-el-desarrollo-infa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: SEXO
+      type: string
+    - name: valor
+      type: string

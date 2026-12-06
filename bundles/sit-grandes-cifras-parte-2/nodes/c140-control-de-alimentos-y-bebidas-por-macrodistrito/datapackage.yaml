@@ -1,0 +1,22 @@
+name: c140-control-de-alimentos-y-bebidas-por-macrodistrito
+title: CONTROL DE ALIMENTOS Y BEBIDAS POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONTROL DE ALIMENTOS Y BEBIDAS
+  POR MACRODISTRITOS, 2012 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c140-control-de-alimentos-y-bebidas-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: SUBALCALDÍA
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

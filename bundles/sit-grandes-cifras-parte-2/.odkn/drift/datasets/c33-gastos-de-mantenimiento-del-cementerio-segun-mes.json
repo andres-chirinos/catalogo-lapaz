@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c33-gastos-de-mantenimiento-del-cementerio-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4131,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c33-gastos-de-mantenimiento-del-cementerio-segun-mes/data.csv",
+      "target_sha256": "77051722eb5d6d602a97a080f4a6478798d77271d395739e80d5654c921302e9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

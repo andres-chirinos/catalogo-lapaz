@@ -1,0 +1,21 @@
+name: c321-inversion-programada-y-ejecutada-en-promocion-de-la-cultura
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN PROMOCIÓN DE LA CULTURA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN PROMOCIÓN DE LA CULTURA, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c321-inversion-programada-y-ejecutada-en-promocion-de-la-cultura
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c415-participantes-en-actividades-y-programas-especiales-en-museos
+title: PARTICIPANTES EN ACTIVIDADES Y PROGRAMAS ESPECIALES EN MUSEOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PARTICIPANTES EN ACTIVIDADES
+  Y PROGRAMAS ESPECIALES EN MUSEOS, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Culturas - Dirección de Espacios Culturales y Formación
+  Cultural.'
+resources:
+- name: c415-participantes-en-actividades-y-programas-especiales-en-museos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES
+      type: string
+    - name: valor
+      type: string

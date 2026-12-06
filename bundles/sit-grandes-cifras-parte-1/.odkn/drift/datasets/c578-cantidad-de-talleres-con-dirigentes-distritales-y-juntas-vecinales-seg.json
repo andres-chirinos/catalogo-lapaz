@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c578-cantidad-de-talleres-con-dirigentes-distritales-y-juntas-vecinales-seg",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3258,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c578-cantidad-de-talleres-con-dirigentes-distritales-y-juntas-vecinales-seg/data.csv",
+      "target_sha256": "5215c2b22efe2cec4a39fd32709f5d2accb85e765e7f198d5bf0ab5eb121e571"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

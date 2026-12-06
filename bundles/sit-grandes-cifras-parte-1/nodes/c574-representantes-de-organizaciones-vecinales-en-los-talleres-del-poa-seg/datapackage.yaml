@@ -1,0 +1,21 @@
+name: c574-representantes-de-organizaciones-vecinales-en-los-talleres-del-poa-seg
+title: REPRESENTANTES DE ORGANIZACIONES VECINALES EN LOS TALLERES DEL POA SEGÚN MACRODISTRITO
+  Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REPRESENTANTES DE ORGANIZACIONES
+  VECINALES EN LOS TALLERES DEL POA SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Subalcaldías.'
+resources:
+- name: c574-representantes-de-organizaciones-vecinales-en-los-talleres-del-poa-seg
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

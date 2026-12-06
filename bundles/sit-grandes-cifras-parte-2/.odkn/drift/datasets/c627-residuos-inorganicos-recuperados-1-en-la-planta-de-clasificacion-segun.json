@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c627-residuos-inorganicos-recuperados-1-en-la-planta-de-clasificacion-segun",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8644,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 300
+      },
+      "target_ref": "nodes/c627-residuos-inorganicos-recuperados-1-en-la-planta-de-clasificacion-segun/data.csv",
+      "target_sha256": "7f63a9babc4a1bb1abbd68f53bb6a2b22ece4552c601d0acbd741c2c41573c52"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

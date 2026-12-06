@@ -1,0 +1,20 @@
+name: c4-informes-de-auditoria-interna-segun-tipo
+title: INFORMES DE AUDITORÍA INTERNA SEGÚN TIPO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INFORMES DE AUDITORÍA INTERNA
+  SEGÚN TIPO, 2010 - 2021 (p). Unidad: (En número de informes emitidos). Fuente: Despacho
+  Alcalde Municipal - Auditoría Interna.'
+resources:
+- name: c4-informes-de-auditoria-interna-segun-tipo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO
+      type: string
+    - name: valor
+      type: string

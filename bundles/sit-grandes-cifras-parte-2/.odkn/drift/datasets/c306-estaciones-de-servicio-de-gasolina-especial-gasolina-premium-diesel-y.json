@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c306-estaciones-de-servicio-de-gasolina-especial-gasolina-premium-diesel-y",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8111,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 61
+      },
+      "target_ref": "nodes/c306-estaciones-de-servicio-de-gasolina-especial-gasolina-premium-diesel-y/data.csv",
+      "target_sha256": "5d2e4c41c768b4c8874dc7ea18f69e9383bf5407638e2d4934f01d054571440b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

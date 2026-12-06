@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c477-rutas-del-servicio-publico-de-transporte-segun-modalidad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 384,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 25
+      },
+      "target_ref": "nodes/c477-rutas-del-servicio-publico-de-transporte-segun-modalidad/data.csv",
+      "target_sha256": "3cc6677e87f354922956145b8c5c3388cad95c6f5b02d906621b5c086f80c2ec"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

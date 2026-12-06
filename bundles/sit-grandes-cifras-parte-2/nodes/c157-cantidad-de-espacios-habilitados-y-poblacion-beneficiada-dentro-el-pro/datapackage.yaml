@@ -1,0 +1,24 @@
+name: c157-cantidad-de-espacios-habilitados-y-poblacion-beneficiada-dentro-el-pro
+title: CANTIDAD DE ESPACIOS HABILITADOS Y POBLACIÓN BENEFICIADA DENTRO EL PROGRAMA
+  LA PAZ ACTIVA - VÍA ACTIVA,
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE ESPACIOS HABILITADOS
+  Y POBLACIÓN BENEFICIADA DENTRO EL PROGRAMA LA PAZ ACTIVA - VÍA ACTIVA, 2016 - 2021
+  (p). Unidad: (En número de espacios y personas). Fuente: Secretaría Municipal de
+  Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c157-cantidad-de-espacios-habilitados-y-poblacion-beneficiada-dentro-el-pro
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESPACIOS
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

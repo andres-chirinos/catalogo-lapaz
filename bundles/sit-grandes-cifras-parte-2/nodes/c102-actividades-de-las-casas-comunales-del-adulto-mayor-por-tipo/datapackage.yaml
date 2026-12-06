@@ -1,0 +1,21 @@
+name: c102-actividades-de-las-casas-comunales-del-adulto-mayor-por-tipo
+title: ACTIVIDADES DE LAS CASAS COMUNALES DEL ADULTO MAYOR POR TIPO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACTIVIDADES DE LAS CASAS COMUNALES
+  DEL ADULTO MAYOR POR TIPO, 2013 - 2022 (p) (1). Unidad: (En número de personas).
+  Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social
+  Integral -Unidad del Adulto Mayor.'
+resources:
+- name: c102-actividades-de-las-casas-comunales-del-adulto-mayor-por-tipo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: GESTIÓN
+      type: string
+    - name: DETALLE
+      type: string
+    - name: Nº DE PARTICIPANTES
+      type: string

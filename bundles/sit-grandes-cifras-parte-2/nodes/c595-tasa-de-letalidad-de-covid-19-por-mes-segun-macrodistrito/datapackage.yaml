@@ -1,0 +1,20 @@
+name: c595-tasa-de-letalidad-de-covid-19-por-mes-segun-macrodistrito
+title: TASA DE LETALIDAD DE COVID-19 POR MES SEGÚN MACRODISTRITO
+description: 'MUNICIPIO DE LA PAZ: TASA DE LETALIDAD DE COVID-19 POR MES SEGÚN MACRODISTRITO,
+  2020 y 2022 (p). Unidad: (En porcentaje). Fuente: Servicio Departamental de Salud
+  de La Paz.'
+resources:
+- name: c595-tasa-de-letalidad-de-covid-19-por-mes-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITOS
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c604-cantidad-de-llamadas-atendidas-por-la-linea-156-segun-tipologia
+title: CANTIDAD DE LLAMADAS ATENDIDAS POR LA LÍNEA 156 SEGÚN TIPOLOGÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE LLAMADAS ATENDIDAS
+  POR LA LÍNEA 156 SEGÚN TIPOLOGÍA, 2022 (p). Unidad: (En número). Fuente: Secretaria
+  Municipal de Desarrollo Humano -Dirección de Atención Social Integral -Unidad de
+  Defensoría Municipal.'
+resources:
+- name: c604-cantidad-de-llamadas-atendidas-por-la-linea-156-segun-tipologia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPOLOGIAS
+      type: string
+    - name: valor
+      type: string

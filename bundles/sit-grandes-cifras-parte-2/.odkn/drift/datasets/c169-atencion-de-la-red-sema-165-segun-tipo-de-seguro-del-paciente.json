@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c169-atencion-de-la-red-sema-165-segun-tipo-de-seguro-del-paciente",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7064,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c169-atencion-de-la-red-sema-165-segun-tipo-de-seguro-del-paciente/data.csv",
+      "target_sha256": "a099c6c5eccc212fc00a0a39a5911b8d683730b823e3bc0a6bc2d847b8ef11ab"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

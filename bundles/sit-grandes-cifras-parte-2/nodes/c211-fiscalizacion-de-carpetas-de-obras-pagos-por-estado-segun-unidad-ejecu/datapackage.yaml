@@ -1,0 +1,23 @@
+name: c211-fiscalizacion-de-carpetas-de-obras-pagos-por-estado-segun-unidad-ejecu
+title: FISCALIZACIÓN DE CARPETAS DE OBRAS (PAGOS) POR ESTADO, SEGÚN UNIDAD EJECUTORA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: FISCALIZACIÓN DE CARPETAS DE
+  OBRAS (PAGOS) POR ESTADO, SEGÚN UNIDAD EJECUTORA, 2011 - 2021 (p). Unidad: (En número
+  de carpetas). Fuente: Secretaría Municipal de Infraestructura Pública - Dirección
+  de Fiscalización de Obras.'
+resources:
+- name: c211-fiscalizacion-de-carpetas-de-obras-pagos-por-estado-segun-unidad-ejecu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: UNIDAD EJECUTORA
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

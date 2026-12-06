@@ -1,0 +1,22 @@
+name: c11-procesos-de-expropiacion-culminados-con-resolucion-municipal-segun-macr
+title: PROCESOS DE EXPROPIACIÓN CULMINADOS CON RESOLUCIÓN MUNICIPAL SEGÚN MACRODISTRITO,
+  PROGRAMA Y DIRECCIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROCESOS DE EXPROPIACIÓN CULMINADOS
+  CON RESOLUCIÓN MUNICIPAL SEGÚN MACRODISTRITO, PROGRAMA Y DIRECCIÓN, 2010 - 2021
+  (p). Unidad: (En número). Fuente: Despacho Alcalde Municipal - Dirección General
+  de Asuntos Jurídicos.'
+resources:
+- name: c11-procesos-de-expropiacion-culminados-con-resolucion-municipal-segun-macr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO, PROGRAMA Y DIRECCIÓN
+      type: string
+    - name: valor
+      type: string

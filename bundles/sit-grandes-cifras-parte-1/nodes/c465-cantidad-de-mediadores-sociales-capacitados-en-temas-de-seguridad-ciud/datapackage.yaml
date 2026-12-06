@@ -1,0 +1,21 @@
+name: c465-cantidad-de-mediadores-sociales-capacitados-en-temas-de-seguridad-ciud
+title: CANTIDAD DE MEDIADORES SOCIALES CAPACITADOS EN TEMAS DE SEGURIDAD CIUDADANA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE MEDIADORES SOCIALES
+  CAPACITADOS EN TEMAS DE SEGURIDAD CIUDADANA, 2011 - 2021 (p). Unidad: (En cantidad
+  de participantes). Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana
+  - Dirección de Seguridad Ciudadana - Unidad de Prevención y Protección Social.'
+resources:
+- name: c465-cantidad-de-mediadores-sociales-capacitados-en-temas-de-seguridad-ciud
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c123-personas-con-discapacidad-atendidas-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 788,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 50
+      },
+      "target_ref": "nodes/c123-personas-con-discapacidad-atendidas-por-macrodistrito/data.csv",
+      "target_sha256": "27c6474bc92cbcb2ab29f0524c6c57b098959722dc6f9243e4af5ffc514e169c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

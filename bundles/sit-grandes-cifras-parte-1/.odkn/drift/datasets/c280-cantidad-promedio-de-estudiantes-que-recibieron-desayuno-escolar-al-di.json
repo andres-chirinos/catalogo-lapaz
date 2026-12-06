@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c280-cantidad-promedio-de-estudiantes-que-recibieron-desayuno-escolar-al-di",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3909,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c280-cantidad-promedio-de-estudiantes-que-recibieron-desayuno-escolar-al-di/data.csv",
+      "target_sha256": "c99671dcbbe56687905d85f678f6e695c611bb72ed27b4d3e24d2741a66c3984"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

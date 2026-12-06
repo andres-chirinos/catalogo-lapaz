@@ -1,0 +1,22 @@
+name: c42-cantidad-de-ganado-faeneado-en-el-matadero-municipal-por-mes
+title: CANTIDAD DE GANADO FAENEADO EN EL MATADERO MUNICIPAL POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE GANADO FAENEADO EN
+  EL MATADERO MUNICIPAL SÉGUN MES, 2010 - 2021 (p). Unidad: (En número de cabeza de
+  ganado). Fuente: Secretaría Ejecutiva Municipal - Centro Municipal de Faeno.'
+resources:
+- name: c42-cantidad-de-ganado-faeneado-en-el-matadero-municipal-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

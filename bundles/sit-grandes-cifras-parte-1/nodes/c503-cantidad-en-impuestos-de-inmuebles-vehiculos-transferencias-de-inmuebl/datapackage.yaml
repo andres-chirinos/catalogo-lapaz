@@ -1,0 +1,21 @@
+name: c503-cantidad-en-impuestos-de-inmuebles-vehiculos-transferencias-de-inmuebl
+title: CANTIDAD EN IMPUESTOS DE INMUEBLES, VEHÍCULOS, TRANSFERENCIAS DE INMUEBLES
+  Y TRANSFERENCIAS DE VEHÍCULOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD EN IMPUESTOS DE INMUEBLES,
+  VEHÍCULOS, TRANSFERENCIAS DE INMUEBLES Y TRANSFERENCIAS DE VEHÍCULOS 2010 - 2021
+  (p). Unidad: (En cantidad). Fuente: Administración Tributaria Municipal.'
+resources:
+- name: c503-cantidad-en-impuestos-de-inmuebles-vehiculos-transferencias-de-inmuebl
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CONCEPTO
+      type: string
+    - name: valor
+      type: string

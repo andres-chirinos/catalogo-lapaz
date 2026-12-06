@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c472-tareas-de-control-del-comercio-en-via-publica-de-parte-de-la-guardia-m",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2600,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 77
+      },
+      "target_ref": "nodes/c472-tareas-de-control-del-comercio-en-via-publica-de-parte-de-la-guardia-m/data.csv",
+      "target_sha256": "7a3184d07254142f3924ccaec535617dcb015b22af38e757fc05f0be49e23b9b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

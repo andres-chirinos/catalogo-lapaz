@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c85-huertos-organicos-escolares-implementadas-por-unidad-educativa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 37547,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 1488
+      },
+      "target_ref": "nodes/c85-huertos-organicos-escolares-implementadas-por-unidad-educativa/data.csv",
+      "target_sha256": "d8c831398e75662e28fb79e9ab17ad76373fbb3f96bc8feb1d62228ba13d224f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

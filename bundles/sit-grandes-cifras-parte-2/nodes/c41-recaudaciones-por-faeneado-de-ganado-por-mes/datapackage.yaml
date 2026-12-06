@@ -1,0 +1,40 @@
+name: c41-recaudaciones-por-faeneado-de-ganado-por-mes
+title: RECAUDACIONES POR FAENEADO DE GANADO POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIONES POR FAENEADO DE
+  GANADO, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Ejecutiva Municipal
+  - Centro Municipal de Faeno.'
+resources:
+- name: c41-recaudaciones-por-faeneado-de-ganado-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DETALLE
+      type: string
+    - name: ENERO
+      type: string
+    - name: FEBRERO
+      type: string
+    - name: MARZO
+      type: string
+    - name: ABRIL
+      type: string
+    - name: MAYO
+      type: string
+    - name: JUNIO
+      type: string
+    - name: JULIO
+      type: string
+    - name: AGOSTO
+      type: string
+    - name: SEPTIEMBRE
+      type: string
+    - name: OCTUBRE
+      type: string
+    - name: NOVIEMBRE
+      type: string
+    - name: DICIEMBRE
+      type: string

@@ -1,0 +1,21 @@
+name: c412-espectaculos-internacionales-segun-espacios-escenicos-municipales-teat
+title: ESPECTÁCULOS INTERNACIONALES SEGÚN ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS
+  MUNICIPALES Y SALAS DE EXHIBICIÓN AUDIOVISUAL Y ESCÉNICA) (2)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESPECTÁCULOS INTERNACIONALES
+  SEGÚN TEATROS MUNICIPALES, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Culturas - Dirección de Espacios Culturales y Formación Cultural.'
+resources:
+- name: c412-espectaculos-internacionales-segun-espacios-escenicos-municipales-teat
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TEATRO
+      type: string
+    - name: valor
+      type: string

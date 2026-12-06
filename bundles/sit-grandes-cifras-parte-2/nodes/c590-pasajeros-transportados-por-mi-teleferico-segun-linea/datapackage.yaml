@@ -1,0 +1,35 @@
+name: c590-pasajeros-transportados-por-mi-teleferico-segun-linea
+title: PASAJEROS TRANSPORTADOS POR "MI TELEFÉRICO" SEGÚN LINEA
+description: 'PASAJEROS TRANSPORTADOS POR "MI TELEFÉRICO", 2017-2023. Unidad: (En
+  número). Fuente: Empresa Estatal de Transporte por Cable "Mi Teleferico".'
+resources:
+- name: c590-pasajeros-transportados-por-mi-teleferico-segun-linea
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MES
+      type: string
+    - name: Roja
+      type: string
+    - name: Amarrilla
+      type: string
+    - name: Verde
+      type: string
+    - name: Azul
+      type: string
+    - name: Naranja
+      type: string
+    - name: Blanca
+      type: string
+    - name: Celeste
+      type: string
+    - name: Morada
+      type: string
+    - name: Café
+      type: string
+    - name: Plateada
+      type: string

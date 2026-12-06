@@ -1,0 +1,24 @@
+name: c433-actividades-realizadas-a-iniciativa-de-actores-gestores-culturales-y-s
+title: ACTIVIDADES REALIZADAS A INICIATIVA DE ACTORES, GESTORES CULTURALES Y SOCIEDAD
+  EN GENERAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACTIVIDADES REALIZADAS A INICIATIVA
+  DE ACTORES, GESTORES CULTURALES Y SOCIEDAD EN GENERAL, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Secretaría Municipal de Culturas - Dirección de Promoción de
+  la Diversidad Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c433-actividades-realizadas-a-iniciativa-de-actores-gestores-culturales-y-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES ARTISTICAS
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

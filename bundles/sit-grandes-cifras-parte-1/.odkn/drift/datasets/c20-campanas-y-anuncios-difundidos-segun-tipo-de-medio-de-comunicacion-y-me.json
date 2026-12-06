@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c20-campanas-y-anuncios-difundidos-segun-tipo-de-medio-de-comunicacion-y-me",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 887,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c20-campanas-y-anuncios-difundidos-segun-tipo-de-medio-de-comunicacion-y-me/data.csv",
+      "target_sha256": "85219674de006a6e838459782db2fb3a2cd837e63c2996e4ef0deaf845945f74"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

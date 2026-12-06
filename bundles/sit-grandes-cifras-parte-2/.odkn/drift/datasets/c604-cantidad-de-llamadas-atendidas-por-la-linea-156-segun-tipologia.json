@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c604-cantidad-de-llamadas-atendidas-por-la-linea-156-segun-tipologia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2342,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 92
+      },
+      "target_ref": "nodes/c604-cantidad-de-llamadas-atendidas-por-la-linea-156-segun-tipologia/data.csv",
+      "target_sha256": "fbb5e211e93d7cbc231e1d34f2b362bbe1505e63702a0b1ca5139c75bebdfcc1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

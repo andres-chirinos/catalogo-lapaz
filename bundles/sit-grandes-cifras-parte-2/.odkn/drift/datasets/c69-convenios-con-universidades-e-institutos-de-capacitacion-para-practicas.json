@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c69-convenios-con-universidades-e-institutos-de-capacitacion-para-practicas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 751,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c69-convenios-con-universidades-e-institutos-de-capacitacion-para-practicas/data.csv",
+      "target_sha256": "bd58a91ed19fe1848a4febfc68413e367c13d35088e6b8895e2276c786f42c43"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

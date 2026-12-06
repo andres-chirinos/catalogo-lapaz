@@ -1,0 +1,22 @@
+name: c380-cantidad-de-espacios-publicos-reordenados-y-recuperados-debido-a-la-re
+title: CANTIDAD DE ESPACIOS PÚBLICOS REORDENADOS Y RECUPERADOS DEBIDO A LA REUBICACIÓN
+  DE PUESTOS DE VENTA, SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE ESPACIOS PÚBLICOS
+  REORDENADOS Y RECUPERADOS DEBIDO A LA REUBICACIÓN DE PUESTOS DE VENTA, SEGÚN MACRODISTRITO,
+  2010 - 2021 (p). Unidad: (En metros cuadrados). Fuente: Despacho Alcalde Municipal
+  - Dirección Municipal de Gobernabilidad.'
+resources:
+- name: c380-cantidad-de-espacios-publicos-reordenados-y-recuperados-debido-a-la-re
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

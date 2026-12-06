@@ -1,0 +1,18 @@
+name: c432-declaratorias-de-patrimonio-inmaterial
+title: DECLARATORIAS DE PATRIMONIO INMATERIAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DECLARATORIAS DE PATRIMONIO INMATERIAL,
+  2010 - 2022 (p). Unidad: (En número). Fuente: Secretaría Municipal de Culturas y
+  Turismo - Dirección de Fomento y Promoción de la Diversidad Cultural y Patrimonio.'
+resources:
+- name: c432-declaratorias-de-patrimonio-inmaterial
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: NOMBRE DE LA DECLARATORIA
+      type: string
+    - name: NÚMERO DE ORDENANZA O LEY MUNICIPAL
+      type: string

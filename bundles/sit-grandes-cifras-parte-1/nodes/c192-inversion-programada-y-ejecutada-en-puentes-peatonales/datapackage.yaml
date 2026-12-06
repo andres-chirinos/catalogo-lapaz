@@ -1,0 +1,20 @@
+name: c192-inversion-programada-y-ejecutada-en-puentes-peatonales
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN PUENTES PEATONALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN PUENTES PEATONALES, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Infraestructura Pública.'
+resources:
+- name: c192-inversion-programada-y-ejecutada-en-puentes-peatonales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

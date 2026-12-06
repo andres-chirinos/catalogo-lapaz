@@ -1,0 +1,20 @@
+name: c381-gremiales-con-puestos-de-venta-modernizados-1-segun-macrodistrito
+title: GREMIALES CON PUESTOS DE VENTA MODERNIZADOS (1) SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GREMIALES CON PUESTOS DE VENTA
+  MODERNIZADOS (1) SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de puestos).
+  Fuente: Despacho Alcalde Municipal - Dirección Municipal de Gobernabilidad.'
+resources:
+- name: c381-gremiales-con-puestos-de-venta-modernizados-1-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

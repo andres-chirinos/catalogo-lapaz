@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c458-estado-de-las-estaciones-integrales-y-modulos-policiales-segun-macrodi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 17855,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 512
+      },
+      "target_ref": "nodes/c458-estado-de-las-estaciones-integrales-y-modulos-policiales-segun-macrodi/data.csv",
+      "target_sha256": "fd0e2849baa8616233b1b1700707f1b37960a56ad16e8c918dc55ddf65b4c2f8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

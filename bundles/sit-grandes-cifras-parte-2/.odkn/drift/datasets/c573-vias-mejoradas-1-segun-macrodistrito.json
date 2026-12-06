@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c573-vias-mejoradas-1-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2876,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c573-vias-mejoradas-1-segun-macrodistrito/data.csv",
+      "target_sha256": "cb6095c449c5c2aff7034ebd3311fe0bbeaff6679b0f59dea3799ef6fab5ded6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

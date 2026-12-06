@@ -1,0 +1,23 @@
+name: c600-puntos-de-monitoreo-geodinamico-geodesico-1-administrados-por-el-gobie
+title: PUNTOS DE MONITOREO GEODINÁMICO GEODÉSICO(1) ADMINISTRADOS POR EL GOBIERNO
+  AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN MACRODISTRITO
+description: 'MUNICIPIO DE LA PAZ: PUNTOS DE MONITOREO GEODINÁMICO GEODÉSICO¹ ADMINISTRADOS
+  POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN MACRODISTRITO, 2022 (p). Unidad:
+  (En número). Fuente: Secretaría Municipal de Resiliencia y Gestión de Vulnerabilidades
+  - Dirección de Análisis del Riesgo y Proyectos Estratégicos - Unidad de Proyectos
+  de Gestión del Riesgo.'
+resources:
+- name: c600-puntos-de-monitoreo-geodinamico-geodesico-1-administrados-por-el-gobie
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

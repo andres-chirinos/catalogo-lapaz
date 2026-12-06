@@ -1,0 +1,20 @@
+name: c72-tasa-de-accidentes-de-funcionarios-municipales-por-tipo
+title: TASA DE ACCIDENTES DE FUNCIONARIOS MUNICIPALES POR TIPO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TASA DE ACCIDENTES DE FUNCIONARIOS
+  MUNICIPALES POR TIPO, 2010 - 2021 (p). Unidad: (En porcentaje). Fuente: Secretaría
+  Municipal de Administración y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c72-tasa-de-accidentes-de-funcionarios-municipales-por-tipo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE ACCIDENTE
+      type: string
+    - name: valor
+      type: string

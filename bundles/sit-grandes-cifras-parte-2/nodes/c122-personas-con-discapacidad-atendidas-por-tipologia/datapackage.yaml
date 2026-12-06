@@ -1,0 +1,21 @@
+name: c122-personas-con-discapacidad-atendidas-por-tipologia
+title: PERSONAS CON DISCAPACIDAD ATENDIDAS POR TIPOLOGÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS CON DISCAPACIDAD ATENDIDAS
+  POR TIPOLOGÍA, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaria Municipal
+  de Desarrollo Humano -Dirección de Atención Social Integral -Unidad de Personas
+  con Discapacidad.'
+resources:
+- name: c122-personas-con-discapacidad-atendidas-por-tipologia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

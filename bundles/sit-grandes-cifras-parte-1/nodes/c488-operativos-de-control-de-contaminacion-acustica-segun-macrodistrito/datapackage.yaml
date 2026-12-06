@@ -1,0 +1,20 @@
+name: c488-operativos-de-control-de-contaminacion-acustica-segun-macrodistrito
+title: OPERATIVOS DE CONTROL DE CONTAMINACIÓN ACÚSTICA SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: OPERATIVOS DE CONTROL DE CONTAMINACIÓN
+  ACÚSTICA SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de operativos).
+  Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c488-operativos-de-control-de-contaminacion-acustica-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c585-personal-docente-en-educacion-regular-segun-nivel-y-categoria
+title: PERSONAL DOCENTE EN EDUCACIÓN REGULAR SEGÚN NIVEL Y CATEGORÍA
+description: 'DEPARTAMENTO DE LA PAZ: PERSONAL DOCENTE EN EDUCACIÓN REGULAR SEGÚN
+  NIVEL Y CATEGORÍA , 2010 - 2022 (p). Unidad: (En número de personas). Fuente: Ministerio
+  de Educación.'
+resources:
+- name: c585-personal-docente-en-educacion-regular-segun-nivel-y-categoria
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: Nivel/Categoría
+      type: string
+    - name: valor
+      type: string

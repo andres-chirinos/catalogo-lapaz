@@ -1,0 +1,22 @@
+name: c176-ninos-controlados-en-crecimiento-y-desarrollo-1-segun-redes-municipale
+title: NIÑOS CONTROLADOS EN CRECIMIENTO Y DESARROLLO (1) SEGÚN REDES MUNICIPALES DE
+  SALUD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NIÑOS CONTROLADOS EN CRECIMIENTO
+  Y DESARROLLO (1) SEGÚN REDES MUNICIPALES DE SALUD, 2010 - 2021 (p). Unidad: (En
+  número). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud
+  y Deportes.'
+resources:
+- name: c176-ninos-controlados-en-crecimiento-y-desarrollo-1-segun-redes-municipale
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: RED
+      type: string
+    - name: valor
+      type: string

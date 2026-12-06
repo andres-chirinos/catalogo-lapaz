@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c149-carrera-pedestre-jovenes-lideres-segun-categoria",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5744,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c149-carrera-pedestre-jovenes-lideres-segun-categoria/data.csv",
+      "target_sha256": "da909136aa48598653ba6bfe947029cc1532a4628269bbba277f719182dd1bcd"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

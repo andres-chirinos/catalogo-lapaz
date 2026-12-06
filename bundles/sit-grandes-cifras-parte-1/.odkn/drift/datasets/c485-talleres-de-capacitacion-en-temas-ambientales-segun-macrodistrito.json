@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c485-talleres-de-capacitacion-en-temas-ambientales-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2357,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c485-talleres-de-capacitacion-en-temas-ambientales-segun-macrodistrito/data.csv",
+      "target_sha256": "18931948cda8bb1b6c818f310e7c0be7460f35e6a3b01a58daca1622677ad29d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

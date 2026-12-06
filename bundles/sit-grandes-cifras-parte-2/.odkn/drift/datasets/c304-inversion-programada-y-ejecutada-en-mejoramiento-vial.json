@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c304-inversion-programada-y-ejecutada-en-mejoramiento-vial",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 706,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c304-inversion-programada-y-ejecutada-en-mejoramiento-vial/data.csv",
+      "target_sha256": "effb26f2f8a59fe028ed4a184c773a6c19e2417694e47d99fd08e984b231d47f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

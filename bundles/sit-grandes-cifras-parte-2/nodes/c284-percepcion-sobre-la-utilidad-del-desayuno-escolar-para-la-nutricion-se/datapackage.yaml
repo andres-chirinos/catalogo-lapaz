@@ -1,0 +1,23 @@
+name: c284-percepcion-sobre-la-utilidad-del-desayuno-escolar-para-la-nutricion-se
+title: PERCEPCIÓN SOBRE LA UTILIDAD DEL DESAYUNO ESCOLAR PARA LA NUTRICIÓN, SEGÚN
+  MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERCEPCIÓN SOBRE LA UTILIDAD
+  DEL DESAYUNO ESCOLAR PARA LA NUTRICIÓN, SEGÚN MACRODISTRITO, 2011, 2012, 2014 y
+  2016. Unidad: (En porcentaje). Fuente: Secretaría Municipal de Planificación - Dirección
+  de Investigación, Información y Estadísticas Municipales - Encuesta Municipal SISMA
+  2011, 2012, 2014 y 2016.'
+resources:
+- name: c284-percepcion-sobre-la-utilidad-del-desayuno-escolar-para-la-nutricion-se
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

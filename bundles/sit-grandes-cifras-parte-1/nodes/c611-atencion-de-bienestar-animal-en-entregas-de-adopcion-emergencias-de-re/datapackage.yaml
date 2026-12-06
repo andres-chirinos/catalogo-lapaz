@@ -1,0 +1,22 @@
+name: c611-atencion-de-bienestar-animal-en-entregas-de-adopcion-emergencias-de-re
+title: ATENCIÓN DE BIENESTAR ANIMAL EN ENTREGAS DE ADOPCIÓN, EMERGENCIAS DE RESCATE
+  DE CANES Y REGISTRO DE CARNETIZACIÓN DE MASCOTA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ATENCIÓN DE BIENESTAR ANIMAL,
+  2015-2022 (p). Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano
+  -Dirección de Atención Social Integral -Unidad de Atención Integral de Animales
+  y Zoonosis.'
+resources:
+- name: c611-atencion-de-bienestar-animal-en-entregas-de-adopcion-emergencias-de-re
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

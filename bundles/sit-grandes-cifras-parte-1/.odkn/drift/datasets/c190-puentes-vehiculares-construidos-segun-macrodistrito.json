@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c190-puentes-vehiculares-construidos-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2183,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 130
+      },
+      "target_ref": "nodes/c190-puentes-vehiculares-construidos-segun-macrodistrito/data.csv",
+      "target_sha256": "e7f3aa0e41ac5c58078da8883e44789d5737a8dbbd3b8bb39f07b91d6458ef6c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

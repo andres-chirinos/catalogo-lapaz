@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c595-tasa-de-letalidad-de-covid-19-por-mes-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 502,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 35
+      },
+      "target_ref": "nodes/c595-tasa-de-letalidad-de-covid-19-por-mes-segun-macrodistrito/data.csv",
+      "target_sha256": "8e04b771097c2f79e9b566c6b87e2aac80a92d9a438ca448ba506f27a8d28325"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

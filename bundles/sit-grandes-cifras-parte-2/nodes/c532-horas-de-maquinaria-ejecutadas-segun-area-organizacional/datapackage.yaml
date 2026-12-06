@@ -1,0 +1,20 @@
+name: c532-horas-de-maquinaria-ejecutadas-segun-area-organizacional
+title: HORAS DE MAQUINARIA EJECUTADAS SEGÚN ÁREA ORGANIZACIONAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: HORAS DE MAQUINARIA EJECUTADAS
+  SEGÚN ÁREA ORGANIZACIONAL, 2010 - 2021 (p). Unidad: (En número de horas). Fuente:
+  Entidad Descentralizada Municipal de Maquinaria y Equipo.'
+resources:
+- name: c532-horas-de-maquinaria-ejecutadas-segun-area-organizacional
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ÁREA ORGANIZACIONAL
+      type: string
+    - name: valor
+      type: string

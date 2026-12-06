@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c537-cobro-a-pasajeros-por-uso-de-terminal-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10989,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 384
+      },
+      "target_ref": "nodes/c537-cobro-a-pasajeros-por-uso-de-terminal-segun-mes/data.csv",
+      "target_sha256": "67d37f4717a1ff49e6b6323023da59b0a84cffa35677012a8c6e87f173856dc8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

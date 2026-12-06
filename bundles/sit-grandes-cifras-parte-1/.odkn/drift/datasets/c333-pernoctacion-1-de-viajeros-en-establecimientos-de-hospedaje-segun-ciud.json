@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c333-pernoctacion-1-de-viajeros-en-establecimientos-de-hospedaje-segun-ciud",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2585,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 108
+      },
+      "target_ref": "nodes/c333-pernoctacion-1-de-viajeros-en-establecimientos-de-hospedaje-segun-ciud/data.csv",
+      "target_sha256": "618b88c089756caa99c4cb533037911a0f9374ea76af6c696c166c721dda06cb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

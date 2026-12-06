@@ -1,0 +1,20 @@
+name: c21-transmisiones-institucionales-realizadas-segun-tipo-de-medio-de-comunic
+title: TRANSMISIONES INSTITUCIONALES REALIZADAS SEGÚN TIPO DE MEDIO DE COMUNICACIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TRANSMISIONES INSTITUCIONALES
+  REALIZADAS, SEGÚN TIPO DE MEDIO DE COMUNICACIÓN, 2016 - 2021 (p). Unidad: (En número).
+  Fuente: Despacho Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c21-transmisiones-institucionales-realizadas-segun-tipo-de-medio-de-comunic
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE MEDIO DE COMUNICACIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c545-listado-de-lineas-de-transporte-que-utilizan-la-terminal-de-buses-mina
+title: LISTADO DE LÍNEAS DE TRANSPORTE QUE UTILIZAN LA TERMINAL DE BUSES MINASA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE LÍNEAS DE TRANSPORTE
+  QUE UTILIZAN LA TERMINAL DE BUSES MINASA, 2021 (p). Unidad: N/D. Fuente: Entidad
+  Descentralizada Municipal Terminal de Buses La Paz - Terminal de Buses Minasa.'
+resources:
+- name: c545-listado-de-lineas-de-transporte-que-utilizan-la-terminal-de-buses-mina
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: NOMBRE O RAZÓN SOCIAL
+      type: string
+    - name: DESTINO
+      type: string

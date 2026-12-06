@@ -1,0 +1,50 @@
+name: c129-casos-registrados-en-los-servicios-legales-integrales-por-tipo-de-caso
+title: CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES, POR TIPO DE CASO SEGÚN
+  MACRODISTRITO DE PROCEDENCIA DE LA VÍCTIMA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS REGISTRADOS EN LOS SERVICIOS
+  LEGALES INTEGRALES, POR TIPO DE CASO SEGÚN MACRODISTRITO DE PROCEDENCIA DE LA VÍCTIMA,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo
+  Humano -Dirección de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c129-casos-registrados-en-los-servicios-legales-integrales-por-tipo-de-caso
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: SIN DATO
+      type: string
+    - name: FÍSICA
+      type: string
+    - name: PSICOLÓGICA
+      type: string
+    - name: FÍSICA Y PSICOLÓGICA
+      type: string
+    - name: SEXUAL
+      type: string
+    - name: FÍSICA Y SEXUAL
+      type: string
+    - name: PSICOLÓGICA Y SEXUAL
+      type: string
+    - name: FÍSICA, PSICOLÓGICA Y SEXUAL
+      type: string
+    - name: FEMINICIDIO
+      type: string
+    - name: PATRIMONIAL Y ECONOMICA
+      type: string
+    - name: LABORAL
+      type: string
+    - name: CONTRA LOS DERECHOS Y LA LIBERTAD SEXUAL
+      type: string
+    - name: SISTEMA EDUCATIVO
+      type: string
+    - name: INSTITUCIONAL
+      type: string
+    - name: FAMILIA
+      type: string
+    - name: OTRO TIPO
+      type: string

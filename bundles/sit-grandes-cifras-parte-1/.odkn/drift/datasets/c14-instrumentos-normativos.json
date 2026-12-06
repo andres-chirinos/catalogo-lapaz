@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c14-instrumentos-normativos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3800,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c14-instrumentos-normativos/data.csv",
+      "target_sha256": "c83808d3bee49550732541a52589e299faa9874921c837f2bbaae497694f194a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

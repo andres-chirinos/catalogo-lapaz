@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c77-contratos-ordenes-de-compra-y-ordenes-de-servicio-del-gamlp-por-modalid",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 18394,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 360
+      },
+      "target_ref": "nodes/c77-contratos-ordenes-de-compra-y-ordenes-de-servicio-del-gamlp-por-modalid/data.csv",
+      "target_sha256": "f7ab4f2fec5220bc51e93b2ac5fecd0facf0be886d8f73f3adee4fff6e71ab1f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

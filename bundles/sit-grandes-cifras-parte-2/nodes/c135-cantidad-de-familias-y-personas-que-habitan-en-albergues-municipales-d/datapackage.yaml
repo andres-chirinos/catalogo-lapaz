@@ -1,0 +1,24 @@
+name: c135-cantidad-de-familias-y-personas-que-habitan-en-albergues-municipales-d
+title: CANTIDAD DE FAMILIAS Y PERSONAS QUE HABITAN EN ALBERGUES MUNICIPALES DE EMERGENCIA,
+  POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE FAMILIAS Y PERSONAS
+  QUE HABITAN EN ALBERGUES MUNICIPALES DE EMERGENCIA, POR MACRODISTRITO, 2011 - 2021
+  (p). Unidad: (En número de familias y personas). Fuente: Secretaria Municipal de
+  Desarrollo Humano -Dirección de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c135-cantidad-de-familias-y-personas-que-habitan-en-albergues-municipales-d
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ALBERGUES MUNICIPALES DE EMERGENCIA
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

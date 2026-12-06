@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c320-inversion-programada-y-ejecutada-en-museos-municipales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 633,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c320-inversion-programada-y-ejecutada-en-museos-municipales/data.csv",
+      "target_sha256": "dc62c26fa33c4ca24f92e67b88c9b78e1770dfe262185628fc4b65ccc070d9b7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

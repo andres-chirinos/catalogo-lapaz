@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c194-casos-de-emergencia-reportados-a-la-red-114-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3309,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c194-casos-de-emergencia-reportados-a-la-red-114-segun-mes/data.csv",
+      "target_sha256": "3f7c925270ed14aed7751e35983a9938fd489ccb5acd7e315c828ef79425ab77"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

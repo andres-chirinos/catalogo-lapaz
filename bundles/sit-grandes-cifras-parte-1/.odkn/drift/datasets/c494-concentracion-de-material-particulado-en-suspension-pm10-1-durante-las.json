@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c494-concentracion-de-material-particulado-en-suspension-pm10-1-durante-las",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2187,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c494-concentracion-de-material-particulado-en-suspension-pm10-1-durante-las/data.csv",
+      "target_sha256": "9abfc463ac4260fd65d26953713b094a7268ccee64cf1616b4975035b8aa2fb9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

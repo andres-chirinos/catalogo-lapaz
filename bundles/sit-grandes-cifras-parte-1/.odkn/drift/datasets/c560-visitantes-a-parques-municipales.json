@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c560-visitantes-a-parques-municipales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4340,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c560-visitantes-a-parques-municipales/data.csv",
+      "target_sha256": "fa97ad70d4eaf70326f4b5d0efce8aa44c7608f71cb4961fa63606f209f5cf99"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

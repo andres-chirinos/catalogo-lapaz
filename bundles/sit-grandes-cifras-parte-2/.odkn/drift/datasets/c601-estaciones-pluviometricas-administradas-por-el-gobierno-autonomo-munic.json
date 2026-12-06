@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c601-estaciones-pluviometricas-administradas-por-el-gobierno-autonomo-munic",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 480,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 24
+      },
+      "target_ref": "nodes/c601-estaciones-pluviometricas-administradas-por-el-gobierno-autonomo-munic/data.csv",
+      "target_sha256": "8d1783ad03648fbb644ef778092f7acaf2c07a78b8fefd9298656c7731c17d7a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

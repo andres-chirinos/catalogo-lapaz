@@ -1,0 +1,22 @@
+name: c158-inversion-programada-y-ejecutada-en-infraestructura-y-promocion-de-la
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN INFRAESTRUCTURA Y PROMOCIÓN DE LA ACTIVIDAD
+  DEPORTIVA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN INFRAESTRUCTURA Y PROMOCIÓN DE LA ACTIVIDAD DEPORTIVA, 2010 - 2021 (p). Unidad:
+  (En bolivianos). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de
+  Salud y Deportes.'
+resources:
+- name: c158-inversion-programada-y-ejecutada-en-infraestructura-y-promocion-de-la
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,19 @@
+name: c583-satisfaccion-general-de-los-usuarios-de-la-paz-bus-pumakatari
+title: SATISFACCIÓN GENERAL DE LOS USUARIOS DE "LA PAZ BUS - PUMAKATARI"
+description: 'SATISFACCIÓN GENERAL DE LOS USUARIOS DE "LA PAZ BUS - PUMAKATARI". Unidad:
+  (En porcentaje). Fuente: Servicio de Transporte Municipal.'
+resources:
+- name: c583-satisfaccion-general-de-los-usuarios-de-la-paz-bus-pumakatari
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: COMPONENTE DE SATISFACCION
+      type: string
+    - name: valor
+      type: string

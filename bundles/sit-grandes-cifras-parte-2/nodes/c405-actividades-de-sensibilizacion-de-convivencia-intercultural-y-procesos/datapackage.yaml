@@ -1,0 +1,22 @@
+name: c405-actividades-de-sensibilizacion-de-convivencia-intercultural-y-procesos
+title: ACTIVIDADES DE SENSIBILIZACIÓN DE CONVIVENCIA INTERCULTURAL Y PROCESOS FORMATIVOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACTIVIDADES DE SENSIBILIZACIÓN
+  DE CONVIVENCIA INTERCULTURAL Y PROCESOS FORMATIVOS, 2012 - 2021 (p). Unidad: (En
+  número). Fuente: Secretaría Municipal de Culturas.'
+resources:
+- name: c405-actividades-de-sensibilizacion-de-convivencia-intercultural-y-procesos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DETALLE
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

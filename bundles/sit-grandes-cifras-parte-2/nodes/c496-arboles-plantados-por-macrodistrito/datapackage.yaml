@@ -1,0 +1,20 @@
+name: c496-arboles-plantados-por-macrodistrito
+title: ÁRBOLES PLANTADOS POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ÁRBOLES PLANTADOS POR MACRODISTRITO,
+  2010 - 2022. Unidad: (En número). Fuente: Autoridad Ambiental Municipal - Unidad
+  de Biodiversidad y Conservación.'
+resources:
+- name: c496-arboles-plantados-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

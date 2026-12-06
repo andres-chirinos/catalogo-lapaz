@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c592-casos-confirmados-de-covid-19-por-mes-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1574,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 34
+      },
+      "target_ref": "nodes/c592-casos-confirmados-de-covid-19-por-mes-segun-macrodistrito/data.csv",
+      "target_sha256": "434faabb3e269582f1442d9538d102ab730feb35cfd7ffa81db4056605c94feb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

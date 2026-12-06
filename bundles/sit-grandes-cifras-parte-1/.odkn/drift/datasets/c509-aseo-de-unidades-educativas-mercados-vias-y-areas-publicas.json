@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c509-aseo-de-unidades-educativas-mercados-vias-y-areas-publicas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3622,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c509-aseo-de-unidades-educativas-mercados-vias-y-areas-publicas/data.csv",
+      "target_sha256": "b420f0dcf82527541ec4020d35795b53e3d3a6bc57fa01ffc6c602d4f36fe8da"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

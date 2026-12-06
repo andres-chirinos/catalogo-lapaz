@@ -1,0 +1,21 @@
+name: c96-personas-beneficiadas-de-los-centros-de-informacion-para-jovenes
+title: PERSONAS BENEFICIADAS DE LOS CENTROS DE INFORMACIÓN PARA JÓVENES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS BENEFICIADAS DE LOS
+  CENTROS DE INFORMACIÓN PARA JÓVENES, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  –Instituto de la Juventud.'
+resources:
+- name: c96-personas-beneficiadas-de-los-centros-de-informacion-para-jovenes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

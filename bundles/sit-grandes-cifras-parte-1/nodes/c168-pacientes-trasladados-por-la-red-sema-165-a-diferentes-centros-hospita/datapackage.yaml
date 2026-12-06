@@ -1,0 +1,23 @@
+name: c168-pacientes-trasladados-por-la-red-sema-165-a-diferentes-centros-hospita
+title: PACIENTES TRASLADADOS POR LA RED SEMA 165 A DIFERENTES CENTROS HOSPITALARIOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PACIENTES TRASLADADOS POR LA
+  RED SEMA 165 A DIFERENTES CENTROS HOSPITALARIOS, 2010 - 2021 (p). Unidad: (En número
+  y porcentaje). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de
+  Salud y Deportes.'
+resources:
+- name: c168-pacientes-trasladados-por-la-red-sema-165-a-diferentes-centros-hospita
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESTINO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

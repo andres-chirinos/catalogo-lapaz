@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c523-eventos-de-capacitacion-a-servidoras-y-servidores-municipales-en-coord",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9545,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 125
+      },
+      "target_ref": "nodes/c523-eventos-de-capacitacion-a-servidoras-y-servidores-municipales-en-coord/data.csv",
+      "target_sha256": "5631c0470f87da40a5315578d747b3fcd1e5a7f44accb8e79bc854bec8c5bdf5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

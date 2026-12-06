@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c57-cantidad-y-valor-de-los-bienes-patrimoniales-en-terrenos-segun-macrodis",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8969,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 288
+      },
+      "target_ref": "nodes/c57-cantidad-y-valor-de-los-bienes-patrimoniales-en-terrenos-segun-macrodis/data.csv",
+      "target_sha256": "1568f5970350e1f78ae9a4bc21e0272db0a178e72f58fe9fafa899a2e86c2f1e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

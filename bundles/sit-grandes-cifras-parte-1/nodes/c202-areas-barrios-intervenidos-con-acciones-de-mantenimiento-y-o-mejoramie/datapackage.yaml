@@ -1,0 +1,22 @@
+name: c202-areas-barrios-intervenidos-con-acciones-de-mantenimiento-y-o-mejoramie
+title: ÁREAS/BARRIOS INTERVENIDOS CON ACCIONES DE MANTENIMIENTO Y/O MEJORAMIENTO,
+  SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ÁREAS INTERVENIDAS A TRAVÉS DEL
+  PLAN INTEGRAL DE BARRIOS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número
+  de áreas intervenidas). Fuente: Secretaría Municipal de Infraestructura Pública
+  - Dirección de Mantenimiento.'
+resources:
+- name: c202-areas-barrios-intervenidos-con-acciones-de-mantenimiento-y-o-mejoramie
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

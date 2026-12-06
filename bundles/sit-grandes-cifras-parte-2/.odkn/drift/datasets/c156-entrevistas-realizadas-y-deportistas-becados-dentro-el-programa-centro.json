@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c156-entrevistas-realizadas-y-deportistas-becados-dentro-el-programa-centro",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2366,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 54
+      },
+      "target_ref": "nodes/c156-entrevistas-realizadas-y-deportistas-becados-dentro-el-programa-centro/data.csv",
+      "target_sha256": "cfd38f353058991ef4f820222398227cb9aa139141908bf09649da2116a81ea0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,22 @@
+name: c62-personal-de-planta-por-sexo-segun-grupo-de-edad
+title: PERSONAL DE PLANTA POR SEXO SEGÚN GRUPO DE EDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAL DE PLANTA POR SEXO SEGÚN
+  GRUPO DE EDAD, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaria Municipal
+  de Administración y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c62-personal-de-planta-por-sexo-segun-grupo-de-edad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EDAD
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

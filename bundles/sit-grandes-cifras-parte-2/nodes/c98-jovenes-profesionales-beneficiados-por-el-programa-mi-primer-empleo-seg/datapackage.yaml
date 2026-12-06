@@ -1,0 +1,22 @@
+name: c98-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-seg
+title: JÓVENES PROFESIONALES BENEFICIADOS POR EL PROGRAMA "MI PRIMER EMPLEO" SEGÚN
+  ÁREA FUNCIONAL DE DESTINO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: JÓVENES PROFESIONALES BENEFICIADOS
+  POR EL PROGRAMA "MI PRIMER EMPLEO" SEGÚN ÁREA FUNCIONAL DE DESTINO, 2011 - 2021
+  (p). Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral –Instituto de la Juventud.'
+resources:
+- name: c98-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-seg
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: UNIDAD EJECUTORA
+      type: string
+    - name: valor
+      type: string

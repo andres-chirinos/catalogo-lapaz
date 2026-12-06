@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c406-actividades-de-exposicion-de-gigantografias-en-la-galeria-arte-al-aire",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 796,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c406-actividades-de-exposicion-de-gigantografias-en-la-galeria-arte-al-aire/data.csv",
+      "target_sha256": "b9416707c4ac48af24ebe7e16bdc63b52a91291c070e8bb6318aa122b503c440"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

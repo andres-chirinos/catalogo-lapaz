@@ -1,0 +1,22 @@
+name: c15-decretos-municipales-promulgados
+title: DECRETOS MUNICIPALES PROMULGADOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DECRETOS MUNICIPALES PROMULGADOS,
+  2013 - 2023 (p). Unidad: (En número). Fuente: Despacho Alcalde Municipal - Dirección
+  General de Asuntos Jurídicos.'
+resources:
+- name: c15-decretos-municipales-promulgados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DECRETO MUNICIPAL
+      type: string
+    - name: FECHA
+      type: string
+    - name: DETALLE
+      type: string
+    - name: col_4
+      type: string

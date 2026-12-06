@@ -1,0 +1,23 @@
+name: c285-prevalencia-de-inseguridad-alimentaria-en-los-hogares
+title: PREVALENCIA DE INSEGURIDAD ALIMENTARIA EN LOS HOGARES
+description: 'MUNICIPIO DE LA PAZ: PREVALENCIA DE INSEGURIDAD ALIMENTARIA EN LOS HOGARES,
+  2018. Unidad: (En porcentaje). Fuente: Secretaría Municipal de Planificación - Dirección
+  de Investigación, Información y Estadísticas Municipales - Encuesta Municipal de
+  Hogares 2018 y 2023.'
+resources:
+- name: c285-prevalencia-de-inseguridad-alimentaria-en-los-hogares
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: categoria
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

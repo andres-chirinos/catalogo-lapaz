@@ -1,0 +1,21 @@
+name: c322-personas-con-alguna-discapacidad
+title: PERSONAS CON ALGUNA DISCAPACIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS CON ALGUNA DISCAPACIDAD,
+  2018. Unidad: (En porcentaje). Fuente: Secretaría Municipal de Planificación - Dirección
+  de Investigación, Información y Estadísticas Municipales - Encuesta Municipal de
+  Hogares, 2023.'
+resources:
+- name: c322-personas-con-alguna-discapacidad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

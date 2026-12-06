@@ -1,0 +1,22 @@
+name: c518-cantidad-de-supervisiones-al-proceso-de-distribucion-del-alimento-comp
+title: CANTIDAD DE SUPERVISIONES AL PROCESO DE DISTRIBUCIÓN DEL ALIMENTO COMPLEMENTARIO
+  ESCOLAR EN EL ÁREA RURAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE SUPERVISIONES AL
+  PROCESO DE DISTRIBUCIÓN DEL ALIMENTO COMPLEMENTARIO ESCOLAR EN EL ÁREA RURAL, 2010
+  - 2021 (p). Unidad: (En número de veces). Fuente: Sistema de Regulación y Supervisión
+  Municipal.'
+resources:
+- name: c518-cantidad-de-supervisiones-al-proceso-de-distribucion-del-alimento-comp
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: valor
+      type: string

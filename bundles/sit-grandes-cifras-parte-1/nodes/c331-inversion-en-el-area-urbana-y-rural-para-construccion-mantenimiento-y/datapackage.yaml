@@ -1,0 +1,23 @@
+name: c331-inversion-en-el-area-urbana-y-rural-para-construccion-mantenimiento-y
+title: INVERSIÓN EN EL ÁREA URBANA Y RURAL PARA CONSTRUCCIÓN, MANTENIMIENTO Y FORTALECIMIENTO
+  DE ESPACIOS TURÍSTICOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN EN EL ÁREA URBANA Y
+  RURAL PARA CONSTRUCCIÓN, MANTENIMIENTO Y FORTALECIMIENTO DE ESPACIOS TURÍSTICOS,
+  2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Municipal de Planificación
+  - Dirección de Investigación, Información y Estadísticas Municipales - Base Físico
+  Financiera - Área línea base de Turismo.'
+resources:
+- name: c331-inversion-en-el-area-urbana-y-rural-para-construccion-mantenimiento-y
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: PROYECTOS
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,19 @@
+name: c50-equipos-de-computacion-adquiridos-por-el-gamlp
+title: EQUIPOS DE COMPUTACIÓN ADQUIRIDOS POR EL GAMLP
+description: 'GEQUIPOS DE COMPUTACIÓN ADQUIRIDOS POR EL GAMLP. Unidad: (En número).
+  Fuente: Secretaría Ejecutiva Municipal Gestión Eficiente - Dirección de Tecnologías.'
+resources:
+- name: c50-equipos-de-computacion-adquiridos-por-el-gamlp
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN Y NIVEL JERÁRQUICO
+      type: string
+    - name: valor
+      type: string

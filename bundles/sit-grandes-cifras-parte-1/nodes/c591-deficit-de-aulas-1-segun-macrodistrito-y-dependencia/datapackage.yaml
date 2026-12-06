@@ -1,0 +1,21 @@
+name: c591-deficit-de-aulas-1-segun-macrodistrito-y-dependencia
+title: DÉFICIT DE AULAS (1) SEGÚN MACRODISTRITO Y DEPENDENCIA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DÉFICIT DE AULAS (1) SEGÚN MACRODISTRITO
+  Y DEPENDENCIA, 2010 - 2022 (p). Unidad: (En número de aulas). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales.'
+resources:
+- name: c591-deficit-de-aulas-1-segun-macrodistrito-y-dependencia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DEPENDENCIA
+      type: string
+    - name: valor
+      type: string

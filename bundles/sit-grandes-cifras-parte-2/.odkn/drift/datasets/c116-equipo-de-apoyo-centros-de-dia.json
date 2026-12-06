@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c116-equipo-de-apoyo-centros-de-dia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 766,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 36
+      },
+      "target_ref": "nodes/c116-equipo-de-apoyo-centros-de-dia/data.csv",
+      "target_sha256": "1942e371127c456008bb48ad4492c147bc604b34d56c2edcbbd143434b376b75"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

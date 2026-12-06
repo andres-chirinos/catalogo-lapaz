@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c520-inversion-programada-y-ejecutada-por-el-siremu",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 642,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c520-inversion-programada-y-ejecutada-por-el-siremu/data.csv",
+      "target_sha256": "716ce36fe27d09dcd763bac2faf714e536c0f0b2c2d23083652c1f77d928854d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

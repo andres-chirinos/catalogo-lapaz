@@ -1,0 +1,22 @@
+name: c3-declaratorias-reconocimientos-declaratoria-de-hijo-predilecto-distincion
+title: DECLARATORIAS, RECONOCIMIENTOS, DECLARATORIA DE HIJO PREDILECTO, DISTINCIONES
+  Y CONDECORACIONES A CIUDADANOS NOTABLES O INSTITUCIONES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DECLARATORIAS, RECONOCIMIENTOS,
+  DECLARATORIA DE HIJO PREDILECTO, DISTINCIONES Y CONDECORACIONES A CIUDADANOS NOTABLES
+  O INSTITUCIONES, 2010 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde
+  Municipal - Unidad de Gabinete.'
+resources:
+- name: c3-declaratorias-reconocimientos-declaratoria-de-hijo-predilecto-distincion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

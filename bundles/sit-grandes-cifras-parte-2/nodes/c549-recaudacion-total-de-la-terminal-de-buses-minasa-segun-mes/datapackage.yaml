@@ -1,0 +1,21 @@
+name: c549-recaudacion-total-de-la-terminal-de-buses-minasa-segun-mes
+title: RECAUDACIÓN TOTAL DE LA TERMINAL DE BUSES MINASA SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIÓN TOTAL (PASAJEROS,
+  BUSES, VEHÍCULOS, PARQUEO, MINGITORIOS Y AUTORIZACIONES) DE LA TERMINAL DE BUSES
+  MINASA SEGÚN MES, 2017 - 2021 (p). Unidad: (En bolivianos). Fuente: Entidad Descentralizada
+  Municipal Terminal de Buses La Paz - Terminal Minasa.'
+resources:
+- name: c549-recaudacion-total-de-la-terminal-de-buses-minasa-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

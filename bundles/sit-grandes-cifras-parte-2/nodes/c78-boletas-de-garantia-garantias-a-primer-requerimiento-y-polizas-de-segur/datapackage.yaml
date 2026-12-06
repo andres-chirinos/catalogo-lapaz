@@ -1,0 +1,22 @@
+name: c78-boletas-de-garantia-garantias-a-primer-requerimiento-y-polizas-de-segur
+title: BOLETAS DE GARANTÍA, GARANTÍAS A PRIMER REQUERIMIENTO Y PÓLIZAS DE SEGURO DE
+  CAUCIÓN SEGÚN DESCRIPCIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GARANTÍAS (BOLETAS DE GARANTÍA,
+  GARANTÍAS A PRIMER REQUERIMIENTO Y PÓLIZAS DE SEGURO DE CAUCIÓN) SEGÚN DESCRIPCIÓN,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Ejecutiva Municipal - Dirección
+  de Licitaciones y Contrataciones.'
+resources:
+- name: c78-boletas-de-garantia-garantias-a-primer-requerimiento-y-polizas-de-segur
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

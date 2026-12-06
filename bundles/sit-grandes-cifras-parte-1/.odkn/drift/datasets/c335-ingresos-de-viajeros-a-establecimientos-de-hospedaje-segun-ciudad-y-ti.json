@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c335-ingresos-de-viajeros-a-establecimientos-de-hospedaje-segun-ciudad-y-ti",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 922,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c335-ingresos-de-viajeros-a-establecimientos-de-hospedaje-segun-ciudad-y-ti/data.csv",
+      "target_sha256": "5e3f68520b0a279d8b2448564524a605b77cea7cae9438cca528627afc05abf2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

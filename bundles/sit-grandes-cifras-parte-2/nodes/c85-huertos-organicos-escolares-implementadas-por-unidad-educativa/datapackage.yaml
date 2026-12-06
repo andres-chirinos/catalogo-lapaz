@@ -1,0 +1,20 @@
+name: c85-huertos-organicos-escolares-implementadas-por-unidad-educativa
+title: HUERTOS ORGÁNICOS ESCOLARES IMPLEMENTADAS POR UNIDAD EDUCATIVA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: HUERTOS ORGÁNICOS ESCOLARES IMPLEMENTADAS
+  POR UNIDAD EDUCATIVA, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Desarrollo Humano - Dirección de Educación.'
+resources:
+- name: c85-huertos-organicos-escolares-implementadas-por-unidad-educativa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: UNIDADES EDUCATIVAS
+      type: string
+    - name: valor
+      type: string

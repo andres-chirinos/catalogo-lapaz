@@ -1,0 +1,20 @@
+name: c330-internaciones-hospitalarias-segun-ingresos-egresos-fallecidos-y-dias-c
+title: INTERNACIONES HOSPITALARIAS SEGÚN INGRESOS, EGRESOS, FALLECIDOS Y DÍAS CAMA
+description: 'MUNICIPIO DE LA PAZ: INTERNACIONES HOSPITALARIAS POR GESTIÓN SEGÚN INGRESOS,
+  EGRESOS, FALLECIDOS Y DÍAS CAMA, 2010 - 2021 (p). Unidad: (En número). Fuente: Ministerio
+  de Salud y Deportes - Sistema Nacional de Información de Salud.'
+resources:
+- name: c330-internaciones-hospitalarias-segun-ingresos-egresos-fallecidos-y-dias-c
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INTERNACIONES
+      type: string
+    - name: valor
+      type: string

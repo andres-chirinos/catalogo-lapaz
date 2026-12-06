@@ -1,0 +1,22 @@
+name: c173-tiempo-de-contacto-o-llegada-al-lugar-de-la-solicitud-1-sema-165
+title: TIEMPO DE CONTACTO O LLEGADA AL LUGAR DE LA SOLICITUD (1) SEMA 165
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TIEMPO DE CONTACTO O LLEGADA
+  AL LUGAR DE LA SOLICITUD (1) SEMA 165, 2010 - 2021 (p). Unidad: (En número y porcentaje).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c173-tiempo-de-contacto-o-llegada-al-lugar-de-la-solicitud-1-sema-165
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CONTACTO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

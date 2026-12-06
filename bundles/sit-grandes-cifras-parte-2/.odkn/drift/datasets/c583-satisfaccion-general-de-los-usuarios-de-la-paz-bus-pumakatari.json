@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c583-satisfaccion-general-de-los-usuarios-de-la-paz-bus-pumakatari",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3302,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c583-satisfaccion-general-de-los-usuarios-de-la-paz-bus-pumakatari/data.csv",
+      "target_sha256": "6a45e52377760ab74e1c0fb66b098083b4be445aa616f6961d9cdb62c3b7077e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,22 @@
+name: c514-cantidad-de-raciones-solidas-y-liquidas-del-alimento-complementario-es
+title: CANTIDAD DE RACIONES SÓLIDAS Y LÍQUIDAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR
+  DISTRIBUIDAS POR EMPRESA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE RACIONES SÓLIDAS
+  Y LÍQUIDAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR DISTRIBUIDAS POR EMPRESA, 2010 (1)-
+  2021 (p) (5). Unidad: (En unidades). Fuente: Sistema de Regulación y Supervisión
+  Municipal.'
+resources:
+- name: c514-cantidad-de-raciones-solidas-y-liquidas-del-alimento-complementario-es
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EMPRESAS OPERADORAS
+      type: string
+    - name: valor
+      type: string

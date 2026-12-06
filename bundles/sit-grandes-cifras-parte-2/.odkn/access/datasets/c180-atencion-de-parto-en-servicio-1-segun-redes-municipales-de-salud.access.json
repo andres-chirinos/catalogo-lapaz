@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c180-atencion-de-parto-en-servicio-1-segun-redes-municipales-de-salud",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c180-atencion-de-parto-en-servicio-1-segun-redes-municipales-de-salud/data.csv",
+      "contract_ref": "nodes/c180-atencion-de-parto-en-servicio-1-segun-redes-municipales-de-salud/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-180",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/180",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/180",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c180-atencion-de-parto-en-servicio-1-segun-redes-municipales-de-salud/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c572-cordones-de-acera-construidos-segun-gestion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 318,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c572-cordones-de-acera-construidos-segun-gestion/data.csv",
+      "target_sha256": "469683ff0b425ee3ac15f2ffb2579cac555c77402ce158dfb06f6a91e118996c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

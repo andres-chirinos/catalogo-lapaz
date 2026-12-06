@@ -1,0 +1,24 @@
+name: c523-eventos-de-capacitacion-a-servidoras-y-servidores-municipales-en-coord
+title: EVENTOS DE CAPACITACIÓN A SERVIDORAS Y SERVIDORES MUNICIPALES EN COORDINACIÓN
+  CON ENTIDADES EXTERNAS AL GAMLP
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EVENTOS DE CAPACITACIÓN A SERVIDORAS
+  Y SERVIDORES MUNICIPALES EN COORDINACIÓN CON ENTIDADES EXTERNAS AL GAMLP, 2010 -
+  2022 (p). Unidad: (En número). Fuente: Secretaría Municipal de Administración y
+  Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c523-eventos-de-capacitacion-a-servidoras-y-servidores-municipales-en-coord
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: ENTIDADES
+      type: string
+    - name: CAPACITACIONES
+      type: string
+    - name: Nº DE EVENTOS DE CAPACITACIÓN
+      type: string
+    - name: Nº DE SERVIDORES PÚBLICOS CAPACITADOS
+      type: string

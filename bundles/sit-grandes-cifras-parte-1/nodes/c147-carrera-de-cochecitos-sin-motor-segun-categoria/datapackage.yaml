@@ -1,0 +1,20 @@
+name: c147-carrera-de-cochecitos-sin-motor-segun-categoria
+title: CARRERA DE COCHECITOS SIN MOTOR SEGÚN CATEGORÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CARRERA DE COCHECITOS SIN MOTOR
+  SEGÚN CATEGORÍA, 2010 - 2021 (p). Unidad: (En número de participantes). Fuente:
+  Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c147-carrera-de-cochecitos-sin-motor-segun-categoria
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CATEGORÍA
+      type: string
+    - name: valor
+      type: string

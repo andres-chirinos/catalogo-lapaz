@@ -1,0 +1,20 @@
+name: c361-recaudacion-por-concepto-de-tasa-de-alumbrado-publico
+title: RECAUDACIÓN POR CONCEPTO DE TASA DE ALUMBRADO PÚBLICO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIÓN POR CONCEPTO DE TASA
+  DE ALUMBRADO PÚBLICO, 2010 - 2021. Unidad: (En bolivianos). Fuente: Secretaría Ejecutiva
+  Municipal de Gestión Eficiente - Dirección de Finanzas.'
+resources:
+- name: c361-recaudacion-por-concepto-de-tasa-de-alumbrado-publico
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CONCEPTO
+      type: string
+    - name: valor
+      type: string

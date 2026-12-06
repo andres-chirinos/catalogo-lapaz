@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c392-resultados-globales-de-la-plataforma-de-aceleracion-de-empresas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6261,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c392-resultados-globales-de-la-plataforma-de-aceleracion-de-empresas/data.csv",
+      "target_sha256": "5b2a60607894893de70401d02d12e5127e9b68706475f9a06de38cd15e169609"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

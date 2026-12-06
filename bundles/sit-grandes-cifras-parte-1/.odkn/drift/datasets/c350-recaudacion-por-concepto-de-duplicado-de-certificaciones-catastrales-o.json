@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c350-recaudacion-por-concepto-de-duplicado-de-certificaciones-catastrales-o",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10958,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 384
+      },
+      "target_ref": "nodes/c350-recaudacion-por-concepto-de-duplicado-de-certificaciones-catastrales-o/data.csv",
+      "target_sha256": "2df46eb08c3dfbd690aeff48346b8e96e1fea0c97a4b4abff8fa122d0cf0f67e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

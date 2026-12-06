@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c92-casos-atendidos-a-personas-de-escasos-recursos-en-apoyo-social-segun-ma",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11073,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 450
+      },
+      "target_ref": "nodes/c92-casos-atendidos-a-personas-de-escasos-recursos-en-apoyo-social-segun-ma/data.csv",
+      "target_sha256": "99a366200803c6dde2d7035f376466669061b3f5c1a58737a2d58160e1cfc5e8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

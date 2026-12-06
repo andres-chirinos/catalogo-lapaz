@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c74-cantidad-de-evaluaciones-de-desempeno-de-personal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4239,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 168
+      },
+      "target_ref": "nodes/c74-cantidad-de-evaluaciones-de-desempeno-de-personal/data.csv",
+      "target_sha256": "596fd59b9153d1e5ca3b844c70c236aa2edd0b0e130463fab73596783eef1fee"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

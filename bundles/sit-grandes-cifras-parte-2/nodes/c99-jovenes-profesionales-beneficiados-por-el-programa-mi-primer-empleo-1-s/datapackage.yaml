@@ -1,0 +1,22 @@
+name: c99-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-1-s
+title: JÓVENES PROFESIONALES BENEFICIADOS POR EL PROGRAMA "MI PRIMER EMPLEO" (1) SEGÚN
+  UNIVERSIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: JÓVENES PROFESIONALES BENEFICIADOS
+  POR EL PROGRAMA "MI PRIMER EMPLEO" (1) SEGÚN UNIVERSIDAD, 2012 - 2021 (p). Unidad:
+  (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención
+  Social Integral –Instituto de la Juventud.'
+resources:
+- name: c99-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-1-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: UNIVERSIDAD E INSTITUTOS
+      type: string
+    - name: valor
+      type: string

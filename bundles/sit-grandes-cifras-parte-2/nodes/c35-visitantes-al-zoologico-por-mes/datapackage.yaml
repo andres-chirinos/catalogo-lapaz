@@ -1,0 +1,20 @@
+name: c35-visitantes-al-zoologico-por-mes
+title: VISITANTES AL ZOOLÓGICO POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VISITANTES AL ZOOLÓGICO POR MES,
+  2010 - 2021 (p). Unidad: (En número de visitas). Fuente: Bioparque Municipal Vesty
+  Pakos.'
+resources:
+- name: c35-visitantes-al-zoologico-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

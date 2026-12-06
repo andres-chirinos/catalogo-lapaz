@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c76-contratos-ordenes-de-compra-y-ordenes-de-servicio-realizados-o-ejecutad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 27984,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 560
+      },
+      "target_ref": "nodes/c76-contratos-ordenes-de-compra-y-ordenes-de-servicio-realizados-o-ejecutad/data.csv",
+      "target_sha256": "b26a2aa929e3ee25ae4f2f215f07b6e8824c30ec0936acbd0fc5c5da5df5b9c5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

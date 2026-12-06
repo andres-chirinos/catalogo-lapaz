@@ -1,0 +1,20 @@
+name: c47-programa-de-sensibilizacion-turistica
+title: PROGRAMA DE SENSIBILIZACIÓN TURÍSTICA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROGRAMA DE SENSIBILIZACIÓN TURÍSTICA,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Secretaria Ejecutiva Municipal - Dirección
+  de Actividades Económicas, Promoción de Inversiones y Turismo.'
+resources:
+- name: c47-programa-de-sensibilizacion-turistica
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: PROGRAMA DE SENSIBILIZACIÓN TURÍSTICA
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c534-maquinaria-y-equipos-en-reparacion-segun-mes
+title: MAQUINARIA Y EQUIPOS EN REPARACIÓN SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MAQUINARIA Y EQUIPOS EN REPARACIÓN
+  SEGÚN MES, 2010 - 2021 (p). Unidad: (En número). Fuente: Entidad Descentralizada
+  Municipal de Maquinaria y Equipo.'
+resources:
+- name: c534-maquinaria-y-equipos-en-reparacion-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

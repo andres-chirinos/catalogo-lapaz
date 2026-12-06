@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c146-actividades-y-poblacion-beneficiada-dentro-el-programa-deporte-recreat",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22372,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 416
+      },
+      "target_ref": "nodes/c146-actividades-y-poblacion-beneficiada-dentro-el-programa-deporte-recreat/data.csv",
+      "target_sha256": "bae908c131ab501834d958d614a1c499d50fe7384bc67b729822e6b56958731b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+name: c132-solicitudes-de-albergue-1-atendidas-en-la-linea-156-segun-institucion
+title: SOLICITUDES DE ALBERGUE (1) ATENDIDAS EN LA LÍNEA 156 SEGÚN INSTITUCIÓN SOLICITANTE
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SOLICITUDES DE ALBERGUE (1) ATENDIDAS
+  EN LA LÍNEA 156 SEGÚN INSTITUCIÓN SOLICITANTE, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social
+  Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c132-solicitudes-de-albergue-1-atendidas-en-la-linea-156-segun-institucion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INSTITUCIÓN
+      type: string
+    - name: valor
+      type: string

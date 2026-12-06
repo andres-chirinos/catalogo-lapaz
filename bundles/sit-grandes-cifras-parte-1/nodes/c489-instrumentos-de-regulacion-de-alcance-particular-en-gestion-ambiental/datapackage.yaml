@@ -1,0 +1,20 @@
+name: c489-instrumentos-de-regulacion-de-alcance-particular-en-gestion-ambiental
+title: INSTRUMENTOS DE REGULACIÓN DE ALCANCE PARTICULAR EN GESTIÓN AMBIENTAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INSTRUMENTOS DE REGULACIÓN DE
+  ALCANCE PARTICULAR EN GESTIÓN AMBIENTAL, 2010 - 2021 (p). Unidad: (En número de
+  documentos revisados). Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c489-instrumentos-de-regulacion-de-alcance-particular-en-gestion-ambiental
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: IRAP
+      type: string
+    - name: valor
+      type: string

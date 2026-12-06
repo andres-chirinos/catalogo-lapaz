@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c22-transmisiones-institucionales-realizadas-mediante-redes-sociales-por-me",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1725,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 108
+      },
+      "target_ref": "nodes/c22-transmisiones-institucionales-realizadas-mediante-redes-sociales-por-me/data.csv",
+      "target_sha256": "abdafc6a27b1a54279c7fe84cafd358643ee854a4a55a3e1ea00b39b995aad5b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

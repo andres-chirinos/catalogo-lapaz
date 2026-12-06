@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c512-residuos-solidos-transportados-a-los-rellenos-sanitarios-nuevo-jardin",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4082,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c512-residuos-solidos-transportados-a-los-rellenos-sanitarios-nuevo-jardin/data.csv",
+      "target_sha256": "234c7c10046315b7ebfc0e782ed10758b4e39fac6aad510736095fff85ecef58"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c337-base-empresarial-vigente-segun-tipo-societario",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5430,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c337-base-empresarial-vigente-segun-tipo-societario/data.csv",
+      "target_sha256": "a30f9b57d194a61e44c024c7c641ab9dbfbce0c4670ba5b1e823a2476f9ee458"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

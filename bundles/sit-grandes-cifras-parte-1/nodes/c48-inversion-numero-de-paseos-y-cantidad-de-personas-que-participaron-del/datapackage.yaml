@@ -1,0 +1,22 @@
+name: c48-inversion-numero-de-paseos-y-cantidad-de-personas-que-participaron-del
+title: INVERSIÓN, NÚMERO DE PASEOS Y CANTIDAD DE PERSONAS QUE PARTICIPARON DEL SERVICIO
+  DEL BUS TURÍSTICO GRATUITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN, NÚMERO DE PASEOS Y
+  CANTIDAD DE PERSONAS QUE PARTICIPARON DEL SERVICIO DEL BUS TURÍSTICO GRATUITO, 2010
+  - 2021 (p). Unidad: (En número y bolivianos). Fuente: Secretaria Ejecutiva Municipal-
+  Dirección de Actividades Económicas, Promoción de Inversiones y Turismo.'
+resources:
+- name: c48-inversion-numero-de-paseos-y-cantidad-de-personas-que-participaron-del
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: BUS TURÍSTICO GRATUITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c131-casos-registrados-en-los-servicios-legales-integrales-municipales-segu",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4227,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c131-casos-registrados-en-los-servicios-legales-integrales-municipales-segu/data.csv",
+      "target_sha256": "8775c4e9f5ef3dcf1bb7d0d10b7208c0ec11e282a647178a2193162fd19baf31"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

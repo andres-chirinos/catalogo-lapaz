@@ -1,0 +1,20 @@
+name: c196-casos-reportados-de-emergencia-segun-institucion
+title: CASOS REPORTADOS DE EMERGENCIA SEGÚN INSTITUCIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS REPORTADOS DE EMERGENCIA
+  SEGÚN INSTITUCIÓN, 2010 - 2021 (p). Unidad: (En número de casos). Fuente: Secretaría
+  Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c196-casos-reportados-de-emergencia-segun-institucion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INSTITUCIÓN
+      type: string
+    - name: valor
+      type: string

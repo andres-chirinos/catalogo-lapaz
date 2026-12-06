@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c112-principales-servicios-del-centro-de-escucha-y-atencion-a-ninas-ninos-y",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9231,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 252
+      },
+      "target_ref": "nodes/c112-principales-servicios-del-centro-de-escucha-y-atencion-a-ninas-ninos-y/data.csv",
+      "target_sha256": "8da7754b4e29d85f6116937f4055c2bfcbe61051017b2d75f8aee8676bad8734"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

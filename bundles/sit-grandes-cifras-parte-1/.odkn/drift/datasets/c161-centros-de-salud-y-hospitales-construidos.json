@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c161-centros-de-salud-y-hospitales-construidos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8630,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 99
+      },
+      "target_ref": "nodes/c161-centros-de-salud-y-hospitales-construidos/data.csv",
+      "target_sha256": "b5b70e76e523d19ec4f923359394325717bb066c0cb65e9fc2e440ce353d498d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,29 @@
+name: c384-gremiales-en-via-publica-por-ubicacion-del-puesto-segun-macrodistrito
+title: GREMIALES EN VÍA PÚBLICA POR UBICACIÓN DEL PUESTO SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GREMIALES EN VÍA PÚBLICA POR
+  UBICACIÓN DEL PUESTO SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Desarrollo Económico - Dirección de Actividades
+  Económicas y Mercados.'
+resources:
+- name: c384-gremiales-en-via-publica-por-ubicacion-del-puesto-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: ACERA(1)
+      type: string
+    - name: AMBULANTE
+      type: string
+    - name: CENTRO(2)
+      type: string
+    - name: MEDIO(3)
+      type: string
+    - name: PARED (4)
+      type: string
+    - name: SIN DATO(5)
+      type: string

@@ -1,0 +1,22 @@
+name: c165-poblacion-que-se-encuentra-dentro-de-la-cobertura-de-las-redes-de-serv
+title: POBLACIÓN QUE SE ENCUENTRA DENTRO DE LA COBERTURA DE LAS REDES DE SERVICIOS
+  DE SALUD (1) (2)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: POBLACIÓN QUE SE ENCUENTRA DENTRO
+  DE LA COBERTURA DE LAS REDES DE SERVICIOS DE SALUD (1) (2), 2010 - 2021 (p). Unidad:
+  (En número de personas). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección
+  de Salud y Deportes.'
+resources:
+- name: c165-poblacion-que-se-encuentra-dentro-de-la-cobertura-de-las-redes-de-serv
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: RED
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c71-accidentes-de-trabajo-segun-unidades-de-mayor-riesgo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7601,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 224
+      },
+      "target_ref": "nodes/c71-accidentes-de-trabajo-segun-unidades-de-mayor-riesgo/data.csv",
+      "target_sha256": "93edc7a9201b957856d74e018cbab581d66298ea8523db7e254be40205f629fb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

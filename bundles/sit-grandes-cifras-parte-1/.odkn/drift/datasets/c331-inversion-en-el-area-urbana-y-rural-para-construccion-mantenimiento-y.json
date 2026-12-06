@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c331-inversion-en-el-area-urbana-y-rural-para-construccion-mantenimiento-y",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 844,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c331-inversion-en-el-area-urbana-y-rural-para-construccion-mantenimiento-y/data.csv",
+      "target_sha256": "25ade9f18ca4341b474efc86d91c15fc382bb0bdf3c942548d1b4cafbb479cde"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,23 @@
+name: c450-infraestructuras-policiales
+title: INFRAESTRUCTURAS POLICIALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INFRAESTRUCTURAS POLICIALES,
+  2010 - 2022. Unidad: (Número total de edificaciones). Fuente: Secretaría Municipal
+  de Movilidad y Seguridad Ciudadana - Dirección de Seguridad Ciudadana - Unidad de
+  Prevención Situacional.'
+resources:
+- name: c450-infraestructuras-policiales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

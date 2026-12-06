@@ -1,0 +1,421 @@
+gestion,MES,subcategoria,valor
+2021,Enero,Metal,-
+2021,Enero,Vidrio,-
+2021,Enero,Plástico,-
+2021,Enero,Papel,-
+2021,Enero,Orgánico,-
+2021,Enero,Diferenciado inorgánico,-
+2021,Enero,Total,-
+2021,Febrero,Metal,-
+2021,Febrero,Vidrio,-
+2021,Febrero,Plástico,-
+2021,Febrero,Papel,-
+2021,Febrero,Orgánico,-
+2021,Febrero,Diferenciado inorgánico,-
+2021,Febrero,Total,-
+2021,Marzo (3),Metal,-
+2021,Marzo (3),Vidrio,-
+2021,Marzo (3),Plástico,-
+2021,Marzo (3),Papel,-
+2021,Marzo (3),Orgánico,-
+2021,Marzo (3),Diferenciado inorgánico,-
+2021,Marzo (3),Total,-
+2021,Abril,Metal,-
+2021,Abril,Vidrio,-
+2021,Abril,Plástico,-
+2021,Abril,Papel,-
+2021,Abril,Orgánico,-
+2021,Abril,Diferenciado inorgánico,-
+2021,Abril,Total,-
+2021,Mayo,Metal,-
+2021,Mayo,Vidrio,-
+2021,Mayo,Plástico,-
+2021,Mayo,Papel,-
+2021,Mayo,Orgánico,-
+2021,Mayo,Diferenciado inorgánico,-
+2021,Mayo,Total,-
+2021,Junio,Metal,-
+2021,Junio,Vidrio,-
+2021,Junio,Plástico,-
+2021,Junio,Papel,-
+2021,Junio,Orgánico,-
+2021,Junio,Diferenciado inorgánico,-
+2021,Junio,Total,-
+2021,Julio,Metal,-
+2021,Julio,Vidrio,-
+2021,Julio,Plástico,-
+2021,Julio,Papel,-
+2021,Julio,Orgánico,-
+2021,Julio,Diferenciado inorgánico,-
+2021,Julio,Total,-
+2021,Agosto,Metal,-
+2021,Agosto,Vidrio,-
+2021,Agosto,Plástico,-
+2021,Agosto,Papel,-
+2021,Agosto,Orgánico,-
+2021,Agosto,Diferenciado inorgánico,-
+2021,Agosto,Total,-
+2021,Septiembre,Metal,-
+2021,Septiembre,Vidrio,-
+2021,Septiembre,Plástico,-
+2021,Septiembre,Papel,-
+2021,Septiembre,Orgánico,-
+2021,Septiembre,Diferenciado inorgánico,-
+2021,Septiembre,Total,-
+2021,Octubre,Metal,-
+2021,Octubre,Vidrio,-
+2021,Octubre,Plástico,-
+2021,Octubre,Papel,-
+2021,Octubre,Orgánico,-
+2021,Octubre,Diferenciado inorgánico,-
+2021,Octubre,Total,-
+2021,Noviembre (1),Metal,0.77
+2021,Noviembre (1),Vidrio,7.37
+2021,Noviembre (1),Plástico,6.3
+2021,Noviembre (1),Papel,7.41
+2021,Noviembre (1),Orgánico,0
+2021,Noviembre (1),Diferenciado inorgánico,0
+2021,Noviembre (1),Total,21.85
+2021,Diciembre,Metal,0.45
+2021,Diciembre,Vidrio,5.3
+2021,Diciembre,Plástico,11.63
+2021,Diciembre,Papel,2.7
+2021,Diciembre,Orgánico,0
+2021,Diciembre,Diferenciado inorgánico,0
+2021,Diciembre,Total,20.08
+2022,Enero,Metal,0.69
+2022,Enero,Vidrio,10.75
+2022,Enero,Plástico,9.03
+2022,Enero,Papel,5.75
+2022,Enero,Orgánico,-
+2022,Enero,Diferenciado inorgánico,-
+2022,Enero,Total,26.22
+2022,Febrero,Metal,0.56
+2022,Febrero,Vidrio,5.63
+2022,Febrero,Plástico,4.84
+2022,Febrero,Papel,8.79
+2022,Febrero,Orgánico,-
+2022,Febrero,Diferenciado inorgánico,-
+2022,Febrero,Total,19.82
+2022,Marzo (3),Metal,0.54
+2022,Marzo (3),Vidrio,6.24
+2022,Marzo (3),Plástico,10.57
+2022,Marzo (3),Papel,13.83
+2022,Marzo (3),Orgánico,-
+2022,Marzo (3),Diferenciado inorgánico,-
+2022,Marzo (3),Total,31.18
+2022,Abril,Metal,0.41
+2022,Abril,Vidrio,5.64
+2022,Abril,Plástico,7.54
+2022,Abril,Papel,8.41
+2022,Abril,Orgánico,-
+2022,Abril,Diferenciado inorgánico,-
+2022,Abril,Total,22
+2022,Mayo,Metal,0.6
+2022,Mayo,Vidrio,8.09
+2022,Mayo,Plástico,6.33
+2022,Mayo,Papel,7.23
+2022,Mayo,Orgánico,-
+2022,Mayo,Diferenciado inorgánico,-
+2022,Mayo,Total,22.25
+2022,Junio,Metal,0.44
+2022,Junio,Vidrio,5.11
+2022,Junio,Plástico,6.55
+2022,Junio,Papel,8.99
+2022,Junio,Orgánico,-
+2022,Junio,Diferenciado inorgánico,-
+2022,Junio,Total,21.09
+2022,Julio,Metal,0.4
+2022,Julio,Vidrio,4.29
+2022,Julio,Plástico,4.32
+2022,Julio,Papel,4.59
+2022,Julio,Orgánico,-
+2022,Julio,Diferenciado inorgánico,-
+2022,Julio,Total,13.6
+2022,Agosto,Metal,0.64
+2022,Agosto,Vidrio,8.44
+2022,Agosto,Plástico,7.66
+2022,Agosto,Papel,12.85
+2022,Agosto,Orgánico,-
+2022,Agosto,Diferenciado inorgánico,7.05
+2022,Agosto,Total,36.64
+2022,Septiembre,Metal,0.25
+2022,Septiembre,Vidrio,4.39
+2022,Septiembre,Plástico,9.01
+2022,Septiembre,Papel,5.76
+2022,Septiembre,Orgánico,-
+2022,Septiembre,Diferenciado inorgánico,8.82
+2022,Septiembre,Total,28.23
+2022,Octubre,Metal,0.56
+2022,Octubre,Vidrio,7.5
+2022,Octubre,Plástico,6.14
+2022,Octubre,Papel,7.48
+2022,Octubre,Orgánico,-
+2022,Octubre,Diferenciado inorgánico,8.4
+2022,Octubre,Total,30.08
+2022,Noviembre (1),Metal,0.43
+2022,Noviembre (1),Vidrio,4.63
+2022,Noviembre (1),Plástico,3.56
+2022,Noviembre (1),Papel,8.03
+2022,Noviembre (1),Orgánico,-
+2022,Noviembre (1),Diferenciado inorgánico,7.98
+2022,Noviembre (1),Total,24.63
+2022,Diciembre,Metal,0.52
+2022,Diciembre,Vidrio,6
+2022,Diciembre,Plástico,9.21
+2022,Diciembre,Papel,9.7
+2022,Diciembre,Orgánico,-
+2022,Diciembre,Diferenciado inorgánico,11.13
+2022,Diciembre,Total,36.56
+2023,Enero,Metal,0.56
+2023,Enero,Vidrio,8.66
+2023,Enero,Plástico,6.82
+2023,Enero,Papel,12.7
+2023,Enero,Orgánico,-
+2023,Enero,Diferenciado inorgánico,2.84
+2023,Enero,Total,31.58
+2023,Febrero,Metal,0.47
+2023,Febrero,Vidrio,6.13
+2023,Febrero,Plástico,7.72
+2023,Febrero,Papel,14.05
+2023,Febrero,Orgánico,-
+2023,Febrero,Diferenciado inorgánico,8.43
+2023,Febrero,Total,36.8
+2023,Marzo (3),Metal,0.55
+2023,Marzo (3),Vidrio,5.59
+2023,Marzo (3),Plástico,8.53
+2023,Marzo (3),Papel,11.1
+2023,Marzo (3),Orgánico,123.01
+2023,Marzo (3),Diferenciado inorgánico,11.13
+2023,Marzo (3),Total,159.91
+2023,Abril,Metal,0.45
+2023,Abril,Vidrio,5.35
+2023,Abril,Plástico,5.12
+2023,Abril,Papel,9.92
+2023,Abril,Orgánico,64.23
+2023,Abril,Diferenciado inorgánico,12.56
+2023,Abril,Total,97.63
+2023,Mayo,Metal,0.47
+2023,Mayo,Vidrio,5.53
+2023,Mayo,Plástico,7.46
+2023,Mayo,Papel,9.82
+2023,Mayo,Orgánico,7.09
+2023,Mayo,Diferenciado inorgánico,10.58
+2023,Mayo,Total,40.95
+2023,Junio,Metal,0.32
+2023,Junio,Vidrio,4.17
+2023,Junio,Plástico,9.59
+2023,Junio,Papel,7.04
+2023,Junio,Orgánico,3.56
+2023,Junio,Diferenciado inorgánico,10.51
+2023,Junio,Total,35.19
+2023,Julio,Metal,0.52
+2023,Julio,Vidrio,4.71
+2023,Julio,Plástico,6.83
+2023,Julio,Papel,7.41
+2023,Julio,Orgánico,5.7
+2023,Julio,Diferenciado inorgánico,10.94
+2023,Julio,Total,36.11
+2023,Agosto,Metal,0.44
+2023,Agosto,Vidrio,4.39
+2023,Agosto,Plástico,6.39
+2023,Agosto,Papel,8.29
+2023,Agosto,Orgánico,3.82
+2023,Agosto,Diferenciado inorgánico,10.98
+2023,Agosto,Total,34.31
+2023,Septiembre,Metal,0.21
+2023,Septiembre,Vidrio,4.15
+2023,Septiembre,Plástico,7.77
+2023,Septiembre,Papel,7.4
+2023,Septiembre,Orgánico,5.18
+2023,Septiembre,Diferenciado inorgánico,12.69
+2023,Septiembre,Total,37.4
+2023,Octubre,Metal,0.42
+2023,Octubre,Vidrio,4.62
+2023,Octubre,Plástico,4.65
+2023,Octubre,Papel,9.65
+2023,Octubre,Orgánico,4.69
+2023,Octubre,Diferenciado inorgánico,10.12
+2023,Octubre,Total,34.15
+2023,Noviembre (1),Metal,0.39
+2023,Noviembre (1),Vidrio,3.71
+2023,Noviembre (1),Plástico,6.98
+2023,Noviembre (1),Papel,9.23
+2023,Noviembre (1),Orgánico,8.25
+2023,Noviembre (1),Diferenciado inorgánico,7.81
+2023,Noviembre (1),Total,36.37
+2023,Diciembre,Metal,0.32
+2023,Diciembre,Vidrio,4.09
+2023,Diciembre,Plástico,7.37
+2023,Diciembre,Papel,9.01
+2023,Diciembre,Orgánico,6.26
+2023,Diciembre,Diferenciado inorgánico,14.49
+2023,Diciembre,Total,41.54
+2024,Enero,Metal,0.22
+2024,Enero,Vidrio,5.81
+2024,Enero,Plástico,10.51
+2024,Enero,Papel,8.31
+2024,Enero,Orgánico,109.09
+2024,Enero,Diferenciado inorgánico,0.15
+2024,Enero,Total,145
+2024,Febrero,Metal,0.33
+2024,Febrero,Vidrio,4.53
+2024,Febrero,Plástico,8.43
+2024,Febrero,Papel,5.73
+2024,Febrero,Orgánico,89.54
+2024,Febrero,Diferenciado inorgánico,0.07
+2024,Febrero,Total,116
+2024,Marzo (3),Metal,0.28
+2024,Marzo (3),Vidrio,4.64
+2024,Marzo (3),Plástico,8.52
+2024,Marzo (3),Papel,5.97
+2024,Marzo (3),Orgánico,79.32
+2024,Marzo (3),Diferenciado inorgánico,0.73
+2024,Marzo (3),Total,103
+2024,Abril,Metal,0.2
+2024,Abril,Vidrio,3.23
+2024,Abril,Plástico,3.31
+2024,Abril,Papel,5.45
+2024,Abril,Orgánico,128.66
+2024,Abril,Diferenciado inorgánico,1.01
+2024,Abril,Total,153
+2024,Mayo,Metal,0.25
+2024,Mayo,Vidrio,4.61
+2024,Mayo,Plástico,9.47
+2024,Mayo,Papel,4.31
+2024,Mayo,Orgánico,106.47
+2024,Mayo,Diferenciado inorgánico,0.52
+2024,Mayo,Total,136
+2024,Junio,Metal,0.09
+2024,Junio,Vidrio,1.65
+2024,Junio,Plástico,6.99
+2024,Junio,Papel,5.26
+2024,Junio,Orgánico,96.51
+2024,Junio,Diferenciado inorgánico,0
+2024,Junio,Total,117
+2024,Julio,Metal,0.25
+2024,Julio,Vidrio,5.24
+2024,Julio,Plástico,7.61
+2024,Julio,Papel,5.05
+2024,Julio,Orgánico,89.57
+2024,Julio,Diferenciado inorgánico,1.39
+2024,Julio,Total,115
+2024,Agosto,Metal,0.13
+2024,Agosto,Vidrio,3.23
+2024,Agosto,Plástico,7.45
+2024,Agosto,Papel,5.04
+2024,Agosto,Orgánico,79.03
+2024,Agosto,Diferenciado inorgánico,0.8
+2024,Agosto,Total,103
+2024,Septiembre,Metal,0.24
+2024,Septiembre,Vidrio,4.2
+2024,Septiembre,Plástico,6.93
+2024,Septiembre,Papel,4.86
+2024,Septiembre,Orgánico,72.14
+2024,Septiembre,Diferenciado inorgánico,0
+2024,Septiembre,Total,93
+2024,Octubre,Metal,0.07
+2024,Octubre,Vidrio,1.52
+2024,Octubre,Plástico,7.98
+2024,Octubre,Papel,7.32
+2024,Octubre,Orgánico,95.34
+2024,Octubre,Diferenciado inorgánico,0.08
+2024,Octubre,Total,118
+2024,Noviembre (1),Metal,0.11
+2024,Noviembre (1),Vidrio,2.45
+2024,Noviembre (1),Plástico,1.76
+2024,Noviembre (1),Papel,2.36
+2024,Noviembre (1),Orgánico,81.12
+2024,Noviembre (1),Diferenciado inorgánico,1.47
+2024,Noviembre (1),Total,92
+2024,Diciembre,Metal,0.21
+2024,Diciembre,Vidrio,4.18
+2024,Diciembre,Plástico,0
+2024,Diciembre,Papel,2.07
+2024,Diciembre,Orgánico,28.28
+2024,Diciembre,Diferenciado inorgánico,0.08
+2024,Diciembre,Total,38
+2025,Enero,Metal,0.17
+2025,Enero,Vidrio,5.68
+2025,Enero,Plástico,0
+2025,Enero,Papel,2.90
+2025,Enero,Orgánico,40.06
+2025,Enero,Diferenciado inorgánico,6.31
+2025,Enero,Total,55.12
+2025,Febrero,Metal,0.06
+2025,Febrero,Vidrio,2.25
+2025,Febrero,Plástico,1.04
+2025,Febrero,Papel,9.88
+2025,Febrero,Orgánico,5.09
+2025,Febrero,Diferenciado inorgánico,3.63
+2025,Febrero,Total,21.95
+2025,Marzo (3),Metal,0.06
+2025,Marzo (3),Vidrio,1.52
+2025,Marzo (3),Plástico,2.97
+2025,Marzo (3),Papel,1.28
+2025,Marzo (3),Orgánico,13.17
+2025,Marzo (3),Diferenciado inorgánico,3.62
+2025,Marzo (3),Total,22.62
+2025,Abril,Metal,0
+2025,Abril,Vidrio,3.57
+2025,Abril,Plástico,0
+2025,Abril,Papel,3.90
+2025,Abril,Orgánico,46.20
+2025,Abril,Diferenciado inorgánico,0
+2025,Abril,Total,53.67
+2025,Mayo,Metal,0.07
+2025,Mayo,Vidrio,2.74
+2025,Mayo,Plástico,0
+2025,Mayo,Papel,2.22
+2025,Mayo,Orgánico,5.78
+2025,Mayo,Diferenciado inorgánico,0
+2025,Mayo,Total,10.81
+2025,Junio,Metal,0
+2025,Junio,Vidrio,2.06
+2025,Junio,Plástico,0
+2025,Junio,Papel,1.10
+2025,Junio,Orgánico,5.99
+2025,Junio,Diferenciado inorgánico,3.27
+2025,Junio,Total,12.42
+2025,Julio,Metal,0
+2025,Julio,Vidrio,1.78
+2025,Julio,Plástico,0
+2025,Julio,Papel,4.71
+2025,Julio,Orgánico,4.12
+2025,Julio,Diferenciado inorgánico,6.81
+2025,Julio,Total,17.42
+2025,Agosto,Metal,0
+2025,Agosto,Vidrio,0
+2025,Agosto,Plástico,0
+2025,Agosto,Papel,0
+2025,Agosto,Orgánico,16.84
+2025,Agosto,Diferenciado inorgánico,2.63
+2025,Agosto,Total,19.47
+2025,Septiembre,Metal,0
+2025,Septiembre,Vidrio,6.01
+2025,Septiembre,Plástico,6.07
+2025,Septiembre,Papel,7.33
+2025,Septiembre,Orgánico,34.62
+2025,Septiembre,Diferenciado inorgánico,0
+2025,Septiembre,Total,54.03
+2025,Octubre,Metal,0
+2025,Octubre,Vidrio,3.46
+2025,Octubre,Plástico,7.88
+2025,Octubre,Papel,4.23
+2025,Octubre,Orgánico,14.77
+2025,Octubre,Diferenciado inorgánico,0
+2025,Octubre,Total,30.34
+2025,Noviembre (1),Metal,0
+2025,Noviembre (1),Vidrio,3.22
+2025,Noviembre (1),Plástico,5.68
+2025,Noviembre (1),Papel,4.40
+2025,Noviembre (1),Orgánico,4.91
+2025,Noviembre (1),Diferenciado inorgánico,0.21
+2025,Noviembre (1),Total,18.42
+2025,Diciembre,Metal,0
+2025,Diciembre,Vidrio,3.27
+2025,Diciembre,Plástico,7.90
+2025,Diciembre,Papel,5.88
+2025,Diciembre,Orgánico,8.13
+2025,Diciembre,Diferenciado inorgánico,0
+2025,Diciembre,Total,25.18

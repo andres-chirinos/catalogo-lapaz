@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c294-tramites-de-certificacion-catastral-de-propiedad-horizontal-segun-dist",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13171,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 672
+      },
+      "target_ref": "nodes/c294-tramites-de-certificacion-catastral-de-propiedad-horizontal-segun-dist/data.csv",
+      "target_sha256": "a07665ab533d64d1e8578a8447e112d786dd4a5766cf95717b536ec8d0878bbd"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

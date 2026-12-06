@@ -1,0 +1,22 @@
+name: c169-atencion-de-la-red-sema-165-segun-tipo-de-seguro-del-paciente
+title: ATENCIÓN DE LA RED SEMA 165 SEGÚN TIPO DE SEGURO DEL PACIENTE
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ATENCIÓN DE LA RED SEMA 165 SEGÚN
+  TIPO DE SEGURO DEL PACIENTE, 2010-2022 (p). Unidad: (En número y porcentaje). Fuente:
+  Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c169-atencion-de-la-red-sema-165-segun-tipo-de-seguro-del-paciente
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: POR TIPO DE SEGURO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

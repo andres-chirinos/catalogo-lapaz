@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c177-consultas-externas-nuevas-segun-redes-municipales-de-salud",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2808,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c177-consultas-externas-nuevas-segun-redes-municipales-de-salud/data.csv",
+      "target_sha256": "fa7047fe437ba7088978d442f845eb138ce57d0e4730c7f414cd40b200a6df03"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

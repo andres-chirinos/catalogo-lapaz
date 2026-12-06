@@ -1,0 +1,23 @@
+name: c172-tiempo-de-activacion-para-la-atencion-de-casos-solicitados-1-sema-165
+title: TIEMPO DE ACTIVACIÓN PARA LA ATENCIÓN DE CASOS SOLICITADOS (1) SEMA 165
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TIEMPO DE ACTIVACIÓN PARA LA
+  ATENCIÓN DE CASOS SOLICITADOS (1) SEMA 165, GESTIONES 2010 - 2021 (p). Unidad: (En
+  número y porcentaje). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección
+  de Salud y Deportes.'
+resources:
+- name: c172-tiempo-de-activacion-para-la-atencion-de-casos-solicitados-1-sema-165
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVACIÓN
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

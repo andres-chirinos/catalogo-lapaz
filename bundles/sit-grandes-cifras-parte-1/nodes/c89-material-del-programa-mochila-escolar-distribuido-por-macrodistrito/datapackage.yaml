@@ -1,0 +1,36 @@
+name: c89-material-del-programa-mochila-escolar-distribuido-por-macrodistrito
+title: MATERIAL DEL PROGRAMA "MOCHILA ESCOLAR" DISTRIBUIDO POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MATERIAL DEL PROGRAMA "MOCHILA
+  ESCOLAR" DISTRIBUIDO POR MACRODISTRITO, 2020. Unidad: (En número). Fuente: Secretaría
+  Municipal de Desarrollo Humano - Dirección de Educación.'
+resources:
+- name: c89-material-del-programa-mochila-escolar-distribuido-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DESCRIPCIÓN
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: col_3
+      type: string
+    - name: col_4
+      type: string
+    - name: col_5
+      type: string
+    - name: col_6
+      type: string
+    - name: col_7
+      type: string
+    - name: col_8
+      type: string
+    - name: col_9
+      type: string
+    - name: col_10
+      type: string
+    - name: col_11
+      type: string

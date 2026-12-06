@@ -1,0 +1,22 @@
+name: c104-jovenes-que-participaron-en-los-centros-de-informacion-para-jovenes
+title: JÓVENES QUE PARTICIPARON EN LOS CENTROS DE INFORMACIÓN PARA JÓVENES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: JÓVENES QUE PARTICIPARON EN LOS
+  CENTROS DE INFORMACIÓN PARA JÓVENES, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  –Instituto de la Juventud.'
+resources:
+- name: c104-jovenes-que-participaron-en-los-centros-de-informacion-para-jovenes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: NÚMERO DE JÓVENES PARTICIPANTES (2)
+      type: string
+    - name: UBICACIÓN DE LOS CENTROS DE INFORMACIÓN PARA JÓVENES QUE SE ENCUENTRAN
+        EN FUNCIONAMIENTO
+      type: string

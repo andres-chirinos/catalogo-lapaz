@@ -1,0 +1,24 @@
+name: c112-principales-servicios-del-centro-de-escucha-y-atencion-a-ninas-ninos-y
+title: PRINCIPALES SERVICIOS DEL "CENTRO DE ESCUCHA Y ATENCIÓN A NIÑAS, NIÑOS Y ADOLESCENTES
+  TRABAJADORES" DEL MUNICIPIO DE LA PAZ
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRINCIPALES SERVICIOS DEL "CENTRO
+  DE ESCUCHA Y ATENCIÓN A NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES" DEL MUNICIPIO
+  DE LA PAZ, 2014 - 2021 (p). Unidad: (En número). Fuente: Secretaria Municipal de
+  Desarrollo Humano -Dirección de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c112-principales-servicios-del-centro-de-escucha-y-atencion-a-ninas-ninos-y
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES LABORALES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

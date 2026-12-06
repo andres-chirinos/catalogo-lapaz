@@ -1,0 +1,22 @@
+name: c210-fiscalizacion-de-carpetas-de-obras-segun-estado-y-unidad-ejecutora
+title: FISCALIZACIÓN DE CARPETAS DE OBRAS SEGÚN ESTADO Y UNIDAD EJECUTORA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: FISCALIZACIÓN DE CARPETAS DE
+  OBRAS SEGÚN ESTADO Y UNIDAD EJECUTORA, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Infraestructura Pública.'
+resources:
+- name: c210-fiscalizacion-de-carpetas-de-obras-segun-estado-y-unidad-ejecutora
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: UNIDAD EJECUTORA
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

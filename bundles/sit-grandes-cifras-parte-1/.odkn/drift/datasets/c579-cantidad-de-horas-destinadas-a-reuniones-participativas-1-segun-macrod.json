@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c579-cantidad-de-horas-destinadas-a-reuniones-participativas-1-segun-macrod",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3431,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c579-cantidad-de-horas-destinadas-a-reuniones-participativas-1-segun-macrod/data.csv",
+      "target_sha256": "5291c4f9d0f6f787dd01a91c2be3cdb0a85c5cf647ef15f413e2968ddc285d7d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

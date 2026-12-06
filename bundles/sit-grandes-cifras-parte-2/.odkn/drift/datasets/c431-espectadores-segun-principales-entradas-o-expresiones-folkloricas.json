@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c431-espectadores-segun-principales-entradas-o-expresiones-folkloricas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5087,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/c431-espectadores-segun-principales-entradas-o-expresiones-folkloricas/data.csv",
+      "target_sha256": "322502268809610085d6ae8dc006b6545c82cb5cbb527d30e56a4cb3ae028ceb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

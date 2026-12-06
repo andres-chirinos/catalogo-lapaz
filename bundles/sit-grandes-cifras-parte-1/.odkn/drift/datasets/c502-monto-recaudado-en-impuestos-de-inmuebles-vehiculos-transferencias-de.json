@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c502-monto-recaudado-en-impuestos-de-inmuebles-vehiculos-transferencias-de",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3612,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c502-monto-recaudado-en-impuestos-de-inmuebles-vehiculos-transferencias-de/data.csv",
+      "target_sha256": "4f5d3e10986837aaee4e402f54b2bcb583ddbe97763d087f4174199045458d77"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

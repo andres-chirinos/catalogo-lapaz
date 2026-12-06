@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c452-refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiale",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2095,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c452-refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiale/data.csv",
+      "target_sha256": "48527449e42b8b8b923aaa81c7b843f31cd305a5d8e701f70fa9e87ce0be2a1f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

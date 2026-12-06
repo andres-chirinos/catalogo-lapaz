@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c447-escolleras-1-conformadas-2-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2054,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c447-escolleras-1-conformadas-2-segun-macrodistrito/data.csv",
+      "target_sha256": "af1680fd768883072edb0b5c7ad1bd2f842e65d7e520096c3a053d060c2f84f6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

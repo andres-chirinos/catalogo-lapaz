@@ -1,0 +1,22 @@
+name: c93-poblacion-que-ingreso-al-albergue-integral-para-mujeres-victimas-de-vio
+title: POBLACIÓN QUE INGRESÓ AL ALBERGUE INTEGRAL PARA MUJERES VÍCTIMAS DE VIOLENCIA
+  Y SUS DEPENDIENTES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: POBLACIÓN QUE INGRESÓ AL ALBERGUE
+  INTEGRAL PARA MUJERES VÍCTIMAS DE VIOLENCIA Y SUS DEPENDIENTES (1) 2015 - 2021 (p).
+  Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c93-poblacion-que-ingreso-al-albergue-integral-para-mujeres-victimas-de-vio
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GRUPO ETAREO
+      type: string
+    - name: valor
+      type: string

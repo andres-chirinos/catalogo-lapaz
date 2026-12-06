@@ -1,0 +1,20 @@
+name: c371-cantidad-de-efectivos-de-la-intendencia-municipal-por-sexo
+title: CANTIDAD DE EFECTIVOS DE LA INTENDENCIA MUNICIPAL POR SEXO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE EFECTIVOS DE LA INTENDENCIA
+  MUNICIPAL POR SEXO, 2010 - 2021 (p). Unidad: (En número de funcionarios). Fuente:
+  Despacho Alcalde Municipal - Intendencia Municipal.'
+resources:
+- name: c371-cantidad-de-efectivos-de-la-intendencia-municipal-por-sexo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

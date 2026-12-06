@@ -1,0 +1,24 @@
+name: c146-actividades-y-poblacion-beneficiada-dentro-el-programa-deporte-recreat
+title: ACTIVIDADES Y POBLACIÓN BENEFICIADA DENTRO EL PROGRAMA DEPORTE RECREATIVO SEGÚN
+  ACTIVIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE ACTIVIDADES Y POBLACIÓN
+  BENEFICIADA DENTRO EL PROGRAMA DEPORTE RECREATIVO SEGÚN ACTIVIDAD, 2010 - 2021 (p).
+  Unidad: (En número de actividades y personas). Fuente: Secretaría Municipal de Desarrollo
+  Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c146-actividades-y-poblacion-beneficiada-dentro-el-programa-deporte-recreat
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

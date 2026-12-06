@@ -1,0 +1,22 @@
+name: c68-beneficios-sociales-pagados-a-trabajadores-municipales-amparados-bajo-l
+title: BENEFICIOS SOCIALES PAGADOS A TRABAJADORES MUNICIPALES AMPARADOS BAJO LA LEY
+  GENERAL DEL TRABAJO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: BENEFICIOS SOCIALES PAGADOS A
+  TRABAJADORES MUNICIPALES AMPARADOS BAJO LA LEY GENERAL DEL TRABAJO, 2010 - 2021
+  (p). Unidad: (En número de casos y en bolivianos). Fuente: Secretaría Municipal
+  de Administración y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c68-beneficios-sociales-pagados-a-trabajadores-municipales-amparados-bajo-l
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

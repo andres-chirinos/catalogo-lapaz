@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c9-procesos-coactivos-fiscales-segun-estado-de-situacion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 870,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c9-procesos-coactivos-fiscales-segun-estado-de-situacion/data.csv",
+      "target_sha256": "5e6c072985d70bb305f7a7eba6cfb6b10596351fe549c67e3af1cedb811d9d15"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,32 @@
+name: c594-internaciones-de-casos-covid-19-en-hospitales-de-segundo-nivel-por-mes
+title: INTERNACIONES DE CASOS COVID-19 EN HOSPITALES DE SEGUNDO NIVEL POR MES
+description: 'MUNICIPIO DE LA PAZ: INTERNACIONES DE CASOS COVID-19 EN HOSPITALES DE
+  SEGUNDO NIVEL POR MES, 2020 y 2022 (p). Unidad: (En número, promedio por día). Fuente:
+  Hospitales de segundo nivel La Portada,Cotahuma, La Merced y Los Pinos.'
+resources:
+- name: c594-internaciones-de-casos-covid-19-en-hospitales-de-segundo-nivel-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: AÑO Y MES
+      type: string
+    - name: HOSPITAL LA PORTADA
+      type: string
+    - name: HOSPITAL COTAHUMA
+      type: string
+    - name: HOSPITAL LA MERCED
+      type: string
+    - name: HOSPITAL LOS PINOS
+      type: string
+    - name: col_6
+      type: string
+    - name: col_7
+      type: string
+    - name: col_8
+      type: string
+    - name: col_9
+      type: string

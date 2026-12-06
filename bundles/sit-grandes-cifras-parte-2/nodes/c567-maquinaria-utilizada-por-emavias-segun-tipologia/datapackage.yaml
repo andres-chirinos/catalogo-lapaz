@@ -1,0 +1,20 @@
+name: c567-maquinaria-utilizada-por-emavias-segun-tipologia
+title: MAQUINARIA UTILIZADA POR EMAVIAS SEGÚN TIPOLOGÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MAQUINARIA UTILIZADA POR EMAVIAS
+  SEGÚN TIPOLOGÍA, 2009 - 2021 (p). Unidad: (En número de maquinaria, equipo). Fuente:
+  Empresa Municipal de Asfaltos y Vías.'
+resources:
+- name: c567-maquinaria-utilizada-por-emavias-segun-tipologia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

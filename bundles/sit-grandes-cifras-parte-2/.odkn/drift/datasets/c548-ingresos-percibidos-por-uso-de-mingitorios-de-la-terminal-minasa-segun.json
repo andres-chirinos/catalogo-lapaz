@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c548-ingresos-percibidos-por-uso-de-mingitorios-de-la-terminal-minasa-segun",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6201,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 216
+      },
+      "target_ref": "nodes/c548-ingresos-percibidos-por-uso-de-mingitorios-de-la-terminal-minasa-segun/data.csv",
+      "target_sha256": "4f0b66d5a74d2fe6def0252d9d4f190f4fd7ac7ec0bf73779be2ca54e1a8dc6f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

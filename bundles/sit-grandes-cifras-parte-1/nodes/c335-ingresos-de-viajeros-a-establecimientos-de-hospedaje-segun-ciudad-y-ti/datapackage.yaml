@@ -1,0 +1,21 @@
+name: c335-ingresos-de-viajeros-a-establecimientos-de-hospedaje-segun-ciudad-y-ti
+title: INGRESOS DE VIAJEROS A ESTABLECIMIENTOS DE HOSPEDAJE, SEGÚN CIUDAD Y TIPO DE
+  VIAJERO
+description: 'DEPARTAMENTO DE LA PAZ: INGRESOS DE VIAJEROS A ESTABLECIMIENTOS DE HOSPEDAJE,
+  SEGÚN CIUDAD Y TIPO DE VIAJERO, 2010 - 2021 (p). Unidad: ( En número de viajeros).
+  Fuente: Instituto Nacional de Estadística - Viceministerio de Turismo.'
+resources:
+- name: c335-ingresos-de-viajeros-a-establecimientos-de-hospedaje-segun-ciudad-y-ti
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CIUDAD Y TIPO DE VIAJERO
+      type: string
+    - name: valor
+      type: string

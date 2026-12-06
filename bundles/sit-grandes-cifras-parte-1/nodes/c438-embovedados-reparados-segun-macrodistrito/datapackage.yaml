@@ -1,0 +1,20 @@
+name: c438-embovedados-reparados-segun-macrodistrito
+title: EMBOVEDADOS REPARADOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EMBOVEDADOS REPARADOS SEGÚN MACRODISTRITO,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Resiliencia
+  y Gestión de Vulnerabilidades - Dirección de Reducción del Riesgo de Desastres.'
+resources:
+- name: c438-embovedados-reparados-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c485-talleres-de-capacitacion-en-temas-ambientales-segun-macrodistrito
+title: TALLERES DE CAPACITACIÓN EN TEMAS AMBIENTALES SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TALLERES DE CAPACITACIÓN EN TEMAS
+  AMBIENTALES SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Autoridad
+  Ambiental Municipal.'
+resources:
+- name: c485-talleres-de-capacitacion-en-temas-ambientales-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

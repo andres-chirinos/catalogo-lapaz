@@ -1,0 +1,22 @@
+name: c512-residuos-solidos-transportados-a-los-rellenos-sanitarios-nuevo-jardin
+title: RESIDUOS SÓLIDOS TRANSPORTADOS A LOS RELLENOS SANITARIOS "NUEVO JARDÍN DE ALPACOMA"
+  y SAK´A CHURU
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESIDUOS SÓLIDOS TRANSPORTADOS
+  A LOS RELLENOS SANITARIOS "NUEVO JARDÍN DE ALPACOMA" y SAK´A CHURU, SEGÚN MES, 2010
+  - 2021 (p). Unidad: (En toneladas). Fuente: Sistema de Regulación y Supervisión
+  Municipal.'
+resources:
+- name: c512-residuos-solidos-transportados-a-los-rellenos-sanitarios-nuevo-jardin
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

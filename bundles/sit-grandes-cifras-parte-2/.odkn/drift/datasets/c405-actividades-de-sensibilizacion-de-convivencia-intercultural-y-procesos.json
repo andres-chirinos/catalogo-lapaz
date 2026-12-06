@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c405-actividades-de-sensibilizacion-de-convivencia-intercultural-y-procesos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 39972,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 504
+      },
+      "target_ref": "nodes/c405-actividades-de-sensibilizacion-de-convivencia-intercultural-y-procesos/data.csv",
+      "target_sha256": "297dec6e99c95875213052612f503bd9c6590894e7dd66442aa863b972fed359"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

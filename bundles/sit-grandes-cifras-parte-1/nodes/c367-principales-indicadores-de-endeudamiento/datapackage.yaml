@@ -1,0 +1,19 @@
+name: c367-principales-indicadores-de-endeudamiento
+title: PRINCIPALES INDICADORES DE ENDEUDAMIENTO
+description: 'PRINCIPALES INDICADORES DE ENDEUDAMIENTO. Unidad: (En porcentaje). Fuente:
+  Secretaría Ejecutiva Municipal de Gestión Eficiente - Dirección de Finanzas.'
+resources:
+- name: c367-principales-indicadores-de-endeudamiento
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

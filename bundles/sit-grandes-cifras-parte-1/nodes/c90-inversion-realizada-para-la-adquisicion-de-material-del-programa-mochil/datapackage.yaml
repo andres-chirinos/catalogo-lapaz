@@ -1,0 +1,21 @@
+name: c90-inversion-realizada-para-la-adquisicion-de-material-del-programa-mochil
+title: INVERSIÓN REALIZADA PARA LA ADQUISICIÓN DE MATERIAL DEL PROGRAMA "MOCHILA ESCOLAR"
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN REALIZADA PARA LA ADQUISICIÓN
+  DE MATERIAL DEL PROGRAMA "MOCHILA ESCOLAR", 2015 - 2021 (p). Unidad: (En número
+  y bolivianos). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de
+  Educación.'
+resources:
+- name: c90-inversion-realizada-para-la-adquisicion-de-material-del-programa-mochil
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DETALLE
+      type: string
+    - name: CANTIDAD DE MATERIAL ADQUIRIDO
+      type: string
+    - name: INVERSIÓN EN Bs.
+      type: string

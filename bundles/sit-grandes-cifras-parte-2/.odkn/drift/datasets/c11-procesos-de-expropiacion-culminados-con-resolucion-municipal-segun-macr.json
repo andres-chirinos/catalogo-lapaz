@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c11-procesos-de-expropiacion-culminados-con-resolucion-municipal-segun-macr",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4286,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 176
+      },
+      "target_ref": "nodes/c11-procesos-de-expropiacion-culminados-con-resolucion-municipal-segun-macr/data.csv",
+      "target_sha256": "71880ec3712ee24b94ad99864075360141c5d7aaaba3cea469e9e2fd89c944bc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

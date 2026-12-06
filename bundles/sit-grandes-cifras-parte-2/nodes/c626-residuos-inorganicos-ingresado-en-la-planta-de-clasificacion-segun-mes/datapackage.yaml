@@ -1,0 +1,23 @@
+name: c626-residuos-inorganicos-ingresado-en-la-planta-de-clasificacion-segun-mes
+title: RESIDUOS INORGÁNICOS INGRESADO EN LA PLANTA DE CLASIFICACIÓN SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESIDUOS INORGÁNICOS INGRESADO
+  EN LA PLANTA DE CLASIFICACIÓN SEGÚN MES, 2021 - 2023 (p). Unidad: (En toneladas).
+  Fuente: Secretaria Municipal de Gestión Ambiental - Dirección de Prevención y Control
+  Ambiental.'
+resources:
+- name: c626-residuos-inorganicos-ingresado-en-la-planta-de-clasificacion-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

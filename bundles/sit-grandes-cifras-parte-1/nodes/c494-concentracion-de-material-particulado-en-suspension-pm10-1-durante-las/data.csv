@@ -1,0 +1,65 @@
+gestion,ESTACIÓN DE MONITOREO,valor
+2010,"['Centro ', ' TR ']",104
+2010,"['Ladera Oeste ', ' CH ']",128
+2010,"['Sur ', ' CC ']",114
+2010,"['Ladera Este ', ' VF ']",48
+2011,"['Centro ', ' TR ']",45
+2011,"['Ladera Oeste ', ' CH ']",86
+2011,"['Sur ', ' CC ']",94
+2011,"['Ladera Este ', ' VF ']",46
+2012,"['Centro ', ' TR ']",40
+2012,"['Ladera Oeste ', ' CH ']",55
+2012,"['Sur ', ' CC ']",42
+2012,"['Ladera Este ', ' VF ']",31
+2013,"['Centro ', ' TR ']",121
+2013,"['Ladera Oeste ', ' CH ']",22
+2013,"['Sur ', ' CC ']",43
+2013,"['Ladera Este ', ' VF ']",77
+2014,"['Centro ', ' TR ']",133
+2014,"['Ladera Oeste ', ' CH ']",60
+2014,"['Sur ', ' CC ']",85
+2014,"['Ladera Este ', ' VF ']",71
+2015,"['Centro ', ' TR ']",46
+2015,"['Ladera Oeste ', ' CH ']",n.d.
+2015,"['Sur ', ' CC ']",47
+2015,"['Ladera Este ', ' VF ']",61
+2016,"['Centro ', ' TR ']",97.5
+2016,"['Ladera Oeste ', ' CH ']",59
+2016,"['Sur ', ' CC ']",67.5
+2016,"['Ladera Este ', ' VF ']",73.5
+2017,"['Centro ', ' TR ']",80
+2017,"['Ladera Oeste ', ' CH ']",46
+2017,"['Sur ', ' CC ']",43
+2017,"['Ladera Este ', ' VF ']",53
+2018,"['Centro ', ' TR ']",85
+2018,"['Ladera Oeste ', ' CH ']",91
+2018,"['Sur ', ' CC ']",81
+2018,"['Ladera Este ', ' VF ']",80
+2019,"['Centro ', ' TR ']",80.88
+2019,"['Ladera Oeste ', ' CH ']",54.4
+2019,"['Sur ', ' CC ']",46.55
+2019,"['Ladera Este ', ' VF ']",76.74
+2020,"['Centro ', ' TR ']",80.583333333333
+2020,"['Ladera Oeste ', ' CH ']",n.d.
+2020,"['Sur ', ' CC ']",n.d.
+2020,"['Ladera Este ', ' VF ']",n.d.
+2021,"['Centro ', ' TR ']",67.692355300115
+2021,"['Ladera Oeste ', ' CH ']",38.25
+2021,"['Sur ', ' CC ']",45.289855072467
+2021,"['Ladera Este ', ' VF ']",54.756116258187
+2022,"['Centro ', ' TR ']",47
+2022,"['Ladera Oeste ', ' CH ']",37
+2022,"['Sur ', ' CC ']",n.d.
+2022,"['Ladera Este ', ' VF ']",14
+2023,"['Centro ', ' TR ']",n.d.
+2023,"['Ladera Oeste ', ' CH ']",34.42
+2023,"['Sur ', ' CC ']",19.29
+2023,"['Ladera Este ', ' VF ']",32.93
+2024,"['Centro ', ' TR ']",50
+2024,"['Ladera Oeste ', ' CH ']",29
+2024,"['Sur ', ' CC ']",n.d.
+2024,"['Ladera Este ', ' VF ']",35
+2025,"['Centro ', ' TR ']",16
+2025,"['Ladera Oeste ', ' CH ']",36
+2025,"['Sur ', ' CC ']",n.d.
+2025,"['Ladera Este ', ' VF ']",60

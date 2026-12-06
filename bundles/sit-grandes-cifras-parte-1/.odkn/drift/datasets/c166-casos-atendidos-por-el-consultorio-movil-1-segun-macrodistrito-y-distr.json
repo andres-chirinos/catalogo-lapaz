@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3887,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr/data.csv",
+      "target_sha256": "44499be4b706a018831e434e19e26178dba46d823d0b4fd4be413f886500080c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

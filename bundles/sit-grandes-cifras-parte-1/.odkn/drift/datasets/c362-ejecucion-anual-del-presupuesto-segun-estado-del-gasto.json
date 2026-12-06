@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c362-ejecucion-anual-del-presupuesto-segun-estado-del-gasto",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1125,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c362-ejecucion-anual-del-presupuesto-segun-estado-del-gasto/data.csv",
+      "target_sha256": "9b85b9b0d17f3963dfc2685006c6475ac4497aaf1e0919d4adfb21e3cdfb84a0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

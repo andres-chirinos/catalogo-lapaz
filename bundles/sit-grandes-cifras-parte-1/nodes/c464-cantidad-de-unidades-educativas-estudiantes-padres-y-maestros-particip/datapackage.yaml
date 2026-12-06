@@ -1,0 +1,23 @@
+name: c464-cantidad-de-unidades-educativas-estudiantes-padres-y-maestros-particip
+title: CANTIDAD DE UNIDADES EDUCATIVAS, ESTUDIANTES, PADRES Y MAESTROS PARTICIPANTES
+  DEL PROGRAMA DE FORMACIÓN DE JÓVENES LÍDERES EN SEGURIDAD CIUDADANA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE UNIDADES EDUCATIVAS,
+  ESTUDIANTES, PADRES Y MAESTROS PARTICIPANTES DEL PROGRAMA DE FORMACIÓN DE JÓVENES
+  LÍDERES EN SEGURIDAD CIUDADANA, 2011 - 2021 (p). Unidad: (En cantidad de participantes).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana - Unidad de Prevención y Protección Social.'
+resources:
+- name: c464-cantidad-de-unidades-educativas-estudiantes-padres-y-maestros-particip
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INDICADOR
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c23-radio-municipal-la-paz-programas-radiales-difundidos-por-mes
+title: RADIO MUNICIPAL LA PAZ - PROGRAMAS RADIALES DIFUNDIDOS POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RADIO MUNICIPAL LA PAZ - PROGRAMAS
+  RADIALES DIFUNDIDOS, SEGÚN MES, 2016 - 2021 (p). Unidad: (En número). Fuente: Despacho
+  Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c23-radio-municipal-la-paz-programas-radiales-difundidos-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

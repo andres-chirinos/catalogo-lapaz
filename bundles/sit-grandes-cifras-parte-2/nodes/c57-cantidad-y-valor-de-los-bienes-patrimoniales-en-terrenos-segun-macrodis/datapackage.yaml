@@ -1,0 +1,23 @@
+name: c57-cantidad-y-valor-de-los-bienes-patrimoniales-en-terrenos-segun-macrodis
+title: CANTIDAD Y VALOR DE LOS BIENES PATRIMONIALES EN TERRENOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD Y VALOR DE LOS BIENES
+  PATRIMONIALES EN TERRENOS SEGÚN MACRODISTRITOS, 2010 - 2021 (p). Unidad: (En número
+  de terrenos y bolivianos). Fuente: Secretaría Municipal de Administración y Finanzas
+  - Dirección de Administración General.'
+resources:
+- name: c57-cantidad-y-valor-de-los-bienes-patrimoniales-en-terrenos-segun-macrodis
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

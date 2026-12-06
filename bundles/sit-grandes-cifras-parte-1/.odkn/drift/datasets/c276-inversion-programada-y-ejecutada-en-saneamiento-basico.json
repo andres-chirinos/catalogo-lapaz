@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c276-inversion-programada-y-ejecutada-en-saneamiento-basico",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 607,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c276-inversion-programada-y-ejecutada-en-saneamiento-basico/data.csv",
+      "target_sha256": "e06c57d3aaadcabe15f5f56456d3364f4f2e42402ae08261d08795e149e8cc1e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

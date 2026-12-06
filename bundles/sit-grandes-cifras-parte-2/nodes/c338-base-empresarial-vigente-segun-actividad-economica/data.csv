@@ -1,0 +1,337 @@
+gestion,ACTIVIDAD,valor
+2010,Venta por mayor y por menor,12868
+2010,Reparación de vehículos automotores,331
+2010,Venta y reparación de motocicletas,17
+2010,Construcción,4896
+2010,Industria manufacturera,5216
+2010,Transporte y almacenamiento,1973
+2010,Actividades de alojamiento y servicios de comidas,1713
+2010,Servicios profesionales y técnicos,4806
+2010,Información y comunicaciones,3218
+2010,Actividades de servicios administrativos y de apoyo,1488
+2010,Otras actividades de servicio,429
+2010,Servicios de salud y de asistencia social,545
+2010,Actividades inmobiliarias,254
+2010,Explotación de minas y canteras,846
+2010,Servicios de educación,917
+2010,Actividades artísticas de entretenimiento y recreativas,286
+2010,Intermediación financiera y seguros,374
+2010,"Agricultura, ganadería, caza, pesca y silvicultura",294
+2010,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",56
+2010,"Suministro de electricidad, gas, vapor y aire acondicionado",50
+2010,Actividad no declarada,47
+2011,Venta por mayor y por menor,14066
+2011,Reparación de vehículos automotores,365
+2011,Venta y reparación de motocicletas,24
+2011,Construcción,5709
+2011,Industria manufacturera,5620
+2011,Transporte y almacenamiento,2120
+2011,Actividades de alojamiento y servicios de comidas,1852
+2011,Servicios profesionales y técnicos,5160
+2011,Información y comunicaciones,3475
+2011,Actividades de servicios administrativos y de apoyo,1582
+2011,Otras actividades de servicio,461
+2011,Servicios de salud y de asistencia social,584
+2011,Actividades inmobiliarias,313
+2011,Explotación de minas y canteras,922
+2011,Servicios de educación,960
+2011,Actividades artísticas de entretenimiento y recreativas,315
+2011,Intermediación financiera y seguros,391
+2011,"Agricultura, ganadería, caza, pesca y silvicultura",312
+2011,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",68
+2011,"Suministro de electricidad, gas, vapor y aire acondicionado",51
+2011,Actividad no declarada,55
+2012,Venta por mayor y por menor,16687
+2012,Reparación de vehículos automotores,452
+2012,Venta y reparación de motocicletas,32
+2012,Construcción,6918
+2012,Industria manufacturera,6445
+2012,Transporte y almacenamiento,2526
+2012,Actividades de alojamiento y servicios de comidas,2194
+2012,Servicios profesionales y técnicos,5753
+2012,Información y comunicaciones,3796
+2012,Actividades de servicios administrativos y de apoyo,1828
+2012,Otras actividades de servicio,548
+2012,Servicios de salud y de asistencia social,714
+2012,Actividades inmobiliarias,422
+2012,Explotación de minas y canteras,1010
+2012,Servicios de educación,1023
+2012,Actividades artísticas de entretenimiento y recreativas,402
+2012,Intermediación financiera y seguros,436
+2012,"Agricultura, ganadería, caza, pesca y silvicultura",346
+2012,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",80
+2012,"Suministro de electricidad, gas, vapor y aire acondicionado",48
+2012,Actividad no declarada,55
+2013,Venta por mayor y por menor,22827
+2013,Reparación de vehículos automotores,679
+2013,Venta y reparación de motocicletas,69
+2013,Construcción,8440
+2013,Industria manufacturera,7994
+2013,Transporte y almacenamiento,3655
+2013,Actividades de alojamiento y servicios de comidas,3333
+2013,Servicios profesionales y técnicos,6767
+2013,Información y comunicaciones,4871
+2013,Actividades de servicios administrativos y de apoyo,2337
+2013,Otras actividades de servicio,990
+2013,Servicios de salud y de asistencia social,1061
+2013,Actividades inmobiliarias,644
+2013,Explotación de minas y canteras,1178
+2013,Servicios de educación,1170
+2013,Actividades artísticas de entretenimiento y recreativas,639
+2013,Intermediación financiera y seguros,495
+2013,"Agricultura, ganadería, caza, pesca y silvicultura",391
+2013,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",89
+2013,"Suministro de electricidad, gas, vapor y aire acondicionado",46
+2013,Actividad no declarada,57
+2014,Venta por mayor y por menor,27195
+2014,Reparación de vehículos automotores,913
+2014,Venta y reparación de motocicletas,93
+2014,Construcción,9798
+2014,Industria manufacturera,9232
+2014,Transporte y almacenamiento,4684
+2014,Actividades de alojamiento y servicios de comidas,4258
+2014,Servicios profesionales y técnicos,7636
+2014,Información y comunicaciones,5542
+2014,Actividades de servicios administrativos y de apoyo,2850
+2014,Otras actividades de servicio,1360
+2014,Servicios de salud y de asistencia social,1297
+2014,Actividades inmobiliarias,852
+2014,Explotación de minas y canteras,1319
+2014,Servicios de educación,1288
+2014,Actividades artísticas de entretenimiento y recreativas,783
+2014,Intermediación financiera y seguros,547
+2014,"Agricultura, ganadería, caza, pesca y silvicultura",417
+2014,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",98
+2014,"Suministro de electricidad, gas, vapor y aire acondicionado",46
+2014,Actividad no declarada,57
+2015,Venta por mayor y por menor,28654
+2015,Reparación de vehículos automotores,956
+2015,Venta y reparación de motocicletas,96
+2015,Construcción,10765
+2015,Industria manufacturera,9818
+2015,Transporte y almacenamiento,4851
+2015,Actividades de alojamiento y servicios de comidas,4445
+2015,Servicios profesionales y técnicos,8103
+2015,Información y comunicaciones,5642
+2015,Actividades de servicios administrativos y de apoyo,3005
+2015,Otras actividades de servicio,1403
+2015,Servicios de salud y de asistencia social,1345
+2015,Actividades inmobiliarias,869
+2015,Explotación de minas y canteras,1469
+2015,Servicios de educación,1328
+2015,Actividades artísticas de entretenimiento y recreativas,843
+2015,Intermediación financiera y seguros,550
+2015,"Agricultura, ganadería, caza, pesca y silvicultura",434
+2015,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",107
+2015,"Suministro de electricidad, gas, vapor y aire acondicionado",44
+2015,Actividad no declarada,70
+2016,Venta por mayor y por menor,29707
+2016,Reparación de vehículos automotores,1003
+2016,Venta y reparación de motocicletas,99
+2016,Construcción,11564
+2016,Industria manufacturera,10451
+2016,Transporte y almacenamiento,4907
+2016,Actividades de alojamiento y servicios de comidas,4568
+2016,Servicios profesionales y técnicos,8496
+2016,Información y comunicaciones,5717
+2016,Actividades de servicios administrativos y de apoyo,3066
+2016,Otras actividades de servicio,1420
+2016,Servicios de salud y de asistencia social,1391
+2016,Actividades inmobiliarias,874
+2016,Explotación de minas y canteras,1604
+2016,Servicios de educación,1373
+2016,Actividades artísticas de entretenimiento y recreativas,944
+2016,Intermediación financiera y seguros,566
+2016,"Agricultura, ganadería, caza, pesca y silvicultura",452
+2016,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",109
+2016,"Suministro de electricidad, gas, vapor y aire acondicionado",41
+2016,Actividad no declarada,70
+2017,Venta por mayor y por menor,30898
+2017,Reparación de vehículos automotores,1029
+2017,Venta y reparación de motocicletas,108
+2017,Construcción,12227
+2017,Industria manufacturera,10848
+2017,Transporte y almacenamiento,4991
+2017,Actividades de alojamiento y servicios de comidas,4677
+2017,Servicios profesionales y técnicos,8937
+2017,Información y comunicaciones,5764
+2017,Actividades de servicios administrativos y de apoyo,3203
+2017,Otras actividades de servicio,1428
+2017,Servicios de salud y de asistencia social,1454
+2017,Actividades inmobiliarias,923
+2017,Explotación de minas y canteras,1767
+2017,Servicios de educación,1458
+2017,Actividades artísticas de entretenimiento y recreativas,958
+2017,Intermediación financiera y seguros,580
+2017,"Agricultura, ganadería, caza, pesca y silvicultura",458
+2017,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",120
+2017,"Suministro de electricidad, gas, vapor y aire acondicionado",43
+2017,Actividad no declarada,68
+2018,Venta por mayor y por menor,32820
+2018,Reparación de vehículos automotores,1127
+2018,Venta y reparación de motocicletas,122
+2018,Construcción,12757
+2018,Industria manufacturera,10954
+2018,Transporte y almacenamiento,5454
+2018,Actividades de alojamiento y servicios de comidas,5104
+2018,Servicios profesionales y técnicos,9603
+2018,Información y comunicaciones,5928
+2018,Actividades de servicios administrativos y de apoyo,3404
+2018,Otras actividades de servicio,1534
+2018,Servicios de salud y de asistencia social,1585
+2018,Actividades inmobiliarias,1034
+2018,Explotación de minas y canteras,2180
+2018,Servicios de educación,1559
+2018,Actividades artísticas de entretenimiento y recreativas,1028
+2018,Intermediación financiera y seguros,615
+2018,"Agricultura, ganadería, caza, pesca y silvicultura",473
+2018,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",133
+2018,"Suministro de electricidad, gas, vapor y aire acondicionado",44
+2018,Actividad no declarada,27
+2019,Venta por mayor y por menor,33815
+2019,Reparación de vehículos automotores,1167
+2019,Venta y reparación de motocicletas,126
+2019,Construcción,13344
+2019,Industria manufacturera,11192
+2019,Transporte y almacenamiento,5794
+2019,Actividades de alojamiento y servicios de comidas,5348
+2019,Servicios profesionales y técnicos,10038
+2019,Información y comunicaciones,6048
+2019,Actividades de servicios administrativos y de apoyo,3572
+2019,Otras actividades de servicio,1555
+2019,Servicios de salud y de asistencia social,1651
+2019,Actividades inmobiliarias,1090
+2019,Explotación de minas y canteras,2533
+2019,Servicios de educación,1627
+2019,Actividades artísticas de entretenimiento y recreativas,1090
+2019,Intermediación financiera y seguros,704
+2019,"Agricultura, ganadería, caza, pesca y silvicultura",482
+2019,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",136
+2019,"Suministro de electricidad, gas, vapor y aire acondicionado",48
+2019,Actividad no declarada,27
+2020,Venta por mayor y por menor,34544
+2020,Reparación de vehículos automotores,1216
+2020,Venta y reparación de motocicletas,141
+2020,Construcción,13824
+2020,Industria manufacturera,11471
+2020,Transporte y almacenamiento,6152
+2020,Actividades de alojamiento y servicios de comidas,5415
+2020,Servicios profesionales y técnicos,10322
+2020,Información y comunicaciones,6163
+2020,Actividades de servicios administrativos y de apoyo,3704
+2020,Otras actividades de servicio,1552
+2020,Servicios de salud y de asistencia social,1687
+2020,Actividades inmobiliarias,1110
+2020,Explotación de minas y canteras,2824
+2020,Servicios de educación,1693
+2020,Actividades artísticas de entretenimiento y recreativas,1092
+2020,Intermediación financiera y seguros,719
+2020,"Agricultura, ganadería, caza, pesca y silvicultura",491
+2020,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",148
+2020,"Suministro de electricidad, gas, vapor y aire acondicionado",49
+2020,Actividad no declarada,27
+2021,Venta por mayor y por menor,35612
+2021,Reparación de vehículos automotores,1261
+2021,Venta y reparación de motocicletas,150
+2021,Construcción,14580
+2021,Industria manufacturera,11861
+2021,Transporte y almacenamiento,6761
+2021,Actividades de alojamiento y servicios de comidas,5620
+2021,Servicios profesionales y técnicos,10771
+2021,Información y comunicaciones,6285
+2021,Actividades de servicios administrativos y de apoyo,3848
+2021,Otras actividades de servicio,1582
+2021,Servicios de salud y de asistencia social,1788
+2021,Actividades inmobiliarias,1196
+2021,Explotación de minas y canteras,3243
+2021,Servicios de educación,1752
+2021,Actividades artísticas de entretenimiento y recreativas,1131
+2021,Intermediación financiera y seguros,727
+2021,"Agricultura, ganadería, caza, pesca y silvicultura",515
+2021,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",162
+2021,"Suministro de electricidad, gas, vapor y aire acondicionado",50
+2021,Actividad no declarada,26
+2022,Venta por mayor y por menor,36384
+2022,Reparación de vehículos automotores,1297
+2022,Venta y reparación de motocicletas,169
+2022,Construcción,15159
+2022,Industria manufacturera,12222
+2022,Transporte y almacenamiento,7303
+2022,Actividades de alojamiento y servicios de comidas,6132
+2022,Servicios profesionales y técnicos,11191
+2022,Información y comunicaciones,6296
+2022,Actividades de servicios administrativos y de apoyo,4185
+2022,Otras actividades de servicio,1663
+2022,Servicios de salud y de asistencia social,1887
+2022,Actividades inmobiliarias,1188
+2022,Explotación de minas y canteras,3604
+2022,Servicios de educación,1837
+2022,Actividades artísticas de entretenimiento y recreativas,1234
+2022,Intermediación financiera y seguros,768
+2022,"Agricultura, ganadería, caza, pesca y silvicultura",558
+2022,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",176
+2022,"Suministro de electricidad, gas, vapor y aire acondicionado",92
+2022,Actividad no declarada,281
+2023,Venta por mayor y por menor,37353
+2023,Reparación de vehículos automotores,1352
+2023,Venta y reparación de motocicletas,184
+2023,Construcción,15674
+2023,Industria manufacturera,12591
+2023,Transporte y almacenamiento,7759
+2023,Actividades de alojamiento y servicios de comidas,6343
+2023,Servicios profesionales y técnicos,11552
+2023,Información y comunicaciones,6378
+2023,Actividades de servicios administrativos y de apoyo,4309
+2023,Otras actividades de servicio,1695
+2023,Servicios de salud y de asistencia social,1985
+2023,Actividades inmobiliarias,1255
+2023,Explotación de minas y canteras,3924
+2023,Servicios de educación,1901
+2023,Actividades artísticas de entretenimiento y recreativas,1269
+2023,Intermediación financiera y seguros,775
+2023,"Agricultura, ganadería, caza, pesca y silvicultura",584
+2023,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",179
+2023,"Suministro de electricidad, gas, vapor y aire acondicionado",92
+2023,Actividad no declarada,281
+2024,Venta por mayor y por menor,37921
+2024,Reparación de vehículos automotores,1382
+2024,Venta y reparación de motocicletas,187
+2024,Construcción,16025
+2024,Industria manufacturera,12817
+2024,Transporte y almacenamiento,8278
+2024,Actividades de alojamiento y servicios de comidas,6482
+2024,Servicios profesionales y técnicos,11841
+2024,Información y comunicaciones,6483
+2024,Actividades de servicios administrativos y de apoyo,4418
+2024,Otras actividades de servicio,1712
+2024,Servicios de salud y de asistencia social,2069
+2024,Actividades inmobiliarias,1311
+2024,Explotación de minas y canteras,4141
+2024,Servicios de educación,1969
+2024,Actividades artísticas de entretenimiento y recreativas,1319
+2024,Intermediación financiera y seguros,780
+2024,"Agricultura, ganadería, caza, pesca y silvicultura",598
+2024,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",186
+2024,"Suministro de electricidad, gas, vapor y aire acondicionado",96
+2024,Actividad no declarada,281
+2025,Venta por mayor y por menor,38756
+2025,Reparación de vehículos automotores,1427
+2025,Venta y reparación de motocicletas,191
+2025,Construcción,16235
+2025,Industria manufacturera,12999
+2025,Transporte y almacenamiento,8795
+2025,Actividades de alojamiento y servicios de comidas,6598
+2025,Servicios profesionales y técnicos,12017
+2025,Información y comunicaciones,6564
+2025,Actividades de servicios administrativos y de apoyo,4499
+2025,Otras actividades de servicio,1738
+2025,Servicios de salud y de asistencia social,2146
+2025,Actividades inmobiliarias,1357
+2025,Explotación de minas y canteras,4468
+2025,Servicios de educación,2055
+2025,Actividades artísticas de entretenimiento y recreativas,1369
+2025,Intermediación financiera y seguros,798
+2025,"Agricultura, ganadería, caza, pesca y silvicultura",617
+2025,"Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",198
+2025,"Suministro de electricidad, gas, vapor y aire acondicionado",95
+2025,Actividad no declarada,276

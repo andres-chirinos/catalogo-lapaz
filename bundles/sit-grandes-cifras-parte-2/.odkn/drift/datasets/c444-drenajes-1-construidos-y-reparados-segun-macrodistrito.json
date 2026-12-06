@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c444-drenajes-1-construidos-y-reparados-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1798,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/c444-drenajes-1-construidos-y-reparados-segun-macrodistrito/data.csv",
+      "target_sha256": "1b1b6b0283faa21f4f0a0e0caad2203a79355ebbd7584a12dbc44fe9c18e4e4b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c15-decretos-municipales-promulgados",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 95354,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 453
+      },
+      "target_ref": "nodes/c15-decretos-municipales-promulgados/data.csv",
+      "target_sha256": "6fd92ab0e6bfdae6b0ea6e52b14e7eff3e6ad5038a5b2b929f250dcfe3f2af7d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

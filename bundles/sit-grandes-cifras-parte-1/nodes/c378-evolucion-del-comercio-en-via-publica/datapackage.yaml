@@ -1,0 +1,20 @@
+name: c378-evolucion-del-comercio-en-via-publica
+title: EVOLUCIÓN DEL COMERCIO EN VÍA PÚBLICA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EVOLUCIÓN DEL COMERCIO EN VÍA
+  PÚBLICA, 2010 - 2021 (p). Unidad: (En número y en porcentaje). Fuente: Despacho
+  Alcalde Municipal - Dirección Municipal de Gobernabilidad.'
+resources:
+- name: c378-evolucion-del-comercio-en-via-publica
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

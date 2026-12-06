@@ -1,0 +1,20 @@
+name: c18-notas-de-prensa-editadas-por-mes
+title: NOTAS DE PRENSA EDITADAS POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NOTAS DE PRENSA EDITADAS POR
+  AÑO SEGÚN MES, 2010 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde Municipal
+  - Dirección de Comunicación.'
+resources:
+- name: c18-notas-de-prensa-editadas-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

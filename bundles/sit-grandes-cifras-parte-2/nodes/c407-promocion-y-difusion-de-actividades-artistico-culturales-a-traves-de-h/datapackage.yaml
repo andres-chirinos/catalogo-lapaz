@@ -1,0 +1,21 @@
+name: c407-promocion-y-difusion-de-actividades-artistico-culturales-a-traves-de-h
+title: PROMOCIÓN Y DIFUSIÓN DE ACTIVIDADES ARTÍSTICO CULTURALES A TRAVÉS DE HERRAMIENTAS
+  COMUNICACIONALES MASIVAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROMOCIÓN Y DIFUSIÓN DE ACTIVIDADES
+  ARTÍSTICO CULTURALES A TRAVÉS DE HERRAMIENTAS COMUNICACIONALES MASIVAS, 2010 - 2021
+  (p). Unidad: (En número). Fuente: Secretaría Municipal de Culturas.'
+resources:
+- name: c407-promocion-y-difusion-de-actividades-artistico-culturales-a-traves-de-h
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: HERRAMIENTAS COMUNICACIONALES
+      type: string
+    - name: valor
+      type: string

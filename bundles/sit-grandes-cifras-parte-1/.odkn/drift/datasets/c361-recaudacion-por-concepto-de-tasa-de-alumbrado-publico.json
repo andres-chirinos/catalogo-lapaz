@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c361-recaudacion-por-concepto-de-tasa-de-alumbrado-publico",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1032,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c361-recaudacion-por-concepto-de-tasa-de-alumbrado-publico/data.csv",
+      "target_sha256": "ab9f3003a7def060a436eb04ebe7bb1a0dae662e5a6d2070462284d834272a0d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

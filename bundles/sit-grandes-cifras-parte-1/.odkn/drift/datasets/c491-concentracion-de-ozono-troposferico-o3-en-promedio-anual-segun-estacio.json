@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c491-concentracion-de-ozono-troposferico-o3-en-promedio-anual-segun-estacio",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11540,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 240
+      },
+      "target_ref": "nodes/c491-concentracion-de-ozono-troposferico-o3-en-promedio-anual-segun-estacio/data.csv",
+      "target_sha256": "e9d2207139f4e73f32e1dd281955ab212e5150c166fda828ebcd3f717f5c1290"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c31-mausoleos-refaccionados-en-el-cementerio-general-1",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 234,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c31-mausoleos-refaccionados-en-el-cementerio-general-1/data.csv",
+      "target_sha256": "e46cf730848468d07f35ae9550ca276766fabbedc3c275ddc90c12720ab5bcf4"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

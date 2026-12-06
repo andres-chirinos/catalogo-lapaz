@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c308-cantidad-de-aulas-y-estudiantes-segun-macrodistrito-y-dependencia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 17047,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 330
+      },
+      "target_ref": "nodes/c308-cantidad-de-aulas-y-estudiantes-segun-macrodistrito-y-dependencia/data.csv",
+      "target_sha256": "8ae935b112d8eb17ad856dc352fdcd45bbaaa7afeeaf849ca1d07db3f6a9fbe8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

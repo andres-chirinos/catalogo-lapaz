@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c467-operativos-de-seguridad-ciudadana-intervenciones-de-control-y-fiscaliz",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1874,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 105
+      },
+      "target_ref": "nodes/c467-operativos-de-seguridad-ciudadana-intervenciones-de-control-y-fiscaliz/data.csv",
+      "target_sha256": "77f3551108090528fe2b651022a5d8ad477a74b3ba968f5d2a61a276b6b3624b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

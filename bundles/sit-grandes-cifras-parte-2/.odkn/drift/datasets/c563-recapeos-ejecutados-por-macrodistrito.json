@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c563-recapeos-ejecutados-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2302,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/c563-recapeos-ejecutados-por-macrodistrito/data.csv",
+      "target_sha256": "1dde0e5422094d250127d1645149fe689d3626aaa1315531d2072197b9cc0122"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

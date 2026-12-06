@@ -1,0 +1,20 @@
+name: c52-estado-de-los-tramites-municipales
+title: ESTADO DE LOS TRÁMITES MUNICIPALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESTADOS DE LOS TRÁMITES MUNICIPALES,
+  2010 - 2021 (p). Unidad: (En número de trámites). Fuente: Secretaría Municipal de
+  Administración y finanzas - Dirección de Administración General.'
+resources:
+- name: c52-estado-de-los-tramites-municipales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE TRÁMITE
+      type: string
+    - name: valor
+      type: string

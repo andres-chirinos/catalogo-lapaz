@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c10-presentacion-de-acciones-ante-el-tribunal-constitucional-segun-estado-d",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 961,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c10-presentacion-de-acciones-ante-el-tribunal-constitucional-segun-estado-d/data.csv",
+      "target_sha256": "4cf78128cb405a35560f54653eec827aab76a6dd7156c122314a52e0e4115dbe"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

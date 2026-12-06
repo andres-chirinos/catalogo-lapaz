@@ -1,0 +1,20 @@
+name: c517-importe-correspondiente-a-penalidades-ejecutadas-por-empresa
+title: IMPORTE CORRESPONDIENTE A PENALIDADES EJECUTADAS POR EMPRESA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: IMPORTE CORRESPONDIENTE A PENALIDADES
+  EJECUTADAS POR EMPRESA, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Sistema
+  de Regulación y Supervisión Municipal.'
+resources:
+- name: c517-importe-correspondiente-a-penalidades-ejecutadas-por-empresa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: valor
+      type: string

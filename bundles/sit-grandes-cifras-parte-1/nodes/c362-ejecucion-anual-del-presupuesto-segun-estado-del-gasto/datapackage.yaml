@@ -1,0 +1,20 @@
+name: c362-ejecucion-anual-del-presupuesto-segun-estado-del-gasto
+title: EJECUCIÓN ANUAL DEL PRESUPUESTO SEGÚN ESTADO DEL GASTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EJECUCIÓN ANUAL DEL PRESUPUESTO
+  SEGÚN ESTADO DEL GASTO, 2010 - 2021. Unidad: (En bolivianos y porcentaje). Fuente:
+  Secretaría Ejecutiva Municipal de Gestión Eficiente - Dirección de Finanzas.'
+resources:
+- name: c362-ejecucion-anual-del-presupuesto-segun-estado-del-gasto
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

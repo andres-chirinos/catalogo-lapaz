@@ -1,0 +1,20 @@
+name: c74-cantidad-de-evaluaciones-de-desempeno-de-personal
+title: CANTIDAD DE EVALUACIONES DE DESEMPEÑO DE PERSONAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE EVALUACIONES DE DESEMPEÑO
+  DE PERSONAL SEGÚN GESTIÓN, 2010 - 2022. Unidad: (En número). Fuente: Secretaría
+  Municipal de Adminstración y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c74-cantidad-de-evaluaciones-de-desempeno-de-personal
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

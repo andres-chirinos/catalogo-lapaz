@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c475-nuevas-intersecciones-semaforizadas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1603,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c475-nuevas-intersecciones-semaforizadas-segun-macrodistrito/data.csv",
+      "target_sha256": "2c8c4819eaec08ca9b19e6a249e17caa2dbf9e20c59726971a4fc76360d7cf35"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

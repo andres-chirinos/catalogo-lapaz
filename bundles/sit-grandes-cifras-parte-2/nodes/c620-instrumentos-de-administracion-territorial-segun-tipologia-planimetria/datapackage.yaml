@@ -1,0 +1,23 @@
+name: c620-instrumentos-de-administracion-territorial-segun-tipologia-planimetria
+title: INSTRUMENTOS DE ADMINISTRACION TERRITORIAL SEGÚN TIPOLOGIA (PLANIMETRIAS, PLANES
+  DE INTERVENCION VIAL, PLANO DE DIVISION Y PARTICIÓN, etc)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INSTRUMENTOS DE ADMINISTRACION
+  TERRITORIAL SEGÚN TIPOLOGIA (PLANIMETRIAS, PLANES DE INTERVENCION VIAL, PLANO DE
+  DIVISION Y PARTICIÓN, etc). Unidad: (En número de instrumentos de administración).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Desarrollo y Administración
+  Territorial.'
+resources:
+- name: c620-instrumentos-de-administracion-territorial-segun-tipologia-planimetria
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPOLOGÍA
+      type: string
+    - name: valor
+      type: string

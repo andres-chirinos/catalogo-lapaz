@@ -1,0 +1,22 @@
+name: c399-resultados-y-ejecucion-presupuestaria-de-la-agencia-de-desarrollo-econ
+title: RESULTADOS Y EJECUCIÓN PRESUPUESTARIA DE LA AGENCIA DE DESARROLLO ECONÓMICO
+  LOCAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ:RESULTADOS Y EJECUCIÓN PRESUPUESTARIA
+  DE LA AGENCIA DE DESARROLLO ECONÓMICO LOCAL, 2011 - 2021 (p). Unidad: (En bolivianos,
+  número de actividades y porcentaje). Fuente: Secretaría Ejecutiva Municipal- Dirección
+  de Actividades Económicas, Promoción de Inversiones y Turismo.'
+resources:
+- name: c399-resultados-y-ejecucion-presupuestaria-de-la-agencia-de-desarrollo-econ
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: Año
+      type: string
+    - name: valor
+      type: string

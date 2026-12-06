@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c529-actividades-e-intervenciones-de-cultura-ciudadana-por-gestion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6217,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/c529-actividades-e-intervenciones-de-cultura-ciudadana-por-gestion/data.csv",
+      "target_sha256": "42fde4c70682dafc85cdb64d1e02ec17760af09c13fbfbd489be920b9035656b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

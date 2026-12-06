@@ -1,0 +1,23 @@
+name: c306-estaciones-de-servicio-de-gasolina-especial-gasolina-premium-diesel-y
+title: ESTACIONES DE SERVICIO DE GASOLINA ESPECIAL, GASOLINA PREMIUM, DIÉSEL Y GAS
+  NATURAL VEHICULAR
+description: 'MUNICIPIO DE LA PAZ: ESTACIONES DE SERVICIO DE GASOLINA ESPECIAL, GASOLINA
+  PREMIUM, DIÉSEL Y GAS NATURAL VEHICULAR, 2021 (p). Unidad: (En número de estaciones).
+  Fuente: Agencia Nacional de Hidrocarburos - Dirección de Planificación y Estadística.'
+resources:
+- name: c306-estaciones-de-servicio-de-gasolina-especial-gasolina-premium-diesel-y
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: N°
+      type: string
+    - name: NOMBRE DE LA EESS
+      type: string
+    - name: DIRECCIÓN
+      type: string
+    - name: TIPO DE PRODUCTO VENDIDO
+      type: string

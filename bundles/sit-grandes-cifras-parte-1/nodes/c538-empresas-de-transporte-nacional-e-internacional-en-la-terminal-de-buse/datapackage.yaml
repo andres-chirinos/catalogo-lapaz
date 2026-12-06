@@ -1,0 +1,20 @@
+name: c538-empresas-de-transporte-nacional-e-internacional-en-la-terminal-de-buse
+title: EMPRESAS DE TRANSPORTE NACIONAL E INTERNACIONAL EN LA TERMINAL DE BUSES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EMPRESAS DE TRANSPORTE NACIONAL
+  E INTERNACIONAL EN LA TERMINAL DE BUSES, SEGÚN GESTIÓN, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Entidad Descentralizada Municipal Terminal de Buses La Paz.'
+resources:
+- name: c538-empresas-de-transporte-nacional-e-internacional-en-la-terminal-de-buse
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

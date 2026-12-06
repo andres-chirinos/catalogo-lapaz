@@ -1,0 +1,20 @@
+name: c338-base-empresarial-vigente-segun-actividad-economica
+title: BASE EMPRESARIAL VIGENTE SEGÚN ACTIVIDAD ECONÓMICA
+description: 'DEPARTAMENTO DE LA PAZ: BASE EMPRESARIAL VIGENTE SEGÚN ACTIVIDAD ECONÓMICA,
+  GESTIÓN 2010 - 2021 (p). Unidad: (En cantidad de empresas). Fuente: Servicio Plurinacional
+  de Registro de Comercio.'
+resources:
+- name: c338-base-empresarial-vigente-segun-actividad-economica
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDAD
+      type: string
+    - name: valor
+      type: string

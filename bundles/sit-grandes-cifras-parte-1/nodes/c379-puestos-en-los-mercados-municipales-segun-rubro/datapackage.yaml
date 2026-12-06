@@ -1,0 +1,20 @@
+name: c379-puestos-en-los-mercados-municipales-segun-rubro
+title: PUESTOS EN LOS MERCADOS MUNICIPALES SEGÚN RUBRO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PUESTOS EN LOS MERCADOS MUNICIPALES
+  SEGÚN RUBRO, 2010 - 2022 (p). Unidad: (En número de puestos ). Fuente: Secretaría
+  Municipal de Desarrollo Económico - Dirección de Actividades Económicas y Mercados.'
+resources:
+- name: c379-puestos-en-los-mercados-municipales-segun-rubro
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: RUBRO
+      type: string
+    - name: valor
+      type: string

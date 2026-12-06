@@ -1,0 +1,21 @@
+name: c393-resultados-plataforma-de-empleabilidad
+title: RESULTADOS PLATAFORMA DE EMPLEABILIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESULTADOS PLATAFORMA DE EMPLEABILIDAD,
+  2010 - 2021 (p). Unidad: (En número de instituciones académicas, personas y porcentaje).
+  Fuente: Secretaría Ejecutiva Municipal - Dirección de Actividades Económicas, Promoción
+  de Inversiones y Turismo.'
+resources:
+- name: c393-resultados-plataforma-de-empleabilidad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

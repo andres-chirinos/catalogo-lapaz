@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c442-camellonados-1-conformados-2-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2096,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c442-camellonados-1-conformados-2-segun-macrodistrito/data.csv",
+      "target_sha256": "9d0ee5f2c4a19cd515a594bb1c5873838cf0b847cfeed1b9f9a4fb7f4e8992d2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

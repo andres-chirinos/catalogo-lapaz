@@ -1,0 +1,21 @@
+name: c183-estado-de-avance-de-barrios-de-mil-colores-segun-macrodistrito
+title: ESTADO DE AVANCE DE BARRIOS DE MIL COLORES, SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESTADO DE AVANCE DE BARRIOS DE
+  VERDAD Y DE MIL COLORES SEGÚN MACRODISTRITO Y ESTADO DE AVANCE, 2006 - 2021 (p).
+  Unidad: (En número de barrios). Fuente: Secretaría Municipal de Infraestructura
+  Pública.'
+resources:
+- name: c183-estado-de-avance-de-barrios-de-mil-colores-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,22 @@
+name: c86-familias-beneficiadas-por-el-proyecto-huertos-organicos-familiares-segu
+title: FAMILIAS BENEFICIADAS POR EL PROYECTO "HUERTOS ORGÁNICOS FAMILIARES" SEGÚN
+  TIPO DE PRODUCCIÓN Y COMUNIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: FAMILIAS BENEFICIADAS POR EL
+  PROYECTO "HUERTOS ORGÁNICOS FAMILIARES" SEGÚN TIPO DE PRODUCCIÓN Y COMUNIDAD, 2010
+  - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Desarrollo Humano
+  - Dirección de Educación.'
+resources:
+- name: c86-familias-beneficiadas-por-el-proyecto-huertos-organicos-familiares-segu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE PRODUCCIÓN Y COMUNIDAD
+      type: string
+    - name: valor
+      type: string

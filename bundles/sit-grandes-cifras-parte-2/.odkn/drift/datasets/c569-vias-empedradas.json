@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c569-vias-empedradas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 319,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c569-vias-empedradas/data.csv",
+      "target_sha256": "2fdfbbcf2590e2358a7f40d85ac3a5ec8fcf002d02d2c909d8edacdae946f9e2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

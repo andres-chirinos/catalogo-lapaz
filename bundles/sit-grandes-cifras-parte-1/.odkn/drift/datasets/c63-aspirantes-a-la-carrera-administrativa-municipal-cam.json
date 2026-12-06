@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c63-aspirantes-a-la-carrera-administrativa-municipal-cam",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2823,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 44
+      },
+      "target_ref": "nodes/c63-aspirantes-a-la-carrera-administrativa-municipal-cam/data.csv",
+      "target_sha256": "a6841e386e9fe6f4862b0d89689aa9fec4ebd049f5025ad6e01b2ddcd891ab2a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,22 @@
+name: c370-cursos-de-manipulacion-de-alimentos-por-mes
+title: CURSOS DE MANIPULACIÓN DE ALIMENTOS POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CURSOS DE MANIPULACIÓN DE ALIMENTOS,
+  2009 - 2021 (p). Unidad: (En número de personas capacitadas). Fuente: Despacho Alcalde
+  Muncipal - Intendencia Municipal.'
+resources:
+- name: c370-cursos-de-manipulacion-de-alimentos-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AÑO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

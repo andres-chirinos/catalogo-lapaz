@@ -1,0 +1,19 @@
+name: c573-vias-mejoradas-1-segun-macrodistrito
+title: VÍAS MEJORADAS (1) SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VÍAS MEJORADAS (1) SEGÚN MACRODISTRITO,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Subalcaldias.'
+resources:
+- name: c573-vias-mejoradas-1-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

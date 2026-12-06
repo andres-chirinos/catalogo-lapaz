@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c396-resultados-plataforma-de-aceleracion-de-empresas-centro-de-promocion-e",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 26162,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 304
+      },
+      "target_ref": "nodes/c396-resultados-plataforma-de-aceleracion-de-empresas-centro-de-promocion-e/data.csv",
+      "target_sha256": "e10b14f90649a96855a68302bf859c5d2891b4da83f989fdbb5c26e00620602c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

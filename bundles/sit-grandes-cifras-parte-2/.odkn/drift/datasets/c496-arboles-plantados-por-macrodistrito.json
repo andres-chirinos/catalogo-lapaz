@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c496-arboles-plantados-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7380,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c496-arboles-plantados-por-macrodistrito/data.csv",
+      "target_sha256": "4fa1d17b72c0a5230540d903ddfcc0680e8fe6a50ea2291fa91619332b2e84d8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

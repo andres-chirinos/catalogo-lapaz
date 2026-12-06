@@ -1,0 +1,20 @@
+name: c520-inversion-programada-y-ejecutada-por-el-siremu
+title: INVERSIÓN PROGRAMADA Y EJECUTADA POR EL SIREMU
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  POR EL SIREMU, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Sistema de Regulación
+  y Supervisión Municipal.'
+resources:
+- name: c520-inversion-programada-y-ejecutada-por-el-siremu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c59-bienes-inmuebles-municipales-segun-tipo-y-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13356,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 288
+      },
+      "target_ref": "nodes/c59-bienes-inmuebles-municipales-segun-tipo-y-macrodistrito/data.csv",
+      "target_sha256": "702e3ea5334acd94b663f567a4e1ebbcc56d4d7292d97fba3f8c04a2f60ae52e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

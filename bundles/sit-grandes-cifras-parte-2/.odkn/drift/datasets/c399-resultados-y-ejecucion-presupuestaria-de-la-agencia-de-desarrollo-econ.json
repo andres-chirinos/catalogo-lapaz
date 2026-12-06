@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c399-resultados-y-ejecucion-presupuestaria-de-la-agencia-de-desarrollo-econ",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 15226,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 255
+      },
+      "target_ref": "nodes/c399-resultados-y-ejecucion-presupuestaria-de-la-agencia-de-desarrollo-econ/data.csv",
+      "target_sha256": "deae8725b9e5c110c147db95c64b7802675ed8c2db1bdb9002ae36002ed57fb7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

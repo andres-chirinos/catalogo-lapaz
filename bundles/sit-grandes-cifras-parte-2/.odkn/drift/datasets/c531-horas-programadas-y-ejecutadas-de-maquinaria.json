@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c531-horas-programadas-y-ejecutadas-de-maquinaria",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 661,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c531-horas-programadas-y-ejecutadas-de-maquinaria/data.csv",
+      "target_sha256": "248fece387b12a4c9333e46f12dbdefc89feed39152315ea1c1b7dd78d62a60c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

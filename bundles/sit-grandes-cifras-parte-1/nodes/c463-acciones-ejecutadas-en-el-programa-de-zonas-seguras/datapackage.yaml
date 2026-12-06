@@ -1,0 +1,27 @@
+name: c463-acciones-ejecutadas-en-el-programa-de-zonas-seguras
+title: ACCIONES EJECUTADAS EN EL PROGRAMA DE ZONAS SEGURAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACCIONES EJECUTADAS EN EL PROGRAMA
+  DE ZONAS SEGURAS, 2010 - 2022 (p). Unidad: (Descripción de actividades). Fuente:
+  Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana.'
+resources:
+- name: c463-acciones-ejecutadas-en-el-programa-de-zonas-seguras
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: MACRODISTRITO COTAHUMA
+      type: string
+    - name: MACRODISTRITO MAX PAREDES
+      type: string
+    - name: MACRODISTRITO PERIFÉRICA
+      type: string
+    - name: MACRODISTRITO SUR
+      type: string
+    - name: MACRODISTRITO CENTRO
+      type: string

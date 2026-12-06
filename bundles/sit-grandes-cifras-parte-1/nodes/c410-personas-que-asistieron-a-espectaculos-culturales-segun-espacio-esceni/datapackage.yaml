@@ -1,0 +1,23 @@
+name: c410-personas-que-asistieron-a-espectaculos-culturales-segun-espacio-esceni
+title: PERSONAS QUE ASISTIERON A ESPECTÁCULOS CULTURALES SEGÚN ESPACIO ESCÉNICO MUNICIPAL
+  (TEATROS MUNICIPALES Y SALAS DE EXHIBICION AUDIOVISUAL Y ESCENICA)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS QUE ASISTIERON A ESPECTÁCULOS
+  CULTURALES SEGÚN TEATRO MUNICIPAL, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Culturas - Dirección de Espacios Culturales y Formación
+  Cultural.'
+resources:
+- name: c410-personas-que-asistieron-a-espectaculos-culturales-segun-espacio-esceni
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESPACIO ESCÉNICO MUNICIPAL (TEATROS MUNICIPALES Y SALAS DE EXHIBICION
+        AUDIOVISUAL Y ESCENICA)
+      type: string
+    - name: valor
+      type: string

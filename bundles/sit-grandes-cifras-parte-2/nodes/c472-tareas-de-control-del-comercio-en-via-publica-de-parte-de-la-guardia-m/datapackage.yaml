@@ -1,0 +1,20 @@
+name: c472-tareas-de-control-del-comercio-en-via-publica-de-parte-de-la-guardia-m
+title: TAREAS DE CONTROL DEL COMERCIO EN VIA PÚBLICA DE PARTE DE LA GUARDIA MUNICIPAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TAREAS DE CONTROL DEL COMERCIO
+  EN VIA PÚBLICA DE PARTE DE LA GUARDIA MUNICIPAL, 2015 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Seguridad Ciudadana - Unidad de la Guardia Municipal.'
+resources:
+- name: c472-tareas-de-control-del-comercio-en-via-publica-de-parte-de-la-guardia-m
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TAREA
+      type: string
+    - name: valor
+      type: string

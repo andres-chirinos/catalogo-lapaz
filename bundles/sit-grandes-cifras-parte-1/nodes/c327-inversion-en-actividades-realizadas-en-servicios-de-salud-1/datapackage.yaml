@@ -1,0 +1,21 @@
+name: c327-inversion-en-actividades-realizadas-en-servicios-de-salud-1
+title: INVERSIÓN EN ACTIVIDADES REALIZADAS EN SERVICIOS DE SALUD (1)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN EN ACTIVIDADES REALIZADAS
+  EN SERVICIOS DE SALUD (1), 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c327-inversion-en-actividades-realizadas-en-servicios-de-salud-1
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

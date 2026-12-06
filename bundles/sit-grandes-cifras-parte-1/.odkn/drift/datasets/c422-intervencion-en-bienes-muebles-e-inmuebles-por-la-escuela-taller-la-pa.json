@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c422-intervencion-en-bienes-muebles-e-inmuebles-por-la-escuela-taller-la-pa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1902,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c422-intervencion-en-bienes-muebles-e-inmuebles-por-la-escuela-taller-la-pa/data.csv",
+      "target_sha256": "e9443f98451d82ddd4408f3d6232904eb7c14ef569f0ae665cc647f5e2ab7dd4"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

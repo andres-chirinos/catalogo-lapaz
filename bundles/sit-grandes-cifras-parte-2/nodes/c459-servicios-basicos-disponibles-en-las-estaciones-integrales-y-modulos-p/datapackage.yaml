@@ -1,0 +1,25 @@
+name: c459-servicios-basicos-disponibles-en-las-estaciones-integrales-y-modulos-p
+title: SERVICIOS BÁSICOS DISPONIBLES EN LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES
+  POR TIPO DE SERVICIO SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SERVICIOS BÁSICOS DISPONIBLES
+  EN LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES POR TIPO DE SERVICIO SEGÚN MACRODISTRITO,
+  2010 - 2021 (p). Unidad: (En número de conexiones). Fuente: Secretaría Municipal
+  de Movilidad y Seguridad Ciudadana - Dirección de Seguridad Ciudadana - Unidad de
+  Prevención Situacional.'
+resources:
+- name: c459-servicios-basicos-disponibles-en-las-estaciones-integrales-y-modulos-p
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

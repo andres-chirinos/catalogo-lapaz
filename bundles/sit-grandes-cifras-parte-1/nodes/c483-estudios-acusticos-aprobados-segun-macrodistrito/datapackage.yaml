@@ -1,0 +1,20 @@
+name: c483-estudios-acusticos-aprobados-segun-macrodistrito
+title: ESTUDIOS ACÚSTICOS APROBADOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESTUDIOS ACÚSTICOS APROBADOS
+  SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de estudios). Fuente: Autoridad
+  Ambiental Municipal.'
+resources:
+- name: c483-estudios-acusticos-aprobados-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

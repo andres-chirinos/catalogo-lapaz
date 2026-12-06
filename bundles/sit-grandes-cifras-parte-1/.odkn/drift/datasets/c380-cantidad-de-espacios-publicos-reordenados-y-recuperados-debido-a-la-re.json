@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c380-cantidad-de-espacios-publicos-reordenados-y-recuperados-debido-a-la-re",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1629,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c380-cantidad-de-espacios-publicos-reordenados-y-recuperados-debido-a-la-re/data.csv",
+      "target_sha256": "b40c8af82de9164c8747b93e2e47b927fbb3fb13eea28137671dfef38b2ee338"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

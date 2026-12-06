@@ -1,0 +1,21 @@
+name: c425-poblacion-escolar-sensibilizada-sobre-la-tematica-de-patrimonio-cultur
+title: POBLACIÓN ESCOLAR SENSIBILIZADA SOBRE LA TEMÁTICA DE PATRIMONIO CULTURAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: POBLACIÓN ESCOLAR SENSIBILIZADA
+  SOBRE LA TEMÁTICA DE PATRIMONIO CULTURAL, 2012 - 2021 (p). Unidad: (En número de
+  personas). Fuente: Secretaría Municipal de Culturas - Dirección de Promoción de
+  la Diversidad Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c425-poblacion-escolar-sensibilizada-sobre-la-tematica-de-patrimonio-cultur
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MATERIAL
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,41 @@
+name: c460-asignacion-de-vales-de-gasolina-especial-para-unidades-de-la-policia-b
+title: ASIGNACIÓN DE VALES DE GASOLINA ESPECIAL PARA UNIDADES DE LA POLICÍA BOLIVIANA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ASIGNACIÓN DE VALES DE GASOLINA
+  ESPECIAL PARA UNIDADES DE LA POLICÍA BOLIVIANA, 2016 - 2020. Unidad: (En litros).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana - Unidad de Prevención Situacional.'
+resources:
+- name: c460-asignacion-de-vales-de-gasolina-especial-para-unidades-de-la-policia-b
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: UNIDAD POLICIAL
+      type: string
+    - name: ENERO
+      type: string
+    - name: FEBRERO
+      type: string
+    - name: MARZO
+      type: string
+    - name: ABRIL
+      type: string
+    - name: MAYO
+      type: string
+    - name: JUNIO
+      type: string
+    - name: JULIO
+      type: string
+    - name: AGOSTO
+      type: string
+    - name: SEPTIEMBRE
+      type: string
+    - name: OCTUBRE
+      type: string
+    - name: NOVIEMBRE
+      type: string
+    - name: DICIEMBRE
+      type: string

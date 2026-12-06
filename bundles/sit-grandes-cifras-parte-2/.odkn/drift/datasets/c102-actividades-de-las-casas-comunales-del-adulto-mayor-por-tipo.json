@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c102-actividades-de-las-casas-comunales-del-adulto-mayor-por-tipo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 12034,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 13
+      },
+      "target_ref": "nodes/c102-actividades-de-las-casas-comunales-del-adulto-mayor-por-tipo/data.csv",
+      "target_sha256": "04ceee2c75fc18ada18798d3790239bbdf0ecc8387956ea821ad2de4472ea9ef"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

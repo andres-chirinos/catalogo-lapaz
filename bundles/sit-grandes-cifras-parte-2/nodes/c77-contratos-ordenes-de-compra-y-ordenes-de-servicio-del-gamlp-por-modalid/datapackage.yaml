@@ -1,0 +1,24 @@
+name: c77-contratos-ordenes-de-compra-y-ordenes-de-servicio-del-gamlp-por-modalid
+title: CONTRATOS, ÓRDENES DE COMPRA Y ÓRDENES DE SERVICIO DEL GAMLP POR MODALIDAD
+  DE CONTRATACIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONTRATOS, ÓRDENES DE COMPRA
+  Y ORDENES DE SERVICIO DEL GAMLP POR MODALIDAD DE CONTRATACIÓN, 2011 - 2021 (p).
+  Unidad: (En número y en bolivianos). Fuente: Secretaría Ejecutiva Municipal - Dirección
+  de Licitaciones y Contrataciones.'
+resources:
+- name: c77-contratos-ordenes-de-compra-y-ordenes-de-servicio-del-gamlp-por-modalid
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MODALIDAD
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

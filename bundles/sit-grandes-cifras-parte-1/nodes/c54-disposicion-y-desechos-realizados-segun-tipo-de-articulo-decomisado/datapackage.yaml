@@ -1,0 +1,21 @@
+name: c54-disposicion-y-desechos-realizados-segun-tipo-de-articulo-decomisado
+title: DISPOSICIÓN Y DESECHOS REALIZADOS SEGÚN TIPO DE ARTÍCULO DECOMISADO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DISPOSICIÓN Y DESECHOS REALIZADOS
+  SEGÚN TIPO DE ARTÍCULO DECOMISADO, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Administración y Finanzas - Dirección de Administración
+  General.'
+resources:
+- name: c54-disposicion-y-desechos-realizados-segun-tipo-de-articulo-decomisado
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE ARTÍCULO
+      type: string
+    - name: valor
+      type: string

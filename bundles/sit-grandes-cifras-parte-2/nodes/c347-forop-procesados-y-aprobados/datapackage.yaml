@@ -1,0 +1,20 @@
+name: c347-forop-procesados-y-aprobados
+title: FOROP PROCESADOS Y APROBADOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: FOROP PROCESADOS Y APROBADOS,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Planificación
+  - Dirección de Planificación Estratégica y Operaciones.'
+resources:
+- name: c347-forop-procesados-y-aprobados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

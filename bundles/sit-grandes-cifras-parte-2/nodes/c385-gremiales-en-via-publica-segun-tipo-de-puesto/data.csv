@@ -1,0 +1,497 @@
+gestion,TIPO DE PUESTO,valor
+2010,Anaquel,2052
+2010,Anaquel Estable,681
+2010,Anaquel Móvil,151
+2010,Caballete,1268
+2010,Caja,5
+2010,Cajón Lustrabotas,1
+2010,Canasta,19
+2010,Carrito Móvil,463
+2010,Carro,886
+2010,Caseta Estable,5
+2010,Espacio,3038
+2010,Estante,22
+2010,Heladera Móvil,1
+2010,Kiosco Estable,430
+2010,Maleta,110
+2010,Mesa,244
+2010,Micro Snack Estable,3
+2010,Micro Snack Móvil,222
+2010,Modular,14
+2010,Mostrador,10
+2010,Puesto Ambulante,149
+2010,Puesto de Venta,812
+2010,Puesto en Plástico,100
+2010,Sillón Lustrabotas,3
+2010,Snack,146
+2010,Tablero,168
+2010,Tarima,14901
+2010,Tarima - Feria,1318
+2010,Balde,3
+2010,Vitrina Móvil,93
+2010,Otros,944
+2011,Anaquel,2061
+2011,Anaquel Estable,684
+2011,Anaquel Móvil,152
+2011,Caballete,1274
+2011,Caja,5
+2011,Cajón Lustrabotas,1
+2011,Canasta,19
+2011,Carrito Móvil,465
+2011,Carro,890
+2011,Caseta Estable,5
+2011,Espacio,3051
+2011,Estante,22
+2011,Heladera Móvil,1
+2011,Kiosco Estable,432
+2011,Maleta,110
+2011,Mesa,245
+2011,Micro Snack Estable,3
+2011,Micro Snack Móvil,223
+2011,Modular,14
+2011,Mostrador,10
+2011,Puesto Ambulante,150
+2011,Puesto de Venta,816
+2011,Puesto en Plástico,100
+2011,Sillón Lustrabotas,3
+2011,Snack,147
+2011,Tablero,169
+2011,Tarima,14966
+2011,Tarima - Feria,1324
+2011,Balde,3
+2011,Vitrina Móvil,93
+2011,Otros,948
+2012,Anaquel,2048
+2012,Anaquel Estable,680
+2012,Anaquel Móvil,151
+2012,Caballete,1266
+2012,Caja,5
+2012,Cajón Lustrabotas,1
+2012,Canasta,19
+2012,Carrito Móvil,462
+2012,Carro,884
+2012,Caseta Estable,5
+2012,Espacio,3032
+2012,Estante,22
+2012,Heladera Móvil,1
+2012,Kiosco Estable,429
+2012,Maleta,110
+2012,Mesa,244
+2012,Micro Snack Estable,3
+2012,Micro Snack Móvil,222
+2012,Modular,14
+2012,Mostrador,10
+2012,Puesto Ambulante,149
+2012,Puesto de Venta,810
+2012,Puesto en Plástico,100
+2012,Sillón Lustrabotas,3
+2012,Snack,146
+2012,Tablero,168
+2012,Tarima,14873
+2012,Tarima - Feria,1315
+2012,Balde,3
+2012,Vitrina Móvil,93
+2012,Otros,942
+2013,Anaquel,2104
+2013,Anaquel Estable,698
+2013,Anaquel Móvil,155
+2013,Caballete,1300
+2013,Caja,5
+2013,Cajón Lustrabotas,1
+2013,Canasta,19
+2013,Carrito Móvil,475
+2013,Carro,908
+2013,Caseta Estable,5
+2013,Espacio,3114
+2013,Estante,23
+2013,Heladera Móvil,1
+2013,Kiosco Estable,441
+2013,Maleta,113
+2013,Mesa,250
+2013,Micro Snack Estable,3
+2013,Micro Snack Móvil,228
+2013,Modular,14
+2013,Mostrador,10
+2013,Puesto Ambulante,153
+2013,Puesto de Venta,832
+2013,Puesto en Plástico,103
+2013,Sillón Lustrabotas,3
+2013,Snack,150
+2013,Tablero,172
+2013,Tarima,15276
+2013,Tarima - Feria,1351
+2013,Balde,3
+2013,Vitrina Móvil,95
+2013,Otros,968
+2014,Anaquel,2116
+2014,Anaquel Estable,698
+2014,Anaquel Móvil,155
+2014,Caballete,1289
+2014,Caja,5
+2014,Cajón Lustrabotas,1
+2014,Canasta,19
+2014,Carrito Móvil,475
+2014,Carro,908
+2014,Caseta Estable,5
+2014,Espacio,3098
+2014,Estante,23
+2014,Heladera Móvil,1
+2014,Kiosco Estable,441
+2014,Maleta,113
+2014,Mesa,240
+2014,Micro Snack Estable,3
+2014,Micro Snack Móvil,228
+2014,Modular,14
+2014,Mostrador,10
+2014,Puesto Ambulante,153
+2014,Puesto de Venta,828
+2014,Puesto en Plástico,103
+2014,Sillón Lustrabotas,3
+2014,Snack,150
+2014,Tablero,171
+2014,Tarima,15021
+2014,Tarima - Feria,1351
+2014,Balde,3
+2014,Vitrina Móvil,95
+2014,Otros,967
+2015,Anaquel,2058
+2015,Anaquel Estable,679
+2015,Anaquel Móvil,151
+2015,Caballete,1254
+2015,Caja,5
+2015,Cajón Lustrabotas,1
+2015,Canasta,18
+2015,Carrito Móvil,462
+2015,Carro,883
+2015,Caseta Estable,5
+2015,Espacio,3013
+2015,Estante,22
+2015,Heladera Móvil,1
+2015,Kiosco Estable,429
+2015,Maleta,110
+2015,Mesa,233
+2015,Micro Snack Estable,3
+2015,Micro Snack Móvil,222
+2015,Modular,14
+2015,Mostrador,10
+2015,Puesto Ambulante,149
+2015,Puesto de Venta,805
+2015,Puesto en Plástico,100
+2015,Sillón Lustrabotas,3
+2015,Snack,146
+2015,Tablero,166
+2015,Tarima,14612
+2015,Tarima - Feria,1314
+2015,Balde,3
+2015,Vitrina Móvil,92
+2015,Otros,941
+2016,Anaquel,77
+2016,Anaquel Estable,1325
+2016,Anaquel Móvil,207
+2016,Caballete,83
+2016,Caja,51
+2016,Cajón Lustrabotas,295
+2016,Canasta,80
+2016,Carrito Móvil,887
+2016,Carro,6
+2016,Caseta Estable,37
+2016,Espacio,16
+2016,Estante,9
+2016,Heladera Móvil,5
+2016,Kiosco Estable,1563
+2016,Maleta,100
+2016,Mesa,498
+2016,Micro Snack Estable,11
+2016,Micro Snack Móvil,521
+2016,Modular,276
+2016,Mostrador,46
+2016,Puesto Ambulante,250
+2016,Puesto de Venta,911
+2016,Puesto en Plástico,500
+2016,Sillón Lustrabotas,47
+2016,Snack,0
+2016,Tablero,34
+2016,Tarima,27
+2016,Tarima - Feria,3475
+2016,Balde,8
+2016,Vitrina Móvil,288
+2016,Otros,16776
+2017,Anaquel,81
+2017,Anaquel Estable,1333
+2017,Anaquel Móvil,206
+2017,Caballete,99
+2017,Caja,51
+2017,Cajón Lustrabotas,294
+2017,Canasta,82
+2017,Carrito Móvil,887
+2017,Carro,6
+2017,Caseta Estable,38
+2017,Espacio,17
+2017,Estante,9
+2017,Heladera Móvil,5
+2017,Kiosco Estable,1571
+2017,Maleta,100
+2017,Mesa,498
+2017,Micro Snack Estable,11
+2017,Micro Snack Móvil,526
+2017,Modular,278
+2017,Mostrador,46
+2017,Puesto Ambulante,249
+2017,Puesto de Venta,919
+2017,Puesto en Plástico,507
+2017,Sillón Lustrabotas,47
+2017,Snack,0
+2017,Tablero,34
+2017,Tarima,28
+2017,Tarima - Feria,3542
+2017,Balde,8
+2017,Vitrina Móvil,290
+2017,Otros,16810
+2018,Anaquel,80.937631247375
+2018,Anaquel Estable,1331.9736105278
+2018,Anaquel Móvil,205.84138317234
+2018,Caballete,98.92377152457
+2018,Caja,50.960730785384
+2018,Cajón Lustrabotas,293.77362452751
+2018,Canasta,81.936861262775
+2018,Carrito Móvil,886.31702365953
+2018,Carro,5.9953800923982
+2018,Caseta Estable,37.970740585188
+2018,Espacio,16.986910261795
+2018,Estante,8.9930701385972
+2018,Heladera Móvil,4.9961500769985
+2018,Kiosco Estable,1569.7903541929
+2018,Maleta,99.923001539969
+2018,Mesa,497.61654766905
+2018,Micro Snack Estable,10.991530169397
+2018,Micro Snack Móvil,525.59498810024
+2018,Modular,277.78594428111
+2018,Mostrador,45.964580708386
+2018,Puesto Ambulante,248.80827383452
+2018,Puesto de Venta,918.29238415232
+2018,Puesto en Plástico,506.60961780764
+2018,Sillón Lustrabotas,46.963810723786
+2018,Snack,0
+2018,Tablero,33.97382052359
+2018,Tarima,27.978440431191
+2018,Tarima - Feria,3539.2727145457
+2018,Balde,7.9938401231975
+2018,Vitrina Móvil,289.77670446591
+2018,Otros,16797.056558869
+2019,Anaquel,86.814468710626
+2019,Anaquel Estable,1428.6874912502
+2019,Anaquel Móvil,220.78741425171
+2019,Caballete,106.10657286854
+2019,Caja,54.660961780764
+2019,Cajón Lustrabotas,315.10436791264
+2019,Canasta,87.886252274954
+2019,Carrito Móvil,950.67202155957
+2019,Carro,6.4307013859723
+2019,Caseta Estable,40.727775444491
+2019,Espacio,18.220320593588
+2019,Estante,9.6460520789584
+2019,Heladera Móvil,5.3589178216436
+2019,Kiosco Estable,1683.7719795604
+2019,Maleta,107.17835643287
+2019,Mesa,533.7482150357
+2019,Micro Snack Estable,11.789619207616
+2019,Micro Snack Móvil,563.7581548369
+2019,Modular,297.95583088338
+2019,Mostrador,49.302043959121
+2019,Puesto Ambulante,266.87410751785
+2019,Puesto de Venta,984.96909561809
+2019,Puesto en Plástico,543.39426711466
+2019,Sillón Lustrabotas,50.37382752345
+2019,Snack,0
+2019,Tablero,36.440641187176
+2019,Tarima,30.009939801204
+2019,Tarima - Feria,3796.2573848523
+2019,Balde,8.5742685146297
+2019,Vitrina Móvil,310.81723365533
+2019,Otros,18016.681716366
+2020,Anaquel,75.483200335993
+2020,Anaquel Estable,1242.2111857763
+2020,Anaquel Móvil,191.96962060759
+2020,Caballete,92.257244855103
+2020,Caja,47.526459470811
+2020,Cajón Lustrabotas,273.97606047879
+2020,Canasta,76.415091698166
+2020,Carrito Móvil,826.58763824724
+2020,Carro,5.5913481730365
+2020,Caseta Estable,35.411871762565
+2020,Espacio,15.842153156937
+2020,Estante,8.3870222595548
+2020,Heladera Móvil,4.6594568108638
+2020,Kiosco Estable,1464.0013299734
+2020,Maleta,93.189136217276
+2020,Mesa,464.08189836203
+2020,Micro Snack Estable,10.2508049839
+2020,Micro Snack Móvil,490.17485650287
+2020,Modular,259.06579868403
+2020,Mostrador,42.867002659947
+2020,Puesto Ambulante,232.04094918102
+2020,Puesto de Venta,856.40816183676
+2020,Puesto en Plástico,472.46892062159
+2020,Sillón Lustrabotas,43.79889402212
+2020,Snack,0
+2020,Tablero,31.684306313874
+2020,Tarima,26.092958140837
+2020,Tarima - Feria,3300.7592048159
+2020,Balde,7.4551308973821
+2020,Vitrina Móvil,270.2484950301
+2020,Otros,15665.093798124
+2021,Anaquel,75.480365392692
+2021,Anaquel Estable,1242.1645317094
+2021,Anaquel Móvil,191.96241075178
+2021,Caballete,92.253779924401
+2021,Caja,47.52467450651
+2021,Cajón Lustrabotas,273.96577068459
+2021,Canasta,76.412221755565
+2021,Carrito Móvil,826.55659386812
+2021,Carro,5.5911381772365
+2021,Caseta Estable,35.410541789164
+2021,Espacio,15.841558168837
+2021,Estante,8.3867072658547
+2021,Heladera Móvil,4.6592818143637
+2021,Kiosco Estable,1463.9463460731
+2021,Maleta,93.185636287274
+2021,Mesa,464.06446871063
+2021,Micro Snack Estable,10.2504199916
+2021,Micro Snack Móvil,490.15644687106
+2021,Modular,259.05606887862
+2021,Mostrador,42.865392692146
+2021,Puesto Ambulante,232.03223435531
+2021,Puesto de Venta,856.37599748005
+2021,Puesto en Plástico,472.45117597648
+2021,Sillón Lustrabotas,43.797249055019
+2021,Snack,0
+2021,Tablero,31.683116337673
+2021,Tarima,26.091978160437
+2021,Tarima - Feria,3300.6352372953
+2021,Balde,7.4548509029819
+2021,Vitrina Móvil,270.2383452331
+2021,Otros,15664.505459891
+2022,Anaquel,75
+2022,Anaquel Estable,1240
+2022,Anaquel Móvil,192
+2022,Caballete,92
+2022,Caja,47
+2022,Cajón Lustrabotas,273
+2022,Canasta,76
+2022,Carrito Móvil,825
+2022,Carro,6
+2022,Caseta Estable,35
+2022,Espacio,16
+2022,Estante,8
+2022,Heladera Móvil,5
+2022,Kiosco Estable,1461
+2022,Maleta,93
+2022,Mesa,463
+2022,Micro Snack Estable,10
+2022,Micro Snack Móvil,489
+2022,Modular,259
+2022,Mostrador,43
+2022,Puesto Ambulante,232
+2022,Puesto de Venta,855
+2022,Puesto en Plástico,472
+2022,Sillón Lustrabotas,44
+2022,Snack,0
+2022,Tablero,32
+2022,Tarima,26
+2022,Tarima - Feria,3294
+2022,Balde,7
+2022,Vitrina Móvil,270
+2022,Otros,15635
+2023,Anaquel,75
+2023,Anaquel Estable,1238
+2023,Anaquel Móvil,191
+2023,Caballete,92
+2023,Caja,47
+2023,Cajón Lustrabotas,273
+2023,Canasta,76
+2023,Carrito Móvil,824
+2023,Carro,6
+2023,Caseta Estable,35
+2023,Espacio,16
+2023,Estante,8
+2023,Heladera Móvil,5
+2023,Kiosco Estable,1459
+2023,Maleta,93
+2023,Mesa,463
+2023,Micro Snack Estable,10
+2023,Micro Snack Móvil,489
+2023,Modular,258
+2023,Mostrador,43
+2023,Puesto Ambulante,231
+2023,Puesto de Venta,854
+2023,Puesto en Plástico,471
+2023,Sillón Lustrabotas,44
+2023,Snack,0
+2023,Tablero,32
+2023,Tarima,26
+2023,Tarima - Feria,3290
+2023,Balde,7
+2023,Vitrina Móvil,269
+2023,Otros,15613
+2024,Anaquel,80
+2024,Anaquel Estable,1293
+2024,Anaquel Móvil,183
+2024,Caballete,62
+2024,Caja,30
+2024,Cajón Lustrabotas,156
+2024,Canasta,79
+2024,Carrito Móvil,793
+2024,Carro,6
+2024,Caseta Estable,37
+2024,Espacio,18
+2024,Estante,8
+2024,Heladera Móvil,4
+2024,Kiosco Estable,1521
+2024,Maleta,68
+2024,Mesa,437
+2024,Micro Snack Estable,15
+2024,Micro Snack Móvil,501
+2024,Modular,569
+2024,Mostrador,40
+2024,Puesto Ambulante,187
+2024,Puesto de Venta,812
+2024,Puesto en Plástico,405
+2024,Sillón Lustrabotas,29
+2024,Snack,0
+2024,Tablero,28
+2024,Tarima,15460
+2024,Tarima - Feria,3182
+2024,Balde,6
+2024,Vitrina Móvil,270
+2024,Otros,222
+2025,Anaquel,80
+2025,Anaquel Estable,1.298
+2025,Anaquel Móvil,184
+2025,Caballete,62
+2025,Caja,30
+2025,Cajón Lustrabotas,157
+2025,Canasta,79
+2025,Carrito Móvil,796
+2025,Carro,6
+2025,Caseta Estable,37
+2025,Espacio,18
+2025,Estante,8
+2025,Heladera Móvil,4
+2025,Kiosco Estable,1.527
+2025,Maleta,68
+2025,Mesa,439
+2025,Micro Snack Estable,15
+2025,Micro Snack Móvil,503
+2025,Modular,571
+2025,Mostrador,40
+2025,Puesto Ambulante,188
+2025,Puesto de Venta,815
+2025,Puesto en Plástico,407
+2025,Sillón Lustrabotas,29
+2025,Snack,0
+2025,Tablero,28
+2025,Tarima,15.523
+2025,Tarima - Feria,3.195
+2025,Balde,6
+2025,Vitrina Móvil,271
+2025,Otros,223

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c154-asociaciones-deportivas-beneficiadas-con-medallas-trofeos-material-dep",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 106378,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 2592
+      },
+      "target_ref": "nodes/c154-asociaciones-deportivas-beneficiadas-con-medallas-trofeos-material-dep/data.csv",
+      "target_sha256": "126aeff3ca8090604869888d93808025a7c6e138185a9f212ed45d29c2f47db3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

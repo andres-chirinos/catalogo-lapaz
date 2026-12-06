@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c540-cobro-por-ingreso-de-vehiculos-a-la-terminal-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10648,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 384
+      },
+      "target_ref": "nodes/c540-cobro-por-ingreso-de-vehiculos-a-la-terminal-segun-mes/data.csv",
+      "target_sha256": "49ca45efa212a35eeb8512e6d134e6e9bf50cad369fc7ba81b6798ceac315b1f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

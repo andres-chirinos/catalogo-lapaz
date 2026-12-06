@@ -1,0 +1,25 @@
+name: c95-ninos-y-ninas-participantes-del-programa-atencion-y-proteccion-para-los
+title: NIÑOS Y NIÑAS PARTICIPANTES DEL PROGRAMA "ATENCIÓN Y PROTECCIÓN PARA LOS NIÑOS
+  Y NIÑAS TRABAJADORES" POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NIÑOS Y NIÑAS PARTICIPANTES DEL
+  PROGRAMA "ATENCIÓN Y PROTECCIÓN PARA LOS NIÑOS Y NIÑAS TRABAJADORES" POR MACRODISTRITO,
+  2011 - 2021 (p). Unidad: (En número de niños/as atendidos). Fuente: Secretaria Municipal
+  de Desarrollo Humano -Dirección de Atención Social Integral -Unidad de Defensoría
+  Municipal.'
+resources:
+- name: c95-ninos-y-ninas-participantes-del-programa-atencion-y-proteccion-para-los
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: LUGAR
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c550-inversion-programada-y-ejecutada-en-la-terminal-de-buses-minasa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 421,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 20
+      },
+      "target_ref": "nodes/c550-inversion-programada-y-ejecutada-en-la-terminal-de-buses-minasa/data.csv",
+      "target_sha256": "dce7d3280baa2fcb67a7ca65846df3fb84d128a2ce59f9d5d1d24734e2f8511b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

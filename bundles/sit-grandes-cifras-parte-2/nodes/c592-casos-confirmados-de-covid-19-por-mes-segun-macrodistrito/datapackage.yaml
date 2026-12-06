@@ -1,0 +1,36 @@
+name: c592-casos-confirmados-de-covid-19-por-mes-segun-macrodistrito
+title: CASOS CONFIRMADOS DE COVID-19 POR MES SEGÚN MACRODISTRITO
+description: 'MUNICIPIO DE LA PAZ: CASOS CONFIRMADOS DE COVID-19 POR MES SEGÚN MACRODISTRITO,
+  2020 y 2022 (p). Unidad: (En número). Fuente: Servicio Departamental de Salud de
+  La Paz.'
+resources:
+- name: c592-casos-confirmados-de-covid-19-por-mes-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITOS
+      type: string
+    - name: COTAHUMA
+      type: string
+    - name: MAX PAREDES
+      type: string
+    - name: PERIFÉRICA
+      type: string
+    - name: SAN ANTONIO
+      type: string
+    - name: SUR
+      type: string
+    - name: MALLASA
+      type: string
+    - name: CENTRO
+      type: string
+    - name: HAMPATURI
+      type: string
+    - name: ZONGO
+      type: string
+    - name: SIN DIRECCIÓN(1)
+      type: string

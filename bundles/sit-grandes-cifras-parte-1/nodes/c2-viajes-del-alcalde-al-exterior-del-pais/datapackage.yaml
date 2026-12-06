@@ -1,0 +1,20 @@
+name: c2-viajes-del-alcalde-al-exterior-del-pais
+title: VIAJES DEL ALCALDE AL EXTERIOR DEL PAÍS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VIAJES DEL ALCALDE AL EXTERIOR
+  DEL PAÍS, 2010 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde Municipal
+  - Unidad de Gabinete.'
+resources:
+- name: c2-viajes-del-alcalde-al-exterior-del-pais
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

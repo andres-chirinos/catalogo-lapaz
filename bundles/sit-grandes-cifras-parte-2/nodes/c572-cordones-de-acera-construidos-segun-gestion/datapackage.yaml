@@ -1,0 +1,19 @@
+name: c572-cordones-de-acera-construidos-segun-gestion
+title: CORDONES DE ACERA CONSTRUIDOS SEGÚN GESTIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CORDONES DE ACERA CONSTRUIDOS
+  SEGÚN GESTIÓN, 2010 - 2021 (p). Unidad: (En metros lineales). Fuente: Subalcaldías.'
+resources:
+- name: c572-cordones-de-acera-construidos-segun-gestion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

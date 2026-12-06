@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c150-programas-de-deporte-formativo-1-por-actividad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7618,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c150-programas-de-deporte-formativo-1-por-actividad/data.csv",
+      "target_sha256": "7c3c8a70db68c951b627a2efb9cd22ef82026cc566348e091a1c3b5e57fa8947"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

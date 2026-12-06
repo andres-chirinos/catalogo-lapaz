@@ -1,0 +1,20 @@
+name: c612-atencion-legal-talleres-de-difusion-y-promocion-sobre-la-tenencia-de-l
+title: ATENCIÓN LEGAL, TALLERES DE DIFUSIÓN Y PROMOCIÓN SOBRE LA TENENCIA DE LA MASCOTA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ATENCIÓN LEGAL Y DE DIFUSIÓN
+  DE LA MASCOTA, 2015-2022 (p). Unidad: (En número). Fuente: Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad de Atención Integral de Animales y Zoonosis.'
+resources:
+- name: c612-atencion-legal-talleres-de-difusion-y-promocion-sobre-la-tenencia-de-l
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

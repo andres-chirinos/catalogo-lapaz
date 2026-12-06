@@ -1,0 +1,21 @@
+name: c430-fraternidades-participantes-en-las-principales-entradas-folkloricas-se
+title: FRATERNIDADES PARTICIPANTES EN LAS PRINCIPALES ENTRADAS FOLKLÓRICAS SEGÚN MACRODISTRITO
+description: 'MUNICIPIO DE LA PAZ: FRATERNIDADES PARTICIPANTES EN LAS PRINCIPALES
+  ENTRADAS FOLKLÓRICAS SEGÚN MACRODISTRITO, 2010 - 2022 (p). Unidad: (En número de
+  fraternidades). Fuente: Secretaría Municipal de Culturas - Dirección de Producción
+  de la Diversidad Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c430-fraternidades-participantes-en-las-principales-entradas-folkloricas-se
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

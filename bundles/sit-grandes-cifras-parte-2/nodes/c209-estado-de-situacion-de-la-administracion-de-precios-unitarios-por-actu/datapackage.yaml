@@ -1,0 +1,22 @@
+name: c209-estado-de-situacion-de-la-administracion-de-precios-unitarios-por-actu
+title: ESTADO DE SITUACIÓN DE LA ADMINISTRACIÓN DE PRECIOS UNITARIOS POR ACTUALIZACIONES
+description: 'ESTADO DE SITUACIÓN DE LA ADMINISTRACIÓN DE PRECIOS UNITARIOS POR ACTUALIZACIONES.
+  Unidad: (En número de ítems). Fuente: Secretaría Municipal de Infraestructura Pública
+  - Dirección de Ejecución y Supervisión de Infraestructuras Especiales.'
+resources:
+- name: c209-estado-de-situacion-de-la-administracion-de-precios-unitarios-por-actu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: Nº DE ACTUALIZACIÓN
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

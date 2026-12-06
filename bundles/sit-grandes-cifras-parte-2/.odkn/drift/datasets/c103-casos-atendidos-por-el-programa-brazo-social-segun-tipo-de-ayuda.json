@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c103-casos-atendidos-por-el-programa-brazo-social-segun-tipo-de-ayuda",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13155,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 300
+      },
+      "target_ref": "nodes/c103-casos-atendidos-por-el-programa-brazo-social-segun-tipo-de-ayuda/data.csv",
+      "target_sha256": "a18f7f6ce068a23b89e9f377c4bfd51df9af5a14dfa987038dcf6292c8f84584"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

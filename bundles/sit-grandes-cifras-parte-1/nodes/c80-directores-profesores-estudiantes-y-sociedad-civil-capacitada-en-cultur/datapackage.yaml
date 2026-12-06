@@ -1,0 +1,23 @@
+name: c80-directores-profesores-estudiantes-y-sociedad-civil-capacitada-en-cultur
+title: DIRECTORES, PROFESORES, ESTUDIANTES Y SOCIEDAD CIVIL CAPACITADA EN CULTURA
+  CIUDADANA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DIRECTORES, PROFESORES, ESTUDIANTES
+  Y SOCIEDAD CIVIL CAPACITADA EN CULTURA CIUDADANA, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Culturas y Turismo - Dirección de Formación Cultural
+  y Fomento a la Ciudadanía, Secretaría Municipal de Movilidad y Seguridad Ciudadana
+  - Dirección de Seguridad Ciudadana con Comunidad..'
+resources:
+- name: c80-directores-profesores-estudiantes-y-sociedad-civil-capacitada-en-cultur
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CAPACITADOS
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c426-resultados-de-seguimiento-academico-de-la-escuela-taller-la-paz
+title: RESULTADOS DE SEGUIMIENTO ACADÉMICO DE LA ESCUELA TALLER LA PAZ
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESULTADOS DE SEGUIMIENTO ACADÉMICO
+  DE LA ESCUELA TALLER LA PAZ, 2009 - 2021 (p). Unidad: (En número de intervenciones).
+  Fuente: Secretaría Municipal de Culturas - Dirección de Formación Cultural y Fomento
+  a la Ciudadanía.'
+resources:
+- name: c426-resultados-de-seguimiento-academico-de-la-escuela-taller-la-paz
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDAD
+      type: string
+    - name: valor
+      type: string

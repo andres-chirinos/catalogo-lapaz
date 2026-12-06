@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c434-canalizaciones-reparadas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2039,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c434-canalizaciones-reparadas-segun-macrodistrito/data.csv",
+      "target_sha256": "17eb3958b3bd2c5ef682184c6fb92608fc5f40bd16e1fa2726a9939fd3263afc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

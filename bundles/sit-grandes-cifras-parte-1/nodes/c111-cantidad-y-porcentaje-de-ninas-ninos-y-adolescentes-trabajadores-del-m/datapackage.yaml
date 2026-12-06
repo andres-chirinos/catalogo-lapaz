@@ -1,0 +1,25 @@
+name: c111-cantidad-y-porcentaje-de-ninas-ninos-y-adolescentes-trabajadores-del-m
+title: CANTIDAD Y PORCENTAJE DE NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES DEL MUNICIPIO
+  DE LA PAZ ATENDIDOS POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD Y PORCENTAJE DE NIÑAS,
+  NIÑOS Y ADOLESCENTES TRABAJADORES DEL MUNICIPIO DE LA PAZ ATENDIDOS POR MACRODISTRITO,
+  2011 - 2021 (p). Unidad: (En número y porcentaje). Fuente: Secretaria Municipal
+  de Desarrollo Humano -Dirección de Atención Social Integral -Unidad de Defensoría
+  Municipal.'
+resources:
+- name: c111-cantidad-y-porcentaje-de-ninas-ninos-y-adolescentes-trabajadores-del-m
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

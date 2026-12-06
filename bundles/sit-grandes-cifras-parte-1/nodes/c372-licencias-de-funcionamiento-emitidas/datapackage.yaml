@@ -1,0 +1,21 @@
+name: c372-licencias-de-funcionamiento-emitidas
+title: LICENCIAS DE FUNCIONAMIENTO EMITIDAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LICENCIAS DE FUNCIONAMIENTO EMITIDAS,
+  2010 - 2021 (p). Unidad: (En número de licencias y bolivianos). Fuente: Secretaría
+  Ejecutiva Municipal - Dirección de Actividades Económicas, Promoción de Inversión
+  y Turismo.'
+resources:
+- name: c372-licencias-de-funcionamiento-emitidas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

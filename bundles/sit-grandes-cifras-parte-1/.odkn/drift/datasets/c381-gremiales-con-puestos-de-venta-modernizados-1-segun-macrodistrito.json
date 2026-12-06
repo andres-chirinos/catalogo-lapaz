@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c381-gremiales-con-puestos-de-venta-modernizados-1-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1613,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c381-gremiales-con-puestos-de-venta-modernizados-1-segun-macrodistrito/data.csv",
+      "target_sha256": "e040289d9113bede1915af8ab26398f4c97643053e3fc37977debbf03c76938c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

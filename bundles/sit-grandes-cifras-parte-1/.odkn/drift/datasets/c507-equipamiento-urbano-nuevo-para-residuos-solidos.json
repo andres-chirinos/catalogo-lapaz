@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c507-equipamiento-urbano-nuevo-para-residuos-solidos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4032,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/c507-equipamiento-urbano-nuevo-para-residuos-solidos/data.csv",
+      "target_sha256": "29b51d9f8abe5dcdbc4562f4469157fc819b7dbb96b3241afb01bd5265f21739"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

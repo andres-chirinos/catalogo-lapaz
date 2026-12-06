@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c118-cantidad-de-personas-adultas-mayores-que-cuentan-con-la-tarjeta-del-ad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2194,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/c118-cantidad-de-personas-adultas-mayores-que-cuentan-con-la-tarjeta-del-ad/data.csv",
+      "target_sha256": "462c75e74e05833bb4ffb6ba156ea2cdd9c71c6088940bf3e1ded988327b42eb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

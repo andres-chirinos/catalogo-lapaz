@@ -1,0 +1,20 @@
+name: c419-personas-que-consultaron-bibliografia-en-las-bibliotecas-municipales
+title: PERSONAS QUE CONSULTARON BIBLIOGRAFÍA EN LAS BIBLIOTECAS MUNICIPALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS QUE CONSULTARON BIBLIOGRAFÍA
+  EN LAS BIBLIOTECAS MUNICIPALES, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Culturas - Dirección de Espacios Culturales y Formación Cultural.'
+resources:
+- name: c419-personas-que-consultaron-bibliografia-en-las-bibliotecas-municipales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: BIBLIOTECA
+      type: string
+    - name: valor
+      type: string

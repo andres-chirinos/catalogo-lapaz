@@ -1,0 +1,20 @@
+name: c339-base-empresarial-vigente-por-gestion-segun-departamento
+title: BASE EMPRESARIAL VIGENTE POR GESTIÓN SEGÚN DEPARTAMENTO
+description: 'BOLIVIA: BASE EMPRESARIAL VIGENTE POR GESTIÓN SEGÚN DEPARTAMENTO, 2014
+  - 2022 (p). Unidad: (En cantidad de empresas y porcentaje). Fuente: Servicio Plurinacional
+  de Registro de Comercio.'
+resources:
+- name: c339-base-empresarial-vigente-por-gestion-segun-departamento
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DEPARTAMENTO
+      type: string
+    - name: valor
+      type: string

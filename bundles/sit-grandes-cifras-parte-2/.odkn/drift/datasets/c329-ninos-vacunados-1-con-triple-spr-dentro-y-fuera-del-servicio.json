@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c329-ninos-vacunados-1-con-triple-spr-dentro-y-fuera-del-servicio",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 520,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c329-ninos-vacunados-1-con-triple-spr-dentro-y-fuera-del-servicio/data.csv",
+      "target_sha256": "b4cee1e661e9bc4abe4376798bfd52a90646e42efd3cbbe980fb3e4b6084e6bc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c432-declaratorias-de-patrimonio-inmaterial",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4820,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 40
+      },
+      "target_ref": "nodes/c432-declaratorias-de-patrimonio-inmaterial/data.csv",
+      "target_sha256": "3e38d6187fd17df882abcee9f5178c009b4ca6493cc2cbe0a45640d57ff272c5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

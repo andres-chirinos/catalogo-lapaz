@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c130-casos-registrados-en-los-servicios-legales-integrales-segun-macrodistr",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4197,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 155
+      },
+      "target_ref": "nodes/c130-casos-registrados-en-los-servicios-legales-integrales-segun-macrodistr/data.csv",
+      "target_sha256": "5e71ce4589654315847e8a8c6e28ffd37e9cc8a4db3b656175e4ba0682f57ad0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

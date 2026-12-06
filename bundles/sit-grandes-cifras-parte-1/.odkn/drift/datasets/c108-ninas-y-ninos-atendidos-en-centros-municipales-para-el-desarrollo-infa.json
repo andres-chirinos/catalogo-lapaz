@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c108-ninas-y-ninos-atendidos-en-centros-municipales-para-el-desarrollo-infa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 541,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c108-ninas-y-ninos-atendidos-en-centros-municipales-para-el-desarrollo-infa/data.csv",
+      "target_sha256": "a728413a61a7b7bc1e85f27263eb2b217febab9aa24aaa5af367ccaa2aa7dd14"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

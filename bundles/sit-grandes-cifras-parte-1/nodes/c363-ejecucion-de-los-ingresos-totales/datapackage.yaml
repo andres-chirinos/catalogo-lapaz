@@ -1,0 +1,20 @@
+name: c363-ejecucion-de-los-ingresos-totales
+title: EJECUCIÓN DE LOS INGRESOS TOTALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EJECUCIÓN DE LOS INGRESOS TOTALES,
+  2010 - 2021. Unidad: (En bolivianos). Fuente: Secretaría Ejecutiva Municipal de
+  Gestión Eficiente - Dirección de Finanzas.'
+resources:
+- name: c363-ejecucion-de-los-ingresos-totales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTION
+      type: string
+    - name: valor
+      type: string

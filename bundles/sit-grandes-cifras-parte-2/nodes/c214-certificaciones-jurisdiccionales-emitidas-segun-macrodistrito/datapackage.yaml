@@ -1,0 +1,20 @@
+name: c214-certificaciones-jurisdiccionales-emitidas-segun-macrodistrito
+title: CERTIFICACIONES JURISDICCIONALES EMITIDAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CERTIFICACIONES JURISDICCIONALES
+  EMITIDAS SEGÚN MACRODISTRITOS, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Desarrollo y Administración Territorial.'
+resources:
+- name: c214-certificaciones-jurisdiccionales-emitidas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITOS
+      type: string
+    - name: valor
+      type: string

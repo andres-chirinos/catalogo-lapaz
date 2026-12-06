@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c618-jovenes-que-participaron-en-eventos-colectivos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1118,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 25
+      },
+      "target_ref": "nodes/c618-jovenes-que-participaron-en-eventos-colectivos/data.csv",
+      "target_sha256": "e52fa51e66ecec7e155cfcb0b7fbf95386c80f178de5a2108fdfe3858ee15f90"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

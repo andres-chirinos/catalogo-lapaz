@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c141-actividad-de-mascotas-y-animales-vacunados-casos-de-rabia-esterilizaci",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2362,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c141-actividad-de-mascotas-y-animales-vacunados-casos-de-rabia-esterilizaci/data.csv",
+      "target_sha256": "6f663b791407de0fbce16065b0fa3bb6ddb500b4df452a3aae3230b85db44507"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,20 @@
+name: c116-equipo-de-apoyo-centros-de-dia
+title: EQUIPO DE APOYO CENTROS DE DÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EQUIPO DE APOYO CENTROS DE DÍA,
+  2014 - 2021 (p). Unidad: (Cantidad de personas). Fuente: Secretaria Municipal de
+  Desarrollo Humano -Dirección de Atención Social Integral.'
+resources:
+- name: c116-equipo-de-apoyo-centros-de-dia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DETALLE DEL EQUIPO CENTROS DE DÍA
+      type: string
+    - name: valor
+      type: string

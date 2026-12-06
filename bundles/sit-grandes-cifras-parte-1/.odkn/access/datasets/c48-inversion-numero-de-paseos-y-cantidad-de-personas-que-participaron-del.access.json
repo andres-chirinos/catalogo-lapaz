@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c48-inversion-numero-de-paseos-y-cantidad-de-personas-que-participaron-del",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c48-inversion-numero-de-paseos-y-cantidad-de-personas-que-participaron-del/data.csv",
+      "contract_ref": "nodes/c48-inversion-numero-de-paseos-y-cantidad-de-personas-que-participaron-del/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-48",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/48",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/48",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c48-inversion-numero-de-paseos-y-cantidad-de-personas-que-participaron-del/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

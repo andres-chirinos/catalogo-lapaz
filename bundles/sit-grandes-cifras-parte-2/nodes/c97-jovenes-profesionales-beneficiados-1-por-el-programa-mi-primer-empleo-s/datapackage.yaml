@@ -1,0 +1,20 @@
+name: c97-jovenes-profesionales-beneficiados-1-por-el-programa-mi-primer-empleo-s
+title: JÓVENES PROFESIONALES BENEFICIADOS (1) POR EL PROGRAMA "MI PRIMER EMPLEO" SEGÚN
+  SEXO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: JÓVENES PROFESIONALES BENEFICIADOS
+  (1) POR EL PROGRAMA "MI PRIMER EMPLEO" SEGÚN SEXO, 2011 - 2021 (p). Unidad: (En
+  número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención
+  Social Integral –Instituto de la Juventud.'
+resources:
+- name: c97-jovenes-profesionales-beneficiados-1-por-el-programa-mi-primer-empleo-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DESCRIPCIÓN
+      type: string
+    - name: PERSONAS SELECCIONADAS
+      type: string

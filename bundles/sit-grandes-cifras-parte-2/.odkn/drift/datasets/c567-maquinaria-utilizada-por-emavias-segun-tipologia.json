@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c567-maquinaria-utilizada-por-emavias-segun-tipologia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2472,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 85
+      },
+      "target_ref": "nodes/c567-maquinaria-utilizada-por-emavias-segun-tipologia/data.csv",
+      "target_sha256": "a35cd7ce0722c397001b10b1756d178c65e0c3270c0c648ed022bca62be8bf84"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+name: c494-concentracion-de-material-particulado-en-suspension-pm10-1-durante-las
+title: CONCENTRACIÓN DE MATERIAL PARTICULADO EN SUSPENSIÓN (PM10) (1) DURANTE LAS
+  CAMPAÑAS DE SAN JUAN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONCENTRACIÓN DE MATERIAL PARTICULADO
+  EN SUSPENSIÓN (PM10) (1) DURANTE LAS CAMPAÑAS DE SAN JUAN, 2010 - 2021 (p). Unidad:
+  (En µg/m3). Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c494-concentracion-de-material-particulado-en-suspension-pm10-1-durante-las
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESTACIÓN DE MONITOREO
+      type: string
+    - name: valor
+      type: string

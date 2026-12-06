@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c360-inversion-programada-y-ejecutada-en-gestion-territorial",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 653,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c360-inversion-programada-y-ejecutada-en-gestion-territorial/data.csv",
+      "target_sha256": "7feccbda429256adaa2bc4b82fc6eeec7f8868abc7f765796cc4ddf3777eca18"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

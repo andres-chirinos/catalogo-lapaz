@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c600-puntos-de-monitoreo-geodinamico-geodesico-1-administrados-por-el-gobie",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 215,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 12
+      },
+      "target_ref": "nodes/c600-puntos-de-monitoreo-geodinamico-geodesico-1-administrados-por-el-gobie/data.csv",
+      "target_sha256": "8e280a5ba01f1d5d075c49f16c8030f69a14aab975c9869b4cf27e08227a1872"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

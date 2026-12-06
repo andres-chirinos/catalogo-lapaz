@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c4-informes-de-auditoria-interna-segun-tipo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2026,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c4-informes-de-auditoria-interna-segun-tipo/data.csv",
+      "target_sha256": "0b761093ecaccb2d6ca528eb7e0cb5e28b1f9ab04eb12ecbb45b5313cc8352c9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

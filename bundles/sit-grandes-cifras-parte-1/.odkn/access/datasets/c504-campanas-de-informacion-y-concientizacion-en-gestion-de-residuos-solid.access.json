@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c504-campanas-de-informacion-y-concientizacion-en-gestion-de-residuos-solid",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c504-campanas-de-informacion-y-concientizacion-en-gestion-de-residuos-solid/data.csv",
+      "contract_ref": "nodes/c504-campanas-de-informacion-y-concientizacion-en-gestion-de-residuos-solid/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-504",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/504",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/504",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c504-campanas-de-informacion-y-concientizacion-en-gestion-de-residuos-solid/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

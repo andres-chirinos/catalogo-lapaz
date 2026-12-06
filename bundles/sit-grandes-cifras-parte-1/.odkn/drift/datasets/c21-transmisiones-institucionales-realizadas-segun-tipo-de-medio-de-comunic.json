@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c21-transmisiones-institucionales-realizadas-segun-tipo-de-medio-de-comunic",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 369,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 20
+      },
+      "target_ref": "nodes/c21-transmisiones-institucionales-realizadas-segun-tipo-de-medio-de-comunic/data.csv",
+      "target_sha256": "fd28d5c0bfe2cc450102dad2f0b6fd1fe78ed7c297f9151b679793a77315eb11"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

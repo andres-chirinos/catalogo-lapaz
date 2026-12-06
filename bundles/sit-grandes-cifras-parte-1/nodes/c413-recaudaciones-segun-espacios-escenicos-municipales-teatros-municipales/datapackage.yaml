@@ -1,0 +1,21 @@
+name: c413-recaudaciones-segun-espacios-escenicos-municipales-teatros-municipales
+title: RECAUDACIONES SEGÚN ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS MUNICIPALES Y SALAS
+  DE EXHIBICIÓN AUDIOVISUAL Y ESCÉNICA)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIONES SEGÚN TEATRO MUNICIPAL,
+  2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Municipal de Culturas
+  - Dirección de Espacios Culturales y Formación Cultural.'
+resources:
+- name: c413-recaudaciones-segun-espacios-escenicos-municipales-teatros-municipales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TEATROS
+      type: string
+    - name: valor
+      type: string

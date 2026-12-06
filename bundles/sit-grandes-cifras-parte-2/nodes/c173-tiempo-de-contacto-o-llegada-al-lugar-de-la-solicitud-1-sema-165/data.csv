@@ -1,0 +1,129 @@
+gestion,CONTACTO,subcategoria,valor
+2010,Menor o igual a 5 minutos,NÚMERO,4067
+2010,Menor o igual a 5 minutos,PORCENTAJE,39.435663725395
+2010,Entre 6 a 10 minutos,NÚMERO,4606
+2010,Entre 6 a 10 minutos,PORCENTAJE,44.662076990207
+2010,Entre 11 a 20 minutos,NÚMERO,1280
+2010,Entre 11 a 20 minutos,PORCENTAJE,12.411519441482
+2010,Mayor a 20 minutos,NÚMERO,360
+2010,Mayor a 20 minutos,PORCENTAJE,3.4907398429167
+2011,Menor o igual a 5 minutos,NÚMERO,6009
+2011,Menor o igual a 5 minutos,PORCENTAJE,41.347278607308
+2011,Entre 6 a 10 minutos,NÚMERO,6772
+2011,Entre 6 a 10 minutos,PORCENTAJE,46.597399022913
+2011,Entre 11 a 20 minutos,NÚMERO,1602
+2011,Entre 11 a 20 minutos,PORCENTAJE,11.023188605243
+2011,Mayor a 20 minutos,NÚMERO,150
+2011,Mayor a 20 minutos,PORCENTAJE,1.0321337645359
+2012,Menor o igual a 5 minutos,NÚMERO,7978
+2012,Menor o igual a 5 minutos,PORCENTAJE,41.798082464505
+2012,Entre 6 a 10 minutos,NÚMERO,8767
+2012,Entre 6 a 10 minutos,PORCENTAJE,45.931786032378
+2012,Entre 11 a 20 minutos,NÚMERO,2064
+2012,Entre 11 a 20 minutos,PORCENTAJE,10.813642793524
+2012,Mayor a 20 minutos,NÚMERO,278
+2012,Mayor a 20 minutos,PORCENTAJE,1.4564887095929
+2013,Menor o igual a 5 minutos,NÚMERO,6240
+2013,Menor o igual a 5 minutos,PORCENTAJE,35.687732342007
+2013,Entre 6 a 10 minutos,NÚMERO,7843
+2013,Entre 6 a 10 minutos,PORCENTAJE,44.855590506148
+2013,Entre 11 a 20 minutos,NÚMERO,2286
+2013,Entre 11 a 20 minutos,PORCENTAJE,13.074063482985
+2013,Mayor a 20 minutos,NÚMERO,1116
+2013,Mayor a 20 minutos,PORCENTAJE,6.382613668859
+2014,Menor o igual a 5 minutos,NÚMERO,7660
+2014,Menor o igual a 5 minutos,PORCENTAJE,41.468168038112
+2014,Entre 6 a 10 minutos,NÚMERO,8306
+2014,Entre 6 a 10 minutos,PORCENTAJE,44.965352966652
+2014,Entre 11 a 20 minutos,NÚMERO,2079
+2014,Entre 11 a 20 minutos,PORCENTAJE,11.254872239065
+2014,Mayor a 20 minutos,NÚMERO,427
+2014,Mayor a 20 minutos,PORCENTAJE,2.3116067561715
+2015,Menor o igual a 5 minutos,NÚMERO,7692
+2015,Menor o igual a 5 minutos,PORCENTAJE,41.151294671517
+2015,Entre 6 a 10 minutos,NÚMERO,8340
+2015,Entre 6 a 10 minutos,PORCENTAJE,44.618018403595
+2015,Entre 11 a 20 minutos,NÚMERO,2221
+2015,Entre 11 a 20 minutos,PORCENTAJE,11.882088594051
+2015,Mayor a 20 minutos,NÚMERO,439
+2015,Mayor a 20 minutos,PORCENTAJE,2.3485983308367
+2016,Menor o igual a 5 minutos,NÚMERO,8230
+2016,Menor o igual a 5 minutos,PORCENTAJE,41.810607600081
+2016,Entre 6 a 10 minutos,NÚMERO,8937
+2016,Entre 6 a 10 minutos,PORCENTAJE,45.402357244463
+2016,Entre 11 a 20 minutos,NÚMERO,2189
+2016,Entre 11 a 20 minutos,PORCENTAJE,11.120707173339
+2016,Mayor a 20 minutos,NÚMERO,328
+2016,Mayor a 20 minutos,PORCENTAJE,1.6663279821175
+2017,Menor o igual a 5 minutos,NÚMERO,4527
+2017,Menor o igual a 5 minutos,PORCENTAJE,24.64612369338
+2017,Entre 6 a 10 minutos,NÚMERO,5760
+2017,Entre 6 a 10 minutos,PORCENTAJE,31.358885017422
+2017,Entre 11 a 20 minutos,NÚMERO,6067
+2017,Entre 11 a 20 minutos,PORCENTAJE,33.030270034843
+2017,Mayor a 20 minutos,NÚMERO,2014
+2017,Mayor a 20 minutos,PORCENTAJE,10.964721254355
+2018,Menor o igual a 5 minutos,NÚMERO,3758
+2018,Menor o igual a 5 minutos,PORCENTAJE,24.114476386037
+2018,Entre 6 a 10 minutos,NÚMERO,4760
+2018,Entre 6 a 10 minutos,PORCENTAJE,30.544147843943
+2018,Entre 11 a 20 minutos,NÚMERO,4494
+2018,Entre 11 a 20 minutos,PORCENTAJE,28.83726899384
+2018,Mayor a 20 minutos,NÚMERO,2572
+2018,Mayor a 20 minutos,PORCENTAJE,16.504106776181
+2019,Menor o igual a 5 minutos,NÚMERO,4242
+2019,Menor o igual a 5 minutos,PORCENTAJE,31.775280898876
+2019,Entre 6 a 10 minutos,NÚMERO,4531
+2019,Entre 6 a 10 minutos,PORCENTAJE,33.940074906367
+2019,Entre 11 a 20 minutos,NÚMERO,2414
+2019,Entre 11 a 20 minutos,PORCENTAJE,18.082397003745
+2019,Mayor a 20 minutos,NÚMERO,2163
+2019,Mayor a 20 minutos,PORCENTAJE,16.202247191011
+2020,Menor o igual a 5 minutos,NÚMERO,2619
+2020,Menor o igual a 5 minutos,PORCENTAJE,26.057108745398
+2020,Entre 6 a 10 minutos,NÚMERO,2499
+2020,Entre 6 a 10 minutos,PORCENTAJE,24.863197691772
+2020,Entre 11 a 20 minutos,NÚMERO,2455
+2020,Entre 11 a 20 minutos,PORCENTAJE,24.425430305442
+2020,Mayor a 20 minutos,NÚMERO,2478
+2020,Mayor a 20 minutos,PORCENTAJE,24.654263257387
+2021,Menor o igual a 5 minutos,NÚMERO,2553
+2021,Menor o igual a 5 minutos,PORCENTAJE,35.453409248715
+2021,Entre 6 a 10 minutos,NÚMERO,3108
+2021,Entre 6 a 10 minutos,PORCENTAJE,43.160672128871
+2021,Entre 11 a 20 minutos,NÚMERO,975
+2021,Entre 11 a 20 minutos,PORCENTAJE,13.539786140814
+2021,Mayor a 20 minutos,NÚMERO,565
+2021,Mayor a 20 minutos,PORCENTAJE,7.8461324815998
+2022,Menor o igual a 5 minutos,NÚMERO,1865
+2022,Menor o igual a 5 minutos,PORCENTAJE,27
+2022,Entre 6 a 10 minutos,NÚMERO,3546
+2022,Entre 6 a 10 minutos,PORCENTAJE,53
+2022,Entre 11 a 20 minutos,NÚMERO,825
+2022,Entre 11 a 20 minutos,PORCENTAJE,12
+2022,Mayor a 20 minutos,NÚMERO,551
+2022,Mayor a 20 minutos,PORCENTAJE,8
+2023,Menor o igual a 5 minutos,NÚMERO,1987
+2023,Menor o igual a 5 minutos,PORCENTAJE,26
+2023,Entre 6 a 10 minutos,NÚMERO,3736
+2023,Entre 6 a 10 minutos,PORCENTAJE,48
+2023,Entre 11 a 20 minutos,NÚMERO,1660
+2023,Entre 11 a 20 minutos,PORCENTAJE,21
+2023,Mayor a 20 minutos,NÚMERO,384
+2023,Mayor a 20 minutos,PORCENTAJE,5
+2024,Menor o igual a 5 minutos,NÚMERO,1546
+2024,Menor o igual a 5 minutos,PORCENTAJE,20
+2024,Entre 6 a 10 minutos,NÚMERO,3721
+2024,Entre 6 a 10 minutos,PORCENTAJE,49
+2024,Entre 11 a 20 minutos,NÚMERO,1785
+2024,Entre 11 a 20 minutos,PORCENTAJE,23
+2024,Mayor a 20 minutos,NÚMERO,578
+2024,Mayor a 20 minutos,PORCENTAJE,8
+2025,Menor o igual a 5 minutos,NÚMERO,1988
+2025,Menor o igual a 5 minutos,PORCENTAJE,27
+2025,Entre 6 a 10 minutos,NÚMERO,3528
+2025,Entre 6 a 10 minutos,PORCENTAJE,48
+2025,Entre 11 a 20 minutos,NÚMERO,1311
+2025,Entre 11 a 20 minutos,PORCENTAJE,18
+2025,Mayor a 20 minutos,NÚMERO,520
+2025,Mayor a 20 minutos,PORCENTAJE,7
