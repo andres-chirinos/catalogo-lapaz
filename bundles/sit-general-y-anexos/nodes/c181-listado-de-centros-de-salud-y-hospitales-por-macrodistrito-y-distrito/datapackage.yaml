@@ -1,0 +1,20 @@
+name: c181-listado-de-centros-de-salud-y-hospitales-por-macrodistrito-y-distrito
+title: LISTADO DE CENTROS DE SALUD Y HOSPITALES POR MACRODISTRITO Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE CENTROS DE SALUD Y
+  HOSPITALES POR MACRODISTRITO Y DISTRITO, 2011 - 2022 (p). Unidad: (En porcentaje).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c181-listado-de-centros-de-salud-y-hospitales-por-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: Nº
+      type: string
+    - name: valor
+      type: string

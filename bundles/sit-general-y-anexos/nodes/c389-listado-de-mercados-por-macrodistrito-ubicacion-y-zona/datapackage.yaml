@@ -1,0 +1,24 @@
+name: c389-listado-de-mercados-por-macrodistrito-ubicacion-y-zona
+title: LISTADO DE MERCADOS POR MACRODISTRITO, UBICACIÓN Y ZONA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE MERCADOS POR MACRODISTRITO,
+  UBICACIÓN Y ZONA, 2021 (p). Unidad: N/D. Fuente: Despacho Alcalde Municipal - Dirección
+  Municipal de Gobernabilidad.'
+resources:
+- name: c389-listado-de-mercados-por-macrodistrito-ubicacion-y-zona
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: MERCADO
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: UBICACIÓN ACTUAL
+      type: string
+    - name: ZONA
+      type: string

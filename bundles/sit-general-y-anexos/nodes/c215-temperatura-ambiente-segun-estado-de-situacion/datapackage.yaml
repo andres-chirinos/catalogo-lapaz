@@ -1,0 +1,20 @@
+name: c215-temperatura-ambiente-segun-estado-de-situacion
+title: TEMPERATURA AMBIENTE SEGÚN ESTADO DE SITUACIÓN
+description: 'MUNICIPIO DE LA PAZ: TEMPERATURA AMBIENTE SEGÚN ESTADO DE SITUACIÓN,
+  2010 - 2021 (p). Unidad: (En grados centígrados). Fuente: Servicio Nacional de Meteorología
+  e Hidrología - SENAMHI.'
+resources:
+- name: c215-temperatura-ambiente-segun-estado-de-situacion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESTADO DE SITUACIÓN
+      type: string
+    - name: valor
+      type: string

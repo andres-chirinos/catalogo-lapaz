@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c181-listado-de-centros-de-salud-y-hospitales-por-macrodistrito-y-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 95422,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 1170
+      },
+      "target_ref": "nodes/c181-listado-de-centros-de-salud-y-hospitales-por-macrodistrito-y-distrito/data.csv",
+      "target_sha256": "e4a28081a84417afe3b2b5bbd6cab9698ad2fe255ab07f0d49e76a1762fb9328"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

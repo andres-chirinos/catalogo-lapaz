@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c107-centros-de-informacion-para-jovenes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1612,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 17
+      },
+      "target_ref": "nodes/c107-centros-de-informacion-para-jovenes/data.csv",
+      "target_sha256": "a65dc44397de4e4fd9c22ee479af7a8e5de18e84d95b1ca9930e9f3c0d5de50d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

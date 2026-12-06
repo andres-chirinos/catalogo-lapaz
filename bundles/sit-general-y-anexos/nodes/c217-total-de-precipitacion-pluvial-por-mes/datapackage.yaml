@@ -1,0 +1,20 @@
+name: c217-total-de-precipitacion-pluvial-por-mes
+title: TOTAL DE PRECIPITACIÓN PLUVIAL POR MES
+description: 'MUNICIPIO DE LA PAZ: TOTAL DE PRECIPITACIÓN PLUVIAL POR MES, 2010 -
+  2021 (p). Unidad: (En milímetros). Fuente: Servicio Nacional de Meteorología e Hidrología
+  - SENAMHI.'
+resources:
+- name: c217-total-de-precipitacion-pluvial-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MESES
+      type: string
+    - name: valor
+      type: string

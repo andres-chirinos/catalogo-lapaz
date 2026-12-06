@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c247-material-mas-utilizado-en-los-pisos-de-la-vivienda-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3423,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c247-material-mas-utilizado-en-los-pisos-de-la-vivienda-segun-distrito/data.csv",
+      "target_sha256": "7cd64912a245f4d612f3b80fd07220afded0e1dd8636eece51f213ee7492c1f3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

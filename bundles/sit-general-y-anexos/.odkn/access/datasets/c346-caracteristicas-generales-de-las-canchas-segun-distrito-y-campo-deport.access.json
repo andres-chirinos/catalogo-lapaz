@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport/data.csv",
+      "contract_ref": "nodes/c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 135060
+    },
+    {
+      "id": "sit-cuadro-346",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/346",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/346",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

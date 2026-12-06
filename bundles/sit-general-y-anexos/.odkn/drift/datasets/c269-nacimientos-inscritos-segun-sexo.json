@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c269-nacimientos-inscritos-segun-sexo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1044,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c269-nacimientos-inscritos-segun-sexo/data.csv",
+      "target_sha256": "3b4a666b3fe055c2a7e3cb66a90ef6631ea9bb0a512db1a805f702ee7a92ee0f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c271-divorcios-por-ano-segun-sexo-y-grupos-de-edad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 671,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c271-divorcios-por-ano-segun-sexo-y-grupos-de-edad/data.csv",
+      "target_sha256": "f300f4e416db9f65200cb6fea3a15eaa596eb85a40777f3cee16ccf127ba8575"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

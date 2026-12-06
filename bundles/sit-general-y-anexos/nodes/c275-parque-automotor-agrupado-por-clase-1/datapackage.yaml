@@ -1,0 +1,19 @@
+name: c275-parque-automotor-agrupado-por-clase-1
+title: PARQUE AUTOMOTOR AGRUPADO POR CLASE (1)
+description: 'MUNICIPIO DE LA PAZ: PARQUE AUTOMOTOR AGRUPADO POR CLASE (1), 2010 -
+  2021 (p). Unidad: (En número de vehículos). Fuente: Administración Tributaria Municipal.'
+resources:
+- name: c275-parque-automotor-agrupado-por-clase-1
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CLASE
+      type: string
+    - name: valor
+      type: string

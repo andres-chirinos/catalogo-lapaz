@@ -1,0 +1,20 @@
+name: c271-divorcios-por-ano-segun-sexo-y-grupos-de-edad
+title: DIVORCIOS POR AÑO SEGÚN SEXO Y GRUPOS DE EDAD
+description: 'MUNICIPIO DE LA PAZ: DIVORCIOS POR AÑO SEGÚN SEXO Y GRUPOS DE EDAD,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Dirección Nacional de Servicio de
+  Registro Cívico - Departamento de Tecnologías y Registro Cívico.'
+resources:
+- name: c271-divorcios-por-ano-segun-sexo-y-grupos-de-edad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: SEXO Y GRUPOS DE EDAD
+      type: string
+    - name: valor
+      type: string

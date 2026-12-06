@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c235-categoria-ocupacional-de-la-poblacion-ocupada-por-macrodistrito-y-dist",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 52292,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 594
+      },
+      "target_ref": "nodes/c235-categoria-ocupacional-de-la-poblacion-ocupada-por-macrodistrito-y-dist/data.csv",
+      "target_sha256": "2b0488a133e75ea63d249529d4439de9d466d7007cb5067cfa8568ff5b98b59f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

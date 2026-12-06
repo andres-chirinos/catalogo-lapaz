@@ -1,0 +1,20 @@
+name: c609-medidores-vigentes-de-gas-domiciliario-en-el-area-urbana-segun-distrit
+title: MEDIDORES VIGENTES DE GAS DOMICILIARIO EN EL ÁREA ÚRBANA SEGÚN DISTRITO
+description: 'MUNICIPIO DE LA PAZ: MEDIDORES VIGENTES DE GAS DOMICILIARIO EN EL ÁREA
+  ÚRBANA SEGÚN DISTRITO, 2002 - 2021 (p). Unidad: (En número). Fuente: Yacimientos
+  Petrolíferos Fiscales Bolivianos - YFPB.'
+resources:
+- name: c609-medidores-vigentes-de-gas-domiciliario-en-el-area-urbana-segun-distrit
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

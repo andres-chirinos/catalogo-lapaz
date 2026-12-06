@@ -1,0 +1,20 @@
+name: c259-ingresos-por-idh-iehd-regalias-coparticipacion-y-hipc-ii-segun-departa
+title: INGRESOS POR IDH, IEHD, REGALÍAS, COPARTICIPACIÓN Y HIPC II SEGÚN DEPARTAMENTO
+description: 'BOLIVIA: INGRESOS POR IDH, IEHD, REGALÍAS, COPARTICIPACIÓN Y HIPC II
+  SEGÚN DEPARTAMENTO, 2010 - 2020. Unidad: (En millones de bolivianos). Fuente: Ministerio
+  de Economía y Finanzas Públicas.'
+resources:
+- name: c259-ingresos-por-idh-iehd-regalias-coparticipacion-y-hipc-ii-segun-departa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DEPARTAMENTO
+      type: string
+    - name: valor
+      type: string

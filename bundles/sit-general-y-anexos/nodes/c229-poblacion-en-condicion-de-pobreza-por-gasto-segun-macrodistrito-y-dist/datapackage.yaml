@@ -1,0 +1,24 @@
+name: c229-poblacion-en-condicion-de-pobreza-por-gasto-segun-macrodistrito-y-dist
+title: POBLACIÓN EN CONDICIÓN DE POBREZA POR GASTO SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: POBLACIÓN EN CONDICIÓN DE POBREZA POR GASTO SEGÚN
+  MACRODISTRITO Y DISTRITO, 2012. Unidad: (En porcentaje). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Programa de Análisis e Investigación Municipal - Medición de la Pobreza en el
+  Municipio de La Paz, 2012.'
+resources:
+- name: c229-poblacion-en-condicion-de-pobreza-por-gasto-segun-macrodistrito-y-dist
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c216-humedad-relativa-y-precipitacion-pluvial",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2198,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c216-humedad-relativa-y-precipitacion-pluvial/data.csv",
+      "target_sha256": "4d773541a55cd255edda80b75fa5d4adc252d9e0dd68fcf21b08ef00c0f96db8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

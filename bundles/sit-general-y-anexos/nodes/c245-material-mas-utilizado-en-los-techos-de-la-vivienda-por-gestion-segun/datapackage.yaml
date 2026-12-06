@@ -1,0 +1,22 @@
+name: c245-material-mas-utilizado-en-los-techos-de-la-vivienda-por-gestion-segun
+title: MATERIAL MÁS UTILIZADO EN LOS TECHOS DE LA VIVIENDA POR GESTIÓN SEGÚN DISTRITO
+description: 'MUNICIPIO DE LA PAZ: MATERIAL MÁS UTILIZADO EN LOS TECHOS DE LA VIVIENDA
+  POR GESTIÓN SEGÚN DISTRITO, 1992, 2001 Y 2018. Unidad: (En porcentaje). Fuente:
+  Instituto Nacional de Estadística. Censo Nacional de Población y Vivienda 1992,
+  2001 - Secretaría Municipal de Planificación. Encuesta Municipal de Hogares 2018
+  y 2023.'
+resources:
+- name: c245-material-mas-utilizado-en-los-techos-de-la-vivienda-por-gestion-segun
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: valor
+      type: string

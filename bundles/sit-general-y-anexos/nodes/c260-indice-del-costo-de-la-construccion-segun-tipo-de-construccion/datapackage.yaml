@@ -1,0 +1,20 @@
+name: c260-indice-del-costo-de-la-construccion-segun-tipo-de-construccion
+title: ÍNDICE DEL COSTO DE LA CONSTRUCCIÓN SEGÚN TIPO DE CONSTRUCCIÓN
+description: 'MUNICIPIO DE LA PAZ: ÍNDICE DEL COSTO DE LA CONSTRUCCIÓN SEGÚN TIPO
+  DE CONSTRUCCIÓN, 2010 - 2021 (p). Unidad: (Base 2002). Fuente: Instituto Nacional
+  de Estadística.'
+resources:
+- name: c260-indice-del-costo-de-la-construccion-segun-tipo-de-construccion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE CONSTRUCCIÓN
+      type: string
+    - name: valor
+      type: string

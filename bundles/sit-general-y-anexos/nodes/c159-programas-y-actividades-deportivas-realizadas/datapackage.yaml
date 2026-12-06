@@ -1,0 +1,20 @@
+name: c159-programas-y-actividades-deportivas-realizadas
+title: PROGRAMAS Y ACTIVIDADES DEPORTIVAS REALIZADAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROGRAMAS Y ACTIVIDADES DEPORTIVAS
+  REALIZADAS, 2010 - 2021 (p). Unidad: (En número de actividades). Fuente: Secretaría
+  Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c159-programas-y-actividades-deportivas-realizadas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES REALIZADAS
+      type: string
+    - name: valor
+      type: string

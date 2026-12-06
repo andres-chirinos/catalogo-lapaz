@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c244-tenencia-de-la-vivienda-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3670,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c244-tenencia-de-la-vivienda-segun-distrito/data.csv",
+      "target_sha256": "1148963070c4645dca4c2d9efc44d364427d2527e3676210821b1afe9e0e1d23"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

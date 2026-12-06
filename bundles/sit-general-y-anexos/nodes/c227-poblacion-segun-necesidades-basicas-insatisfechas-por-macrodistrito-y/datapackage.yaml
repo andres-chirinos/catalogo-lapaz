@@ -1,0 +1,21 @@
+name: c227-poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y
+title: POBLACIÓN SEGÚN NECESIDADES BÁSICAS INSATISFECHAS POR MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: POBLACIÓN SEGÚN NECESIDADES BÁSICAS INSATISFECHAS
+  POR MACRODISTRITO Y DISTRITO, 2018. Unidad: (En porcentaje). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Encuesta Municipal ODS 2018.'
+resources:
+- name: c227-poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

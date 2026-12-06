@@ -1,0 +1,21 @@
+name: c606-registro-de-uniones-libres-por-ano-de-registro-segun-sexo
+title: REGISTRO DE UNIONES LIBRES POR AÑO DE REGISTRO SEGÚN SEXO
+description: 'MUNICPIO DE LA PAZ: REGISTRO DE UNIONES LIBRES POR AÑO DE REGISTRO SEGÚN
+  SEXO, 2016 - 2022 (p). Unidad: (En número). Fuente: Dirección Nacional de Servicio
+  de Registro Cívico - Departamento de Tecnologías y Registro Cívico (Elaborado con
+  la Base de Datos de Registro Civil).'
+resources:
+- name: c606-registro-de-uniones-libres-por-ano-de-registro-segun-sexo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: PERIODOS
+      type: string
+    - name: valor
+      type: string

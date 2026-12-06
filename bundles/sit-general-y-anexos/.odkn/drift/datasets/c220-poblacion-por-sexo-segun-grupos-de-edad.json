@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c220-poblacion-por-sexo-segun-grupos-de-edad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6977,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 216
+      },
+      "target_ref": "nodes/c220-poblacion-por-sexo-segun-grupos-de-edad/data.csv",
+      "target_sha256": "8f911c4897254088c190228396e4acba8cb257b0ffc9e9c9126b467a4c71a254"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

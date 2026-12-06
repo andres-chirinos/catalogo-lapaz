@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c251-desague-del-bano-en-la-vivienda-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3242,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c251-desague-del-bano-en-la-vivienda-segun-distrito/data.csv",
+      "target_sha256": "f455385978ca6b3dd1c5470897d1e57e00f9a93b9dc380348c1bfc1b225c2543"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

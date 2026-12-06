@@ -1,0 +1,21 @@
+name: c617-indice-de-costo-de-la-construccion-de-edificaciones-residenciales-por
+title: ÍNDICE DE COSTO DE LA CONSTRUCCIÓN DE EDIFICACIONES RESIDENCIALES POR MES
+description: 'ÍNDICE DE COSTO DE LA CONSTRUCCIÓN DE EDIFICACIONES RESIDENCIALES POR
+  MES. Unidad: (Índice Base Dic-2020). Fuente: Instituto Nacional de Estadística.'
+resources:
+- name: c617-indice-de-costo-de-la-construccion-de-edificaciones-residenciales-por
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: FASE Y COMPONENTE
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c53-sistemas-informaticos-desarrollados",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 106928,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 232
+      },
+      "target_ref": "nodes/c53-sistemas-informaticos-desarrollados/data.csv",
+      "target_sha256": "5384b17716eeb68fa395c5047f833e3acd7839fcc608323d0dd965038b52aaa9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

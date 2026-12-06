@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c389-listado-de-mercados-por-macrodistrito-ubicacion-y-zona",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 35058,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 437
+      },
+      "target_ref": "nodes/c389-listado-de-mercados-por-macrodistrito-ubicacion-y-zona/data.csv",
+      "target_sha256": "55d6e0eb6c196c538da7305b1d67675246c1446d42846bcf1be59db0d5e45b6c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

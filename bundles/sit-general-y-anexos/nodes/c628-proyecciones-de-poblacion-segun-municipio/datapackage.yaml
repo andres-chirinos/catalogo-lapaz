@@ -1,0 +1,21 @@
+name: c628-proyecciones-de-poblacion-segun-municipio
+title: PROYECCIONES DE POBLACIÓN SEGÚN MUNICIPIO
+description: 'BOLIVIA: PROYECCIONES DE POBLACIÓN SEGÚN MUNICIPIO, 2012 - 2022 (pry).
+  Unidad: (En número de personas). Fuente: Instituto Nacional de Estadística. Estimaciones
+  y Proyecciones de Población, Revisión 2020. Ministerio de Salud y Deportes - Ministerio
+  de Educación.'
+resources:
+- name: c628-proyecciones-de-poblacion-segun-municipio
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ÁREA GEOGRÁFICA
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c259-ingresos-por-idh-iehd-regalias-coparticipacion-y-hipc-ii-segun-departa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3424,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 126
+      },
+      "target_ref": "nodes/c259-ingresos-por-idh-iehd-regalias-coparticipacion-y-hipc-ii-segun-departa/data.csv",
+      "target_sha256": "e253b28e260c885436568a3483123770083b347d4c458f74d1f4a0573b9149ef"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

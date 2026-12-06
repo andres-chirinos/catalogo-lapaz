@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c615-precios-promedio-del-indice-de-costo-de-construccion-materiales-y-herr",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 42405,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 620
+      },
+      "target_ref": "nodes/c615-precios-promedio-del-indice-de-costo-de-construccion-materiales-y-herr/data.csv",
+      "target_sha256": "524b405500732b944f75d783cc4bd94820ad75c1857363d0c9112b072921195c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

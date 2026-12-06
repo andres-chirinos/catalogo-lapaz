@@ -1,0 +1,31 @@
+name: c474-listado-de-las-estaciones-integrales-y-modulos-policiales
+title: LISTADO DE LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE LAS ESTACIONES INTEGRALES
+  Y MÓDULOS POLICIALES, 2021 (p). Unidad: (Estaciones integrales y módulos policiales).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana - Unidad de Prevención Situacional.'
+resources:
+- name: c474-listado-de-las-estaciones-integrales-y-modulos-policiales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: NOMBRE DE MÓDULOS POLICIALES (1)
+      type: string
+    - name: NÚMERO MACRODISTRITO
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: DISTRITO MUNICIPAL
+      type: string
+    - name: ZONA
+      type: string
+    - name: UBICACIÓN
+      type: string
+    - name: INFRAESTRUCTURA PROPIA
+      type: string

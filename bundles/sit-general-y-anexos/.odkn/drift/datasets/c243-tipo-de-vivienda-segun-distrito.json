@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c243-tipo-de-vivienda-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3957,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c243-tipo-de-vivienda-segun-distrito/data.csv",
+      "target_sha256": "fd36f3beaa9845519345c70b5a03dc3c0628229015266284ed3d39a499fa1ae6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

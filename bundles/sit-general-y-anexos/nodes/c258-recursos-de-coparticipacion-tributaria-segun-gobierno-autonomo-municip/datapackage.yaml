@@ -1,0 +1,21 @@
+name: c258-recursos-de-coparticipacion-tributaria-segun-gobierno-autonomo-municip
+title: RECURSOS DE COPARTICIPACIÓN TRIBUTARIA SEGÚN GOBIERNO AUTÓNOMO MUNICIPAL DE
+  CIUDADES CAPITALES MÁS EL ALTO
+description: 'BOLIVIA: RECURSOS DE COPARTICIPACIÓN TRIBUTARIA SEGÚN GOBIERNO AUTÓNOMO
+  MUNICIPAL, 2010 - 2021. Unidad: (En millones de bolivianos). Fuente: Ministerio
+  de Economía y Finanzas Públicas.'
+resources:
+- name: c258-recursos-de-coparticipacion-tributaria-segun-gobierno-autonomo-municip
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DEPARTAMENTO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,18 @@
+name: c107-centros-de-informacion-para-jovenes
+title: CENTROS DE INFORMACIÓN PARA JÓVENES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CENTROS DE INFORMACIÓN PARA JÓVENES,
+  2021 (p). Unidad: Centros de información. Fuente: Secretaria Municipal de Desarrollo
+  Humano -Dirección de Atención Social Integral –Instituto de la Juventud.'
+resources:
+- name: c107-centros-de-informacion-para-jovenes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: UBICACIÓN
+      type: string

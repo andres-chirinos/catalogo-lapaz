@@ -1,0 +1,21 @@
+name: c231-indice-de-gini-1-por-macrodistrito-y-distrito
+title: ÍNDICE DE GINI(1) POR MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: ÍNDICE DE GINI(1) POR MACRODISTRITO Y DISTRITO,
+  2016. Unidad: N/D. Fuente: Secretaría Municipal de Planificación - Dirección de
+  Investigación, Información y Estadísticas Municipales - Encuesta Municipal de Hogares
+  SISMA, 2016.'
+resources:
+- name: c231-indice-de-gini-1-por-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,19 @@
+name: c256-producto-interno-bruto-por-ano
+title: PRODUCTO INTERNO BRUTO POR AÑO
+description: 'BOLIVIA: PRODUCTO INTERNO BRUTO POR AÑO, 2010 - 2021 (p). Unidad: (En
+  bolivianos, dólares americanos y porcentaje). Fuente: Instituto Nacional de Estadística.'
+resources:
+- name: c256-producto-interno-bruto-por-ano
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: VARIABLE
+      type: string
+    - name: valor
+      type: string

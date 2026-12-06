@@ -1,0 +1,23 @@
+name: c234-sectores-del-mercado-de-trabajo-de-la-poblacion-ocupada-por-macrodistr
+title: SECTORES DEL MERCADO DE TRABAJO DE LA POBLACIÓN OCUPADA POR MACRODISTRITO Y
+  DISTRITO, 2012
+description: 'MUNICIPIO DE LA PAZ: SECTORES DEL MERCADO DE TRABAJO DE LA POBLACIÓN
+  OCUPADA POR MACRODISTRITO Y DISTRITO, 2012. Unidad: (En porcentajes y número de
+  personas). Fuente: Secretaría Municipal de Planificación - Dirección de Investigación,
+  Información y Estadísticas Municipales - Programa de Análisis e Investigación Municipal
+  - Encuesta Municipal de Empleo, 2012.'
+resources:
+- name: c234-sectores-del-mercado-de-trabajo-de-la-poblacion-ocupada-por-macrodistr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

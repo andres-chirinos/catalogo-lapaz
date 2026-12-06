@@ -1,0 +1,23 @@
+name: c228-poblacion-en-condicion-de-pobreza-por-ingreso-segun-macrodistrito-y-di
+title: POBLACIÓN EN CONDICIÓN DE POBREZA POR INGRESO SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: POBLACIÓN EN CONDICIÓN DE POBREZA POR INGRESO SEGÚN
+  MACRODISTRITO Y DISTRITO, 2016. Unidad: (En porcentaje). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Encuesta Municipal de Hogares, 2023.'
+resources:
+- name: c228-poblacion-en-condicion-de-pobreza-por-ingreso-segun-macrodistrito-y-di
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

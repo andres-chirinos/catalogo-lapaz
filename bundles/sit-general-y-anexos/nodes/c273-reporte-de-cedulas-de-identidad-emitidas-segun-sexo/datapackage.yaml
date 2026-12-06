@@ -1,0 +1,20 @@
+name: c273-reporte-de-cedulas-de-identidad-emitidas-segun-sexo
+title: REPORTE DE CÉDULAS DE IDENTIDAD EMITIDAS SEGÚN SEXO
+description: 'DEPARTAMENTO DE LA PAZ: REPORTE DE CÉDULAS DE IDENTIDAD EMITIDAS SEGÚN
+  SEXO, 2015 – 2022 (p). Unidad: (En número de personas). Fuente: Servicio General
+  de Identificación Personal.'
+resources:
+- name: c273-reporte-de-cedulas-de-identidad-emitidas-segun-sexo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CÉDULAS DE IDENTIDAD
+      type: string
+    - name: valor
+      type: string

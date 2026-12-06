@@ -1,0 +1,21 @@
+name: c616-indice-de-costo-de-la-construccion-de-edificaciones-residenciales-segu
+title: ÍNDICE DE COSTO DE LA CONSTRUCCIÓN DE EDIFICACIONES RESIDENCIALES, SEGÚN FASE
+  Y COMPONENTE
+description: 'DEPARTAMENTO DE LA PAZ: ÍNDICE DE COSTO DE LA CONSTRUCCIÓN DE EDIFICACIONES
+  RESIDENCIALES, SEGÚN FASE. Unidad: (Índice Base Dic-2020). Fuente: Instituto Nacional
+  de Estadística.'
+resources:
+- name: c616-indice-de-costo-de-la-construccion-de-edificaciones-residenciales-segu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: FASE Y COMPONENTE
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c257-inversion-publica-ejecutada-por-departamento
+title: INVERSIÓN PÚBLICA EJECUTADA POR DEPARTAMENTO
+description: 'BOLIVIA: INVERSIÓN PÚBLICA EJECUTADA POR DEPARTAMENTO, 2010 - 2020.
+  Unidad: (En miles de dólares americanos). Fuente: Ministerio de Planificación del
+  Desarrollo - Viceministerio de Inversión Pública y Financiamiento Externo.'
+resources:
+- name: c257-inversion-publica-ejecutada-por-departamento
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DEPARTAMENTO
+      type: string
+    - name: valor
+      type: string

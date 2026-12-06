@@ -1,0 +1,20 @@
+name: c264-servicios-de-seguridad-ciudadana-segun-tipo-de-auxilio-prestado
+title: SERVICIOS DE SEGURIDAD CIUDADANA, SEGÚN TIPO DE AUXILIO PRESTADO
+description: 'DEPARTAMENTO DE LA PAZ: SERVICIOS DE SEGURIDAD CIUDADANA, SEGÚN TIPO
+  DE AUXILIO PRESTADO, 2010 - 2020. Unidad: (En número de casos). Fuente: Instituto
+  Nacional de Estadística - Policía Nacional.'
+resources:
+- name: c264-servicios-de-seguridad-ciudadana-segun-tipo-de-auxilio-prestado
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE AUXILIO PRESTADO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c272-defunciones-segun-sexo-y-grupos-de-edad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 992,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c272-defunciones-segun-sexo-y-grupos-de-edad/data.csv",
+      "target_sha256": "da24dd82c3178441c712a4ee725b1641b8eb775415986a42367a51f454b1d9c3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

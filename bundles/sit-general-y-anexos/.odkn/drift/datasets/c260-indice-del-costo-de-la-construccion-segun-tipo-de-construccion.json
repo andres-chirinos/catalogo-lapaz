@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c260-indice-del-costo-de-la-construccion-segun-tipo-de-construccion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2371,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c260-indice-del-costo-de-la-construccion-segun-tipo-de-construccion/data.csv",
+      "target_sha256": "d957d7e418c42fe42df3984addc999e1d0a40d52390572bbb09835415fbe148a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

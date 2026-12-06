@@ -1,0 +1,24 @@
+name: c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas
+title: LISTADO DE PLAZAS Y PARQUES CON ÁREAS VERDES INTERVENIDAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE PLAZAS Y PARQUES CON
+  ÁREAS VERDES INTERVENIDAS, 2010 - 2022 (p). Unidad: N/D. Fuente: Empresa Municipal
+  de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: PROYECTO
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: ÁREA INTERVENIDA (m2)
+      type: string
+    - name: GESTIÓN
+      type: string

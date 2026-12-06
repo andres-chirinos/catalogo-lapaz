@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c474-listado-de-las-estaciones-integrales-y-modulos-policiales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 63797,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 515
+      },
+      "target_ref": "nodes/c474-listado-de-las-estaciones-integrales-y-modulos-policiales/data.csv",
+      "target_sha256": "92b19f961dd643eda8389f8c1e2263c4fd7e8a2363aa4000cf12fd8a8c98dd77"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

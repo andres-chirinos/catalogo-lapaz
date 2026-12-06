@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c249-procedencia-y-distribucion-del-agua-en-la-vivienda-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3521,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c249-procedencia-y-distribucion-del-agua-en-la-vivienda-segun-distrito/data.csv",
+      "target_sha256": "ec9eab42e699b12e5b690bcee49e50d4da7a3d8d48a95f95b2731eb762320116"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

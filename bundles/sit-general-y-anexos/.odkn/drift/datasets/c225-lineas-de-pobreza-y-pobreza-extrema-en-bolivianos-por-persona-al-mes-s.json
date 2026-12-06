@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c225-lineas-de-pobreza-y-pobreza-extrema-en-bolivianos-por-persona-al-mes-s",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1608,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c225-lineas-de-pobreza-y-pobreza-extrema-en-bolivianos-por-persona-al-mes-s/data.csv",
+      "target_sha256": "7330176a8bb8449b6d0a0f9cc494245b3adbabb34b3e6b7f8a877a4347b3470a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

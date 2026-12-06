@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c250-viviendas-que-tienen-bano-segun-macrodistrito-y-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4146,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 132
+      },
+      "target_ref": "nodes/c250-viviendas-que-tienen-bano-segun-macrodistrito-y-distrito/data.csv",
+      "target_sha256": "0d90b1ed86163854222c81e7988cd1c081ef0c71365ce29f83bf971a3d02e03b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

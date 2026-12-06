@@ -1,0 +1,20 @@
+name: c265-denuncias-de-delitos-comunes-por-tipo-de-delito
+title: DENUNCIAS DE DELITOS COMUNES POR TIPO DE DELITO
+description: 'DEPARTAMENTO DE LA PAZ: DENUNCIAS DE DELITOS COMUNES POR TIPO DE DELITO,
+  2010 - 2020. Unidad: (En número de delitos comunes). Fuente: Instituto Nacional
+  de Estadística - Policía Boliviana.'
+resources:
+- name: c265-denuncias-de-delitos-comunes-por-tipo-de-delito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DELITOS COMUNES
+      type: string
+    - name: valor
+      type: string

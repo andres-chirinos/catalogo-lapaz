@@ -1,0 +1,20 @@
+name: c261-indice-del-costo-de-la-construccion-segun-actividad-e-insumo-de-constr
+title: ÍNDICE DEL COSTO DE LA CONSTRUCCIÓN SEGÚN ACTIVIDAD E INSUMO DE CONSTRUCCIÓN
+description: 'MUNICIPIO DE LA PAZ: ÍNDICE DEL COSTO DE LA CONSTRUCCIÓN SEGÚN ACTIVIDAD
+  E INSUMO DE CONSTRUCCIÓN, 2010 - 2021 (p). Unidad: (Junio 2002 = 100). Fuente: Instituto
+  Nacional de Estadística.'
+resources:
+- name: c261-indice-del-costo-de-la-construccion-segun-actividad-e-insumo-de-constr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDAD E INSUMO
+      type: string
+    - name: valor
+      type: string

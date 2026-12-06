@@ -1,0 +1,25 @@
+name: c232-ocupacion-principal-de-la-poblacion-por-sexo-segun-macrodistrito-y-act
+title: OCUPACIÓN PRINCIPAL DE LA POBLACIÓN POR SEXO, SEGÚN MACRODISTRITO Y ACTIVIDAD
+  ECONÓMICA
+description: 'MUNICIPIO DE LA PAZ: OCUPACIÓN PRINCIPAL DE LA POBLACIÓN POR SEXO, SEGÚN
+  MACRODISTRITO Y ACTIVIDAD ECONÓMICA, 1992, 2001 Y 2018. Unidad: (En porcentaje).
+  Fuente: Instituto Nacional de Estadística. Censo Nacional de Población y Vivienda
+  1992 y 2001 - Secretaría Municipal de Planificación. Encuesta Municipal de Hogares
+  2018 y 2023.'
+resources:
+- name: c232-ocupacion-principal-de-la-poblacion-por-sexo-segun-macrodistrito-y-act
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y ACTIVIDAD ECONÓMICA
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

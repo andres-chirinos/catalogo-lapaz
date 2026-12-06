@@ -1,0 +1,24 @@
+name: c225-lineas-de-pobreza-y-pobreza-extrema-en-bolivianos-por-persona-al-mes-s
+title: LÍNEAS DE POBREZA Y POBREZA EXTREMA EN BOLIVIANOS POR PERSONA AL MES SEGÚN
+  ÁREA
+description: 'MUNICIPIO DE LA PAZ Y BOLIVIA: LÍNEAS DE POBREZA Y POBREZA EXTREMA EN
+  BOLIVIANOS POR PERSONA AL MES, SEGÚN ÁREA, 2010 - 2021 (p). Unidad: (En Bs. por
+  persona/mes). Fuente: Instituto Nacional de Estadística- UDAPE en base a datos del
+  INE (Encuesta de Presupuestos Familiares 1990, Encuesta de EVI-FIS 1997, Encuesta
+  de Hogares Programa Medición de Condiciones de Vida). Encuesta de Presupuestos Familiares
+  2015-2016.'
+resources:
+- name: c225-lineas-de-pobreza-y-pobreza-extrema-en-bolivianos-por-persona-al-mes-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: Gestión(2)
+      type: string
+    - name: valor
+      type: string

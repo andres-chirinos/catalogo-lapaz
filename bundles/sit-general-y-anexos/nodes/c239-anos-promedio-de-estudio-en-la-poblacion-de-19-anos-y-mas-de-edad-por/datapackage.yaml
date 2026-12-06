@@ -1,0 +1,25 @@
+name: c239-anos-promedio-de-estudio-en-la-poblacion-de-19-anos-y-mas-de-edad-por
+title: AÑOS PROMEDIO DE ESTUDIO EN LA POBLACIÓN DE 19 AÑOS Y MÁS DE EDAD POR SEXO
+  SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: AÑOS PROMEDIO DE ESTUDIO EN LA POBLACIÓN DE 19
+  AÑOS Y MÁS DE EDAD POR SEXO SEGÚN MACRODISTRITO Y DISTRITO 2001 Y 2018. Unidad:
+  (En años promedio de estudio). Fuente: Instituto Nacional de Estadística. Censo
+  Nacional de Población y Vivienda 2001 - Secretaría Municipal de Planificación. Encuesta
+  Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c239-anos-promedio-de-estudio-en-la-poblacion-de-19-anos-y-mas-de-edad-por
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

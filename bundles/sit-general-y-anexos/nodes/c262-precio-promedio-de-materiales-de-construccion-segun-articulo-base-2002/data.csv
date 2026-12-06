@@ -1,0 +1,769 @@
+gestion,ARTÍCULO,valor
+2010,"['Alambre de amarre', 'Kilo']",13.5
+2010,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",125.55827622015
+2010,"['Arena corriente', '4 Cubos']",431.25
+2010,"['Arena fina', '4 Cubos']",541.875
+2010,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",351595.22375
+2010,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",459297.52625
+2010,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",5298.8463958878
+2010,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",92.8905
+2010,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",118.25941117262
+2010,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1139.1892682473
+2010,"['Cable eléctrico bipolar # 12 ', '100 mt.']",798.41583502447
+2010,"['Cal molida', 'Bolsa']",20.45
+2010,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",63.2
+2010,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",403.23680198943
+2010,"['Cemento gris Portland ', 'Bolsa']",50.9375
+2010,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",97.720873786408
+2010,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",104.45205479452
+2010,"['Clavos de 2 1/2""', 'Kilo']",12.804166666667
+2010,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1517.1597082495
+2010,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",100.93703703704
+2010,"['Ducha plástica', 'Pieza']",96.840893529613
+2010,"['Estuco de segunda calidad', 'Fanega']",14.975
+2010,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",75.313062275738
+2010,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",335.61894308879
+2010,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",32.941871907642
+2010,"['Grava común ', '4 Cubos']",440
+2010,"['Interruptor simple de tercera calidad', 'Pieza']",5.7954545454545
+2010,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",28.543119266055
+2010,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",832.73930861501
+2010,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1058.1295
+2010,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1287.023138833
+2010,"['Ladrillo gambote rústico ', 'Mil']",1231.3802083333
+2010,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",388.28445778146
+2010,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",120.92399267399
+2010,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",3.6
+2010,"['Parquet de madera roble sin diseño', 'Metro 2']",39.075
+2010,"['Parquet moradillo con diseño', 'Metro 2']",85.806451612903
+2010,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",78.490087463557
+2010,"['Piedra bruta', '4 Cubos']",431.875
+2010,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",115.1
+2010,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",131.6
+2010,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",38.435698089172
+2010,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",47.083997671086
+2010,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",79.778333333333
+2010,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",69.414617293425
+2010,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",86.455
+2010,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",22.655625
+2010,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",1913.8616492889
+2010,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",618.33333333333
+2010,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",79.00125
+2010,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",43.341973921041
+2010,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",988.375
+2010,"['Teja shingle', 'Metro 2']",74.455
+2010,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",548.424375
+2010,"['Tomacorriente doble de segunda calidad', 'Pieza']",15.02234375
+2010,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.5025547445255
+2010,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",192.727
+2010,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",32.981615090735
+2010,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",64.45
+2010,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",514.47717531028
+2010,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",280.8305
+2010,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",58.191020103735
+2010,"['Vidrio rayban gris de 3 mm', 'Metro 2']",88.450088937622
+2010,"['Vigueta pretensada ', 'Metro Lineal']",32.60875
+2011,"['Alambre de amarre', 'Kilo']",13.437735849057
+2011,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",128.17763157895
+2011,"['Arena corriente', '4 Cubos']",436.25
+2011,"['Arena fina', '4 Cubos']",531.875
+2011,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",334632.76625
+2011,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",436245.59125
+2011,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",5734.33125
+2011,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",95.881819829424
+2011,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",124.94262690355
+2011,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1289.7417381791
+2011,"['Cable eléctrico bipolar # 12 ', '100 mt.']",933.79949580389
+2011,"['Cal molida', 'Bolsa']",21.565602582496
+2011,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",65.983
+2011,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",442.30533418212
+2011,"['Cemento gris Portland ', 'Bolsa']",53.726263818517
+2011,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",107.0120397236
+2011,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",119.02416002489
+2011,"['Clavos de 2 1/2""', 'Kilo']",12.401800920598
+2011,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1580.8461538462
+2011,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",97.856382978723
+2011,"['Ducha plástica', 'Pieza']",93.863095238095
+2011,"['Estuco de segunda calidad', 'Fanega']",16.863951191538
+2011,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",87.037287363258
+2011,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",414.31640416239
+2011,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",41.899997141224
+2011,"['Grava común ', '4 Cubos']",418.125
+2011,"['Interruptor simple de tercera calidad', 'Pieza']",5.78
+2011,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",31.559010174353
+2011,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",798.50399217813
+2011,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1138.2568611538
+2011,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1321.4697802198
+2011,"['Ladrillo gambote rústico ', 'Mil']",1091.25
+2011,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",386.34375
+2011,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",170.18939393939
+2011,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",5.58125
+2011,"['Parquet de madera roble sin diseño', 'Metro 2']",41.272839506173
+2011,"['Parquet moradillo con diseño', 'Metro 2']",69.175966555977
+2011,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",90.000257281178
+2011,"['Piedra bruta', '4 Cubos']",426.875
+2011,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",124.65
+2011,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",149.7
+2011,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",43.6505
+2011,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",47.252147399667
+2011,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",83.57725156645
+2011,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",79.484010742542
+2011,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",78.0025
+2011,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",24.089375
+2011,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2046.6798463861
+2011,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",708.33333333333
+2011,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",82.380560512025
+2011,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",43.415884394288
+2011,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",977.24284090909
+2011,"['Teja shingle', 'Metro 2']",45.7575
+2011,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",553.426875
+2011,"['Tomacorriente doble de segunda calidad', 'Pieza']",15.041666666667
+2011,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.804059856864
+2011,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",195.03320793003
+2011,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",39.685
+2011,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",71.545402298851
+2011,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",630.62936559695
+2011,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",292.57630674847
+2011,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",61.286226086957
+2011,"['Vidrio rayban gris de 3 mm', 'Metro 2']",86.461875
+2011,"['Vigueta pretensada ', 'Metro Lineal']",32.9271875
+2012,"['Alambre de amarre', 'Kilo']",12.575
+2012,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",124.74696969697
+2012,"['Arena corriente', '4 Cubos']",449.375
+2012,"['Arena fina', '4 Cubos']",533.75
+2012,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",334077.39
+2012,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",435993.54
+2012,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6357.875
+2012,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",97.623542916749
+2012,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",137.58785047823
+2012,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1264.0666666667
+2012,"['Cable eléctrico bipolar # 12 ', '100 mt.']",782.8424792784
+2012,"['Cal molida', 'Bolsa']",21.45
+2012,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",63.198170751017
+2012,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",410.01806479102
+2012,"['Cemento gris Portland ', 'Bolsa']",55.5625
+2012,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",113.16412647751
+2012,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",129.61351700456
+2012,"['Clavos de 2 1/2""', 'Kilo']",12.056914893617
+2012,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1610.8102345416
+2012,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",88.453801061335
+2012,"['Ducha plástica', 'Pieza']",83.958333333333
+2012,"['Estuco de segunda calidad', 'Fanega']",17.115217391304
+2012,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",87.375
+2012,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",390.9833274413
+2012,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",41.093370133643
+2012,"['Grava común ', '4 Cubos']",458.125
+2012,"['Interruptor simple de tercera calidad', 'Pieza']",8.1787543225706
+2012,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",35.639233954451
+2012,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",858.28889402418
+2012,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1386.24
+2012,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1288.3989361702
+2012,"['Ladrillo gambote rústico ', 'Mil']",1296.0636249768
+2012,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",390.03887065786
+2012,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",165.39854139656
+2012,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",6.7021609042553
+2012,"['Parquet de madera roble sin diseño', 'Metro 2']",49.5
+2012,"['Parquet moradillo con diseño', 'Metro 2']",66.201058451654
+2012,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",93.604914052809
+2012,"['Piedra bruta', '4 Cubos']",458.75
+2012,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",126.65
+2012,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",152.35
+2012,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",46.423
+2012,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",47.194989339019
+2012,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",86.35355512308
+2012,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",69.908636592118
+2012,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",100.375
+2012,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",22.952256020514
+2012,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2281.4220820189
+2012,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",752.68518518519
+2012,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",86.163125
+2012,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",42.777470292154
+2012,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1081.50875
+2012,"['Teja shingle', 'Metro 2']",53.34125
+2012,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",584.365625
+2012,"['Tomacorriente doble de segunda calidad', 'Pieza']",16.329721279257
+2012,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",4.1333040935673
+2012,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",179.05250528715
+2012,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",42.132750075098
+2012,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",74.500952380952
+2012,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",546.74919603524
+2012,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",316.86901194354
+2012,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",67.952
+2012,"['Vidrio rayban gris de 3 mm', 'Metro 2']",85.703019624313
+2012,"['Vigueta pretensada ', 'Metro Lineal']",30.005325801749
+2013,"['Alambre de amarre', 'Kilo']",15.53515070922
+2013,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",140.36724449108
+2013,"['Arena corriente', '4 Cubos']",337.5
+2013,"['Arena fina', '4 Cubos']",425.625
+2013,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",320135.8821875
+2013,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",379737.907375
+2013,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",5139.5208055973
+2013,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",89.280968960786
+2013,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",108.0543
+2013,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",996.24208942962
+2013,"['Cable eléctrico bipolar # 12 ', '100 mt.']",781.53793852574
+2013,"['Cal molida', 'Bolsa']",19.766423089247
+2013,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",82.469412781052
+2013,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",526.78737327834
+2013,"['Cemento gris Portland ', 'Bolsa']",48.40625
+2013,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",125.7749888382
+2013,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",96.715366242038
+2013,"['Clavos de 2 1/2""', 'Kilo']",16.326971830986
+2013,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1838.6925465839
+2013,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",112.10034109815
+2013,"['Ducha plástica', 'Pieza']",94.861849240781
+2013,"['Estuco de segunda calidad', 'Fanega']",15.65
+2013,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",136.15705128205
+2013,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",635.3915503002
+2013,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",64.80320748638
+2013,"['Grava común ', '4 Cubos']",366.25
+2013,"['Interruptor simple de tercera calidad', 'Pieza']",7.0531890233767
+2013,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",37.601879699248
+2013,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",1199.6915976579
+2013,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1050.3428227263
+2013,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1149.1586118584
+2013,"['Ladrillo gambote rústico ', 'Mil']",1180.0347222222
+2013,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",416.05529568994
+2013,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",100.35087719298
+2013,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",3.4625
+2013,"['Parquet de madera roble sin diseño', 'Metro 2']",39.382153381442
+2013,"['Parquet moradillo con diseño', 'Metro 2']",95.611593059937
+2013,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",71.824009449157
+2013,"['Piedra bruta', '4 Cubos']",351.875
+2013,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",121.95
+2013,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",132.00193298969
+2013,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",34.8
+2013,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",44.6625
+2013,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",91.160441666667
+2013,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",68.846560225694
+2013,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",109.28875
+2013,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",22.999353125
+2013,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",1967.2004525113
+2013,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",473.11056105611
+2013,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",84.4542925
+2013,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",42.595572259942
+2013,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1234.5211363636
+2013,"['Teja shingle', 'Metro 2']",80.589602098239
+2013,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",514.881556875
+2013,"['Tomacorriente doble de segunda calidad', 'Pieza']",14.31116635208
+2013,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",4.0720206283952
+2013,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",223.50311953054
+2013,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",38.246442447023
+2013,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",65.561132075472
+2013,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",541.12467259024
+2013,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",342.89430314066
+2013,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",50.481453338864
+2013,"['Vidrio rayban gris de 3 mm', 'Metro 2']",75.529577981651
+2013,"['Vigueta pretensada ', 'Metro Lineal']",33.941856817686
+2014,"['Alambre de amarre', 'Kilo']",13.755384615385
+2014,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",122.13485477178
+2014,"['Arena corriente', '4 Cubos']",447.5
+2014,"['Arena fina', '4 Cubos']",504.0625
+2014,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",341067.7575
+2014,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",438294.625
+2014,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6701.45625
+2014,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",98.53
+2014,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",156.1477755511
+2014,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1283.1
+2014,"['Cable eléctrico bipolar # 12 ', '100 mt.']",824.49530060883
+2014,"['Cal molida', 'Bolsa']",23.466176470588
+2014,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",60.200949367089
+2014,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",344.56692296792
+2014,"['Cemento gris Portland ', 'Bolsa']",56.573074018127
+2014,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",121.48794509034
+2014,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",139.9375
+2014,"['Clavos de 2 1/2""', 'Kilo']",11.646880265571
+2014,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1674.5866141732
+2014,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",91.258613445378
+2014,"['Ducha plástica', 'Pieza']",82.717297084318
+2014,"['Estuco de segunda calidad', 'Fanega']",16.425
+2014,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",85.875
+2014,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",379.30245729304
+2014,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",42.140901287554
+2014,"['Grava común ', '4 Cubos']",453.125
+2014,"['Interruptor simple de tercera calidad', 'Pieza']",9.1212693666757
+2014,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",32.270491803279
+2014,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",726.06893939394
+2014,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1390.4817537487
+2014,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1200
+2014,"['Ladrillo gambote rústico ', 'Mil']",1400
+2014,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",387.51195162376
+2014,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",163.68686868687
+2014,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",6.94375
+2014,"['Parquet de madera roble sin diseño', 'Metro 2']",67.2
+2014,"['Parquet moradillo con diseño', 'Metro 2']",77.8125
+2014,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",89.946553161556
+2014,"['Piedra bruta', '4 Cubos']",443.125
+2014,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",131.65
+2014,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",146.9
+2014,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",45.502
+2014,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",45.048631004639
+2014,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",81.612825202664
+2014,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",68.598765430661
+2014,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",126.3375
+2014,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",21.645
+2014,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2192.0572032587
+2014,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",816.37755102041
+2014,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",85.897425063074
+2014,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",42.292667183509
+2014,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1255.515
+2014,"['Teja shingle', 'Metro 2']",66.195016049984
+2014,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",641.44375
+2014,"['Tomacorriente doble de segunda calidad', 'Pieza']",19.9743421946
+2014,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.9
+2014,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",179.85244417446
+2014,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",42.193323979133
+2014,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",71.05
+2014,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",474.17813504823
+2014,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",349.65932716409
+2014,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",62.083
+2014,"['Vidrio rayban gris de 3 mm', 'Metro 2']",80.317999308641
+2014,"['Vigueta pretensada ', 'Metro Lineal']",24.818125
+2015,"['Alambre de amarre', 'Kilo']",12.59275248561
+2015,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",120.26651857859
+2015,"['Arena corriente', '4 Cubos']",470.625
+2015,"['Arena fina', '4 Cubos']",580.625
+2015,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",343536.9
+2015,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",442311.355
+2015,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6722.0117871138
+2015,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",107.79586666667
+2015,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",169.90888888889
+2015,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1317.2845335442
+2015,"['Cable eléctrico bipolar # 12 ', '100 mt.']",844.0143089766
+2015,"['Cal molida', 'Bolsa']",27.287820512821
+2015,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",53.307496260149
+2015,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",341.71352636128
+2015,"['Cemento gris Portland ', 'Bolsa']",56.311346153846
+2015,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",107.66681271064
+2015,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",146.85901162791
+2015,"['Clavos de 2 1/2""', 'Kilo']",11.039932230957
+2015,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1820.7979452055
+2015,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",92.483182501223
+2015,"['Ducha plástica', 'Pieza']",84.71393939137
+2015,"['Estuco de segunda calidad', 'Fanega']",16.289552238806
+2015,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",80.700783972125
+2015,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",316.29985850133
+2015,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",34.491197411003
+2015,"['Grava común ', '4 Cubos']",478.125
+2015,"['Interruptor simple de tercera calidad', 'Pieza']",8.4905772052116
+2015,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",35.2
+2015,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",836.07529285523
+2015,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1406.073449634
+2015,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1112.5
+2015,"['Ladrillo gambote rústico ', 'Mil']",1306.2059620596
+2015,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",305
+2015,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",166.70454545455
+2015,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",6.7959210526316
+2015,"['Parquet de madera roble sin diseño', 'Metro 2']",63.055101078167
+2015,"['Parquet moradillo con diseño', 'Metro 2']",80.065981597272
+2015,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",85.117979570637
+2015,"['Piedra bruta', '4 Cubos']",475
+2015,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",142.35
+2015,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",147.6
+2015,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",49.273552679918
+2015,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",47.886076732673
+2015,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",79.381432149362
+2015,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",77.111915483451
+2015,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",125.9425
+2015,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",20.100561102236
+2015,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2292.4208943734
+2015,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",773.27235772358
+2015,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",90.121711086252
+2015,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",48.454536791366
+2015,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1087.5
+2015,"['Teja shingle', 'Metro 2']",55.568029336735
+2015,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",701.61679487995
+2015,"['Tomacorriente doble de segunda calidad', 'Pieza']",22.931707317073
+2015,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",4.0017391304348
+2015,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",199.98710598746
+2015,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",43.633980317051
+2015,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",70.062735849057
+2015,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",507.48119843682
+2015,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",299.402
+2015,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",63.517616161616
+2015,"['Vidrio rayban gris de 3 mm', 'Metro 2']",84.631992090857
+2015,"['Vigueta pretensada ', 'Metro Lineal']",27.369221867904
+2016,"['Alambre de amarre', 'Kilo']",11.112787356322
+2016,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",114.62057478641
+2016,"['Arena corriente', '4 Cubos']",463.125
+2016,"['Arena fina', '4 Cubos']",548.75
+2016,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",351294.26
+2016,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",435311.84359046
+2016,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",7441.2433084876
+2016,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",116.4165
+2016,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",181.15285535491
+2016,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1320.5949194798
+2016,"['Cable eléctrico bipolar # 12 ', '100 mt.']",501.61047129352
+2016,"['Cal molida', 'Bolsa']",28.231343880756
+2016,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",54.507800267781
+2016,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",241.03780137197
+2016,"['Cemento gris Portland ', 'Bolsa']",57.023555718475
+2016,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",110.7709746962
+2016,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",136.84624968055
+2016,"['Clavos de 2 1/2""', 'Kilo']",10.585365758599
+2016,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1610.741767283
+2016,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",87.701815384615
+2016,"['Ducha plástica', 'Pieza']",86.678493195758
+2016,"['Estuco de segunda calidad', 'Fanega']",16.960869565217
+2016,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",68.208333333333
+2016,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",260.70326086957
+2016,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",27.096891891892
+2016,"['Grava común ', '4 Cubos']",475.625
+2016,"['Interruptor simple de tercera calidad', 'Pieza']",7.5307065217391
+2016,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",39.69696969697
+2016,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",804.9587401502
+2016,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1320.5486834979
+2016,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1214.3333333333
+2016,"['Ladrillo gambote rústico ', 'Mil']",1441.6950551548
+2016,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",269.78627048015
+2016,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",171.17857142857
+2016,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",5.5220056352654
+2016,"['Parquet de madera roble sin diseño', 'Metro 2']",61.678914609053
+2016,"['Parquet moradillo con diseño', 'Metro 2']",79.881704946729
+2016,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",86.600831024931
+2016,"['Piedra bruta', '4 Cubos']",483.75
+2016,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",140
+2016,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",137.15765729197
+2016,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",53.055783099689
+2016,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",47.581483565194
+2016,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",68.677380952381
+2016,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",60.16225520746
+2016,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",128.5
+2016,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",19.331896016114
+2016,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2440.782318418
+2016,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",782.96317054989
+2016,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",61.75552015565
+2016,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",49.529805329551
+2016,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1126.8313953488
+2016,"['Teja shingle', 'Metro 2']",49.229038392453
+2016,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",674.74129880199
+2016,"['Tomacorriente doble de segunda calidad', 'Pieza']",23.306237400785
+2016,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.8410216450216
+2016,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",193.55712403374
+2016,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",40.440562196527
+2016,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",63.30051843318
+2016,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",537.8182964722
+2016,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",324.70704820434
+2016,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",72.777678936255
+2016,"['Vidrio rayban gris de 3 mm', 'Metro 2']",84.31881163613
+2016,"['Vigueta pretensada ', 'Metro Lineal']",25.370964331951
+2017,"['Alambre de amarre', 'Kilo']",11.880102040816
+2017,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",110.45
+2017,"['Arena corriente', '4 Cubos']",476.25
+2017,"['Arena fina', '4 Cubos']",552.5
+2017,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",351501.76
+2017,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",435117.2625
+2017,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",5791.4737929358
+2017,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",121.1735
+2017,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",172.79748478702
+2017,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1252.7102944247
+2017,"['Cable eléctrico bipolar # 12 ', '100 mt.']",528.48207417362
+2017,"['Cal molida', 'Bolsa']",26.717172886791
+2017,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",59.669615839244
+2017,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",221.99785548796
+2017,"['Cemento gris Portland ', 'Bolsa']",57.1875
+2017,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",113.54255431348
+2017,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",136.20030120482
+2017,"['Clavos de 2 1/2""', 'Kilo']",10.059515921155
+2017,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",1716.6305461548
+2017,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",86.292687747036
+2017,"['Ducha plástica', 'Pieza']",86.998546511628
+2017,"['Estuco de segunda calidad', 'Fanega']",17.141818181818
+2017,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",65.333333333333
+2017,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",258.305
+2017,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",27.65
+2017,"['Grava común ', '4 Cubos']",475
+2017,"['Interruptor simple de tercera calidad', 'Pieza']",9.6451602544243
+2017,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",41.185606060606
+2017,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",955.93137943684
+2017,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1287.576124592
+2017,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1389.2619047619
+2017,"['Ladrillo gambote rústico ', 'Mil']",1541.499170849
+2017,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",247.39393696019
+2017,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",182.91666666667
+2017,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",5.2176852888893
+2017,"['Parquet de madera roble sin diseño', 'Metro 2']",53.577492595602
+2017,"['Parquet moradillo con diseño', 'Metro 2']",86.701388888889
+2017,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",77.846350996519
+2017,"['Piedra bruta', '4 Cubos']",468.75
+2017,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",140.87856878123
+2017,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",140.29425099382
+2017,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",53.659683462985
+2017,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",45.013584662289
+2017,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",80.093990294886
+2017,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",66.878535455557
+2017,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",133.8275
+2017,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",19.92875
+2017,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2372.9099956025
+2017,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",781.33449760946
+2017,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",64.383325798674
+2017,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",50.711301523673
+2017,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1112.4305555556
+2017,"['Teja shingle', 'Metro 2']",54.121307382315
+2017,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",707.25443068593
+2017,"['Tomacorriente doble de segunda calidad', 'Pieza']",21.980634419909
+2017,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.6337886100386
+2017,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",181.61131336994
+2017,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",39.917510971787
+2017,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",59.78625
+2017,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",535.84459748155
+2017,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",315.37728479006
+2017,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",65.898605263158
+2017,"['Vidrio rayban gris de 3 mm', 'Metro 2']",80.286755462765
+2017,"['Vigueta pretensada ', 'Metro Lineal']",24.409375
+2018,"['Alambre de amarre', 'Kilo']",11.714570278816
+2018,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",112.87893700787
+2018,"['Arena corriente', '4 Cubos']",455
+2018,"['Arena fina', '4 Cubos']",536.875
+2018,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",327828.54960766
+2018,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",391836.94128573
+2018,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6037.43
+2018,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",123.9245
+2018,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",123.9245
+2018,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1253.5424457447
+2018,"['Cable eléctrico bipolar # 12 ', '100 mt.']",767.21692620381
+2018,"['Cal molida', 'Bolsa']",26.912974404237
+2018,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",26.912974404237
+2018,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",126.03689487952
+2018,"['Cemento gris Portland ', 'Bolsa']",450
+2018,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",105.67307692308
+2018,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",132.01612640981
+2018,"['Clavos de 2 1/2""', 'Kilo']",116.25
+2018,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",2044.69
+2018,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",90.640122173055
+2018,"['Ducha plástica', 'Pieza']",89.644983709696
+2018,"['Estuco de segunda calidad', 'Fanega']",16.796825396825
+2018,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",67.188888888889
+2018,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",262.2637242429
+2018,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",28.219877622378
+2018,"['Grava común ', '4 Cubos']",461.875
+2018,"['Interruptor simple de tercera calidad', 'Pieza']",10.017146108112
+2018,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",37.964105942422
+2018,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",1032.3246334445
+2018,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1133.1010794828
+2018,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1388.8005159893
+2018,"['Ladrillo gambote rústico ', 'Mil']",1500.4229696363
+2018,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",251.39525405416
+2018,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",199.78205128205
+2018,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",4.4379188459815
+2018,"['Parquet de madera roble sin diseño', 'Metro 2']",51.188065238777
+2018,"['Parquet moradillo con diseño', 'Metro 2']",84.076388888889
+2018,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",82.149922211161
+2018,"['Piedra bruta', '4 Cubos']",451.25
+2018,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",133.82403559823
+2018,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",135.80514615525
+2018,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",52.925497576849
+2018,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",46.916958041958
+2018,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",71.028333333333
+2018,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",67.285001627222
+2018,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",131.77
+2018,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",19.96375
+2018,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2280.31
+2018,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",791.45653773387
+2018,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",66.158898599508
+2018,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",45.626647414243
+2018,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1137.5
+2018,"['Teja shingle', 'Metro 2']",53.573398816894
+2018,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",724.29
+2018,"['Tomacorriente doble de segunda calidad', 'Pieza']",30.366803406863
+2018,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.8
+2018,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",178.57257192938
+2018,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",105.24472037567
+2018,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",62.1
+2018,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",520.56
+2018,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",272.51810324516
+2018,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",67.123076923077
+2018,"['Vidrio rayban gris de 3 mm', 'Metro 2']",74.92647340337
+2018,"['Vigueta pretensada ', 'Metro Lineal']",23.270887877969
+2019,"['Alambre de amarre', 'Kilo']",11.962304409673
+2019,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",111.13461538462
+2019,"['Arena corriente', '4 Cubos']",438.125
+2019,"['Arena fina', '4 Cubos']",536.875
+2019,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",242618.48
+2019,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",305216.0425
+2019,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6087.44
+2019,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",121.03195320317
+2019,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",121.03195320317
+2019,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1250.5
+2019,"['Cable eléctrico bipolar # 12 ', '100 mt.']",786.24059110642
+2019,"['Cal molida', 'Bolsa']",27.716001772115
+2019,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",27.716001772115
+2019,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",136.512303207
+2019,"['Cemento gris Portland ', 'Bolsa']",428.33333333333
+2019,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",134.70890410959
+2019,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",148.3512716533
+2019,"['Clavos de 2 1/2""', 'Kilo']",117.5
+2019,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",2389.84
+2019,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",82.15
+2019,"['Ducha plástica', 'Pieza']",94.166666666667
+2019,"['Estuco de segunda calidad', 'Fanega']",17.005521048999
+2019,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",69.866666666667
+2019,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",244.83208766175
+2019,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",29.504
+2019,"['Grava común ', '4 Cubos']",450
+2019,"['Interruptor simple de tercera calidad', 'Pieza']",11.273611357586
+2019,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",36.6
+2019,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",1089.8910286611
+2019,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1335.5789780494
+2019,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1271.3772376997
+2019,"['Ladrillo gambote rústico ', 'Mil']",1525.9698275862
+2019,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",388.46337324458
+2019,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",187.47442680776
+2019,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",5.0953125
+2019,"['Parquet de madera roble sin diseño', 'Metro 2']",55.280538258558
+2019,"['Parquet moradillo con diseño', 'Metro 2']",80.317868737387
+2019,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",92.038741313608
+2019,"['Piedra bruta', '4 Cubos']",442.5
+2019,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",137.6
+2019,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",142.17625168343
+2019,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",52.288
+2019,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",43.135093167702
+2019,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",69.18676975945
+2019,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",63.672957198444
+2019,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",197.94
+2019,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",19.665072521318
+2019,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2224.3
+2019,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",816.32229052823
+2019,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",76.617549279137
+2019,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",42.374604148583
+2019,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1068.75
+2019,"['Teja shingle', 'Metro 2']",58.571554704545
+2019,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",717.99
+2019,"['Tomacorriente doble de segunda calidad', 'Pieza']",26.565522875817
+2019,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",4.03
+2019,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",171.45648804729
+2019,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",90.030319421815
+2019,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",61.910699588477
+2019,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",498.99
+2019,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",243.10472129883
+2019,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",70.0425
+2019,"['Vidrio rayban gris de 3 mm', 'Metro 2']",73.123067010309
+2019,"['Vigueta pretensada ', 'Metro Lineal']",24.196700309514
+2020,"['Alambre de amarre', 'Kilo']",11.557931034483
+2020,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",111.3597826087
+2020,"['Arena corriente', '4 Cubos']",439.6875
+2020,"['Arena fina', '4 Cubos']",541.90352943325
+2020,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",234359.73
+2020,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",296478.5625
+2020,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6100.7661075532
+2020,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",124.39786432656
+2020,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",220.21015348288
+2020,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1313.0996089408
+2020,"['Cable eléctrico bipolar # 12 ', '100 mt.']",787.66853354978
+2020,"['Cal molida', 'Bolsa']",27.126363636364
+2020,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",44.970836547841
+2020,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",253.13840434351
+2020,"['Cemento gris Portland ', 'Bolsa']",49.876536885246
+2020,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",128.90808792239
+2020,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",156.42924831799
+2020,"['Clavos de 2 1/2""', 'Kilo']",10.286069743158
+2020,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",2065.2379320182
+2020,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",89.710947267243
+2020,"['Ducha plástica', 'Pieza']",78.538294134183
+2020,"['Estuco de segunda calidad', 'Fanega']",16.954752304147
+2020,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",71.252828620015
+2020,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",268.20495172036
+2020,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",30.526673140955
+2020,"['Grava común ', '4 Cubos']",454.453125
+2020,"['Interruptor simple de tercera calidad', 'Pieza']",12.223816445183
+2020,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",34.553392857143
+2020,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",952.12115483785
+2020,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1137.1705067395
+2020,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1230.6716600332
+2020,"['Ladrillo gambote rústico ', 'Mil']",1530.6298638132
+2020,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",435.01861953158
+2020,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",184.68850123022
+2020,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",5.858956185567
+2020,"['Parquet de madera roble sin diseño', 'Metro 2']",57.395244994807
+2020,"['Parquet moradillo con diseño', 'Metro 2']",81.8125
+2020,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",96.538821467355
+2020,"['Piedra bruta', '4 Cubos']",436.14293981481
+2020,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",141.74700285017
+2020,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",143.84159577093
+2020,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",53.25061857854
+2020,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",42.916730190124
+2020,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",62.702546475298
+2020,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",43.75
+2020,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",220
+2020,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",21.45055272082
+2020,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2343.7603344575
+2020,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",827.02466965147
+2020,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",80.240519328965
+2020,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",43.350559209741
+2020,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1087.5
+2020,"['Teja shingle', 'Metro 2']",59.563880181818
+2020,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",621.25865836466
+2020,"['Tomacorriente doble de segunda calidad', 'Pieza']",21.89030255032
+2020,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",3.86
+2020,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",182.64625859881
+2020,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",41.452103706692
+2020,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",59.28401355604
+2020,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",458.29141154933
+2020,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",242.41869631131
+2020,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",69.744130492656
+2020,"['Vidrio rayban gris de 3 mm', 'Metro 2']",71.98902612202
+2020,"['Vigueta pretensada ', 'Metro Lineal']",24.410397694316
+2021,"['Alambre de amarre', 'Kilo']",10.685714285714
+2021,"['Alambre tejido de 0.80 x 40 mt.', 'Rollo']",115
+2021,"['Arena corriente', '4 Cubos']",477.5
+2021,"['Arena fina', '4 Cubos']",557.5
+2021,"['Ascensor camillero para 12 personas y 6 paradas', 'Pieza']",228173.16
+2021,"['Ascensor capacidad para 8 personas y 21 paradas', 'Pieza']",276945.36
+2021,"['Bañera hidromasaje de fibra de vidrio de aprox. 1,50 mt. ', 'Pieza']",6048.3668012342
+2021,"['Barniz copal transparente brillante ', 'Galón de 3.5 Lt.']",127.62
+2021,"['Base de ducha de fibra de vidrio de color, de 0,70 x 0,70 mt.', 'Pieza']",213.85714285714
+2021,"['Box de aluminio natural para tina en ""L"" con acrílico, de 1,80 x 0.80 x 1,40 mt. Alto, incl. Instalación', 'Pieza']",1361.5969257045
+2021,"['Cable eléctrico bipolar # 12 ', '100 mt.']",840.5
+2021,"['Cal molida', 'Bolsa']",27.966096329883
+2021,"['Calamina ondulada galvanizada # 28 de 1,80 x 0,80 mt.', 'Pieza']",51.42
+2021,"['Cañería de fierro galvanizado de 2"", long. 6 mt.', 'Pieza']",267.97682502897
+2021,"['Cemento gris Portland ', 'Bolsa']",50.75
+2021,"['Chapa interior de perilla, de 1 golpe', 'Pieza']",136.51219139207
+2021,"['Chapa para baño con seguro interno, de 1 golpe', 'Pieza']",144.77739726027
+2021,"['Clavos de 2 1/2""', 'Kilo']",10.349382716049
+2021,"['Cortina metálica delgada enrollable, de 1,50 x 2,20 mt. (no incluye cerradura)', 'Pieza']",2262.6402640264
+2021,"['Ducha plástica (tamaño grande) 1/', 'Pieza']",84.166666666667
+2021,"['Ducha plástica', 'Pieza']",80.4
+2021,"['Estuco de segunda calidad', 'Fanega']",17
+2021,"['Fierro angular de 1"" x 3/16"", long = 6 mt.', 'Barra']",74.333333333333
+2021,"['Fierro corrugado de 1"" (25 mm), barra de 12 mt.', 'Barra']",337.6780565029
+2021,"['Fierro corrugado de 5/16"" (8 mm), barra de 12 mt.', 'Barra']",46.478349556169
+2021,"['Grava común ', '4 Cubos']",470
+2021,"['Interruptor simple de tercera calidad', 'Pieza']",12.8625
+2021,"['Interruptor térmico bipolar de 30 amperios', 'Pieza']",38.850373778033
+2021,"['Juego de baño de 2 piezas blanco, nacional o importado (incluye accesorios)', 'Juego']",917.63838475499
+2021,"['Juego de baño de 2 piezas de color, de origen importado (incluye accesorios)', 'Juego']",1251.2887184616
+2021,"['Ladrillo de 6 huecos de 12 x 18 x 24 cm ', 'Mil']",1262.5774407583
+2021,"['Ladrillo gambote rústico ', 'Mil']",1697.2533783784
+2021,"['Lavaplatos de acero inoxidable de 1 depósito y 1 fregadero', 'Pieza']",410
+2021,"['Lavarropa de cemento de 1 cuerpo y 2 fregaderos', 'Pieza']",193.33333333333
+2021,"['Madera de construcción de 1"" alto x 2"" ancho (ochoó)', 'Pie 2']",5.4884105960265
+2021,"['Parquet de madera roble sin diseño', 'Metro 2']",55.188
+2021,"['Parquet moradillo con diseño', 'Metro 2']",66.25
+2021,"['Pegamento para parquet', 'Galón de 3.5 Lt.']",94
+2021,"['Piedra bruta', '4 Cubos']",495
+2021,"['Pintura al aceite mate', 'Galón de 3.5 Lt.']",142
+2021,"['Pintura anticorrosiva color negro', 'Galón de 3.5 Lt.']",141
+2021,"['Pintura látex blanca de tercera ', 'Galón de 3.5 Lt.']",54.276
+2021,"['Piso cerámico de alto tráfico, de 31 x 31 cm. (nacional)', 'Metro 2']",41.5
+2021,"['Piso cerámico de alto tráfico, de 42 x 42 cm. (importado)', 'Metro 2']",56.295471447543
+2021,"['Piso de cerámica esmaltada de alto tráfico, de 31 x 31 cm. (importado)', 'Metro 2']",40
+2021,"['Placa de fibrocemento de 2,44 x 1,03 mt. ', 'Pieza']",220
+2021,"['Plastoformo de 100 x 40 x 16 cm. Para viguetas', 'Pieza']",22.037506000343
+2021,"['Puerta corrediza de aluminio natural 2,40 x 2,00 mt., incluye vidrio de 3 mm e instalación', 'Pieza']",2466.8371409486
+2021,"['Puerta de madera cedro de 0.90 x 2.00 mt., de 1½"" de espesor', 'Pieza']",873.33333333333
+2021,"['Revestimiento cerámico de color y decorado para pared, de 20 x 25 cm. (importado)', 'Metro 2']",87.694254542112
+2021,"['Revestimiento cerámico para pared de 20 x 25 cm. (nacional)', 'Metro 2']",41.3
+2021,"['Tanque cónico de 1.000 lt. (incluye tapa y accesorios)', 'Pieza']",1185
+2021,"['Teja shingle', 'Metro 2']",59.563880181818
+2021,"['Tina de fibra de vidrio de color, de 1,70 x 0,80 mt.', 'Pieza']",631.38616728156
+2021,"['Tomacorriente doble de segunda calidad', 'Pieza']",24.413142857143
+2021,"['Tubo de pvc de 1/2"" para instalación eléctrica tipo conduit, long. 3 mt.', 'Barra']",4.9
+2021,"['Tubo de pvc de 6"" para desagüe, long. 4 mt. ', 'Pieza']",156.772
+2021,"[""Tubo de pvc tipo rosca de 3/4'' long = 6 mt. "", 'Barra']",50.934
+2021,"['Tubo pvc de 4"" para desagüe, long. = 4 mt. ', 'Barra']",71
+2021,"['Ventana corrediza de aluminio natural de 1,20 x 1,00 mt., de 2 hojas, s/vidrio, incl. Instalación ', 'Pieza']",500.22818791946
+2021,"['Vidrio de seguridad templado de 10 mm. (incoloro)', 'Metro 2']",325
+2021,"['Vidrio plano incoloro de 3 mm. (doble)', 'Metro 2']",69.353339300214
+2021,"['Vidrio rayban gris de 3 mm', 'Metro 2']",72.388286547182
+2021,"['Vigueta pretensada ', 'Metro Lineal']",23.2525

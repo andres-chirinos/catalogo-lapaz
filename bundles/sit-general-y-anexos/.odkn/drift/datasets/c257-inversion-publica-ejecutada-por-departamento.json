@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c257-inversion-publica-ejecutada-por-departamento",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4148,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 150
+      },
+      "target_ref": "nodes/c257-inversion-publica-ejecutada-por-departamento/data.csv",
+      "target_sha256": "3f04816fbc3af0e8c58bf5d7286a9916d135fdb143a5793ebf0be159a5833a21"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

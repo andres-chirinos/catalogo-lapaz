@@ -1,0 +1,39 @@
+name: c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport
+title: CARACTERÍSTICAS GENERALES DE LAS CANCHAS SEGÚN DISTRITO Y CAMPO DEPORTIVO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CARACTERÍSTICAS GENERALES DE
+  LAS CANCHAS SEGÚN DISTRITO Y CAMPO DEPORTIVO, 2013. Unidad: N/D. Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Censo Municipal de Instalaciones Deportivas 2013.'
+resources:
+- name: c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DISTRITO
+      type: string
+    - name: Nº
+      type: string
+    - name: NOMBRE DEL CAMPO DEPORTIVO
+      type: string
+    - name: CARACTERÍSTICAS GENERALES
+      type: string
+    - name: col_5
+      type: string
+    - name: col_6
+      type: string
+    - name: col_7
+      type: string
+    - name: col_8
+      type: string
+    - name: col_9
+      type: string
+    - name: col_10
+      type: string
+    - name: col_11
+      type: string
+    - name: col_12
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c160-listado-completo-y-clasificacion-por-tipo-de-infraestructura-deportiva",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 237456,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 1948
+      },
+      "target_ref": "nodes/c160-listado-completo-y-clasificacion-por-tipo-de-infraestructura-deportiva/data.csv",
+      "target_sha256": "53f382f744cf11d6478892cf8008bcaa676286401c6ca314fee361833d560d45"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

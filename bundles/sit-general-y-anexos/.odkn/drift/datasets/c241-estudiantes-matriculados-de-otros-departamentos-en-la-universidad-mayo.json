@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c241-estudiantes-matriculados-de-otros-departamentos-en-la-universidad-mayo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8143,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 182
+      },
+      "target_ref": "nodes/c241-estudiantes-matriculados-de-otros-departamentos-en-la-universidad-mayo/data.csv",
+      "target_sha256": "9a0b36433abad08c4ce26fa059f4afa9a2a6de38533ef09c50a276fa381eabf0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

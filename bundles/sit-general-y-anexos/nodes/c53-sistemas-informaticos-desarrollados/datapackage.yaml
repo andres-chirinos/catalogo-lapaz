@@ -1,0 +1,28 @@
+name: c53-sistemas-informaticos-desarrollados
+title: SISTEMAS INFORMÁTICOS DESARROLLADOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SISTEMAS INFORMÁTICOS DESARROLLADOS,
+  2010 - 2021 (p). Unidad: (Sistemas informáticos). Fuente: Secretaría Ejecutiva Municipal
+  de Gestión Eficiente - Dirección de Tecnologías.'
+resources:
+- name: c53-sistemas-informaticos-desarrollados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DETALLE
+      type: string
+    - name: CANTIDAD DE USUARIOS
+      type: string
+    - name: BREVE DESCRIPCIÓN
+      type: string
+    - name: ESTADO
+      type: string
+    - name: USUARIOS
+      type: string
+    - name: DUEÑOS DE LA DATA
+      type: string
+    - name: TIPO DE DESARROLLO
+      type: string

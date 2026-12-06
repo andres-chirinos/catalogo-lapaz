@@ -1,0 +1,25 @@
+name: c238-tasa-de-analfabetismo-de-la-poblacion-de-15-anos-y-mas-de-edad-por-sex
+title: TASA DE ANALFABETISMO DE LA POBLACIÓN DE 15 AÑOS Y MÁS DE EDAD POR SEXO SEGÚN
+  MACRODISTRITO (p)
+description: 'MUNICIPIO DE LA PAZ: TASA DE ANALFABETISMO DE LA POBLACIÓN DE 15 AÑOS
+  Y MÁS DE EDAD POR SEXO SEGÚN MACRODISTRITO, 1992, 2001 Y 2018. Unidad: (En porcentaje).
+  Fuente: Instituto Nacional de Estadística. Censo Nacional de Población y Vivienda
+  1992, 2001 - Secretaría Municipal de Planificación. Encuesta Municipal de Hogares
+  2018 y 2023.'
+resources:
+- name: c238-tasa-de-analfabetismo-de-la-poblacion-de-15-anos-y-mas-de-edad-por-sex
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

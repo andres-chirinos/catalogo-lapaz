@@ -1,0 +1,25 @@
+name: c481-listado-de-rutas-del-servicio-publico-de-transporte-colectivo-de-pasaj
+title: LISTADO DE RUTAS DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO DE PASAJEROS
+  SEGÚN TIPO DE RUTA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE RUTAS DEL SERVICIO
+  PÚBLICO DE TRANSPORTE COLECTIVO DE PASAJEROS SEGÚN TIPO DE RUTA, 2021 (p). Unidad:
+  (Rutas del Servicio Público de Transporte Colectivo de Pasajeros). Fuente: Secretaría
+  Municipal de Movilidad y Seguridad Ciudadana - Dirección de Planificación y Regulación
+  de la Movilidad.'
+resources:
+- name: c481-listado-de-rutas-del-servicio-publico-de-transporte-colectivo-de-pasaj
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: OPERADOR
+      type: string
+    - name: TIPO DE VEHÍCULO
+      type: string
+    - name: RUTA
+      type: string
