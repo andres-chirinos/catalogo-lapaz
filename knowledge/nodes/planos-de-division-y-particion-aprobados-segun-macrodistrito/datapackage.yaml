@@ -29,9 +29,14 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO DE PLANOS DE DIVISIÓN Y PARTICIÓN APROBADOS
       type: integer
       description: 'Variable: NÚMERO DE PLANOS DE DIVISIÓN Y PARTICIÓN APROBADOS'
+      concept: concepts/catastro-edificaciones.md
+concepts:
+- concepts/catastro-edificaciones.md
+- concepts/macrodistrito.md

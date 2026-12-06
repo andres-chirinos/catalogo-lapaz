@@ -27,9 +27,12 @@ resources:
     - name: EQUIPAMIENTO URBANO
       type: string
       description: 'Variable: EQUIPAMIENTO URBANO'
+      concept: concepts/residuos-solidos.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO
       type: integer
       description: 'Variable: NÚMERO'
+concepts:
+- concepts/residuos-solidos.md

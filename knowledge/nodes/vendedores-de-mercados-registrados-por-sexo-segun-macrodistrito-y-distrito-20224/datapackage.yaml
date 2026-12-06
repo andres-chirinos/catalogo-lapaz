@@ -29,6 +29,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: DISTRITO
       type: string
       description: 'Variable: DISTRITO'
@@ -41,3 +42,7 @@ resources:
     - name: VENDEDORES DE MERCADOS
       type: integer
       description: 'Variable: VENDEDORES DE MERCADOS'
+      concept: concepts/demografia-pobreza.md
+concepts:
+- concepts/demografia-pobreza.md
+- concepts/macrodistrito.md

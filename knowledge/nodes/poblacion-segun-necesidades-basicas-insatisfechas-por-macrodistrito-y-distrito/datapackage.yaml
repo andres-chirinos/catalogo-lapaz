@@ -29,6 +29,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: DISTRITO
       type: string
       description: 'Variable: DISTRITO'
@@ -45,3 +46,5 @@ resources:
       type: string
       description: 'Variable: POBLACIÓN SEGÚN NECESIDADES BÁSICAS INSATISFECHAS (En
         porcentaje)'
+concepts:
+- concepts/macrodistrito.md

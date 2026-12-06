@@ -35,3 +35,6 @@ resources:
     - name: RESIDUOS SOLIDOS TRANSPORTADOS
       type: integer
       description: 'Variable: RESIDUOS SOLIDOS TRANSPORTADOS'
+      concept: concepts/residuos-solidos.md
+concepts:
+- concepts/residuos-solidos.md

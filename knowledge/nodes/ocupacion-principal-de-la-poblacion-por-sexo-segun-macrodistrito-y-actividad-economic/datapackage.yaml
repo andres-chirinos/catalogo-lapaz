@@ -30,6 +30,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: ACTIVIDAD ECONÓMICA
       type: string
       description: 'Variable: ACTIVIDAD ECONÓMICA'
@@ -42,3 +43,5 @@ resources:
     - name: OCUPACIÓN PRINCIPAL (En porcentaje)
       type: integer
       description: 'Variable: OCUPACIÓN PRINCIPAL (En porcentaje)'
+concepts:
+- concepts/macrodistrito.md

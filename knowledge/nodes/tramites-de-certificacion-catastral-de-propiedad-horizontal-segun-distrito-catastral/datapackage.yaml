@@ -30,6 +30,7 @@ resources:
     - name: DISTRITO CATASTRAL
       type: string
       description: 'Variable: DISTRITO CATASTRAL'
+      concept: concepts/distrito-catastral.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
@@ -37,3 +38,7 @@ resources:
       type: integer
       description: 'Variable: NÚMERO DE TRAMITES DE CERTIFICACIÓN CATASTRAL DE PROPIEDAD
         HORIZONTAL'
+      concept: concepts/catastro-edificaciones.md
+concepts:
+- concepts/catastro-edificaciones.md
+- concepts/distrito-catastral.md

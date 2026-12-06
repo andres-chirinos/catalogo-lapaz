@@ -27,9 +27,14 @@ resources:
     - name: MACRODISTRTIO
       type: string
       description: 'Variable: MACRODISTRTIO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO DE NUEVAS LUMINARIAS INSTALADAS
       type: integer
       description: 'Variable: NÚMERO DE NUEVAS LUMINARIAS INSTALADAS'
+      concept: concepts/seguridad-alumbrado.md
+concepts:
+- concepts/macrodistrito.md
+- concepts/seguridad-alumbrado.md

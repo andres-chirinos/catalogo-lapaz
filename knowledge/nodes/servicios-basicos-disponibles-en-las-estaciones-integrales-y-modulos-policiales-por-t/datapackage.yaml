@@ -29,6 +29,7 @@ resources:
     - name: MACRODISTRITOS
       type: string
       description: 'Variable: MACRODISTRITOS'
+      concept: concepts/macrodistrito.md
     - name: SERVICIOS BÁSICOS DISPONIBLES
       type: string
       description: 'Variable: SERVICIOS BÁSICOS DISPONIBLES'
@@ -38,3 +39,5 @@ resources:
     - name: NÚMERO DE CONECCIONES
       type: integer
       description: 'Variable: NÚMERO DE CONECCIONES'
+concepts:
+- concepts/macrodistrito.md

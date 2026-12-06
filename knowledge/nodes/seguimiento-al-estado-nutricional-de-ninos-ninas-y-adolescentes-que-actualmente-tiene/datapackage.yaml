@@ -36,3 +36,6 @@ resources:
     - name: PORCENTAJE
       type: integer
       description: 'Variable: PORCENTAJE'
+      concept: concepts/nutricion-educacion.md
+concepts:
+- concepts/nutricion-educacion.md

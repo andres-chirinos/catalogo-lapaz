@@ -29,6 +29,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
@@ -37,3 +38,7 @@ resources:
       type: integer
       description: 'Variable: NÚMERO DE REFACCIÓN Y MANTENIMIENTO DE ESTACIONES INTEGRALES
         Y MÓDULOS POLICIALES'
+      concept: concepts/seguridad-alumbrado.md
+concepts:
+- concepts/macrodistrito.md
+- concepts/seguridad-alumbrado.md

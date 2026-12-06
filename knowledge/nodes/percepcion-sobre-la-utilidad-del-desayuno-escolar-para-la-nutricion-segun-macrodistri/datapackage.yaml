@@ -29,6 +29,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
@@ -39,3 +40,7 @@ resources:
       type: integer
       description: 'Variable: PERCEPCIÓN SOBRE LA UTILIDAD DEL DESAYUNO ESCOLAR PARA
         LA NUTRICIÓN'
+      concept: concepts/nutricion-educacion.md
+concepts:
+- concepts/macrodistrito.md
+- concepts/nutricion-educacion.md

@@ -42,3 +42,6 @@ resources:
     - name: µgNO2/m3
       type: string
       description: 'Variable: µgNO2/m3'
+      concept: concepts/calidad-aire.md
+concepts:
+- concepts/calidad-aire.md

@@ -29,9 +29,14 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO DE PUNTOS NUEVOS HABILITADOS PARA LUMINARIAS
       type: integer
       description: 'Variable: NÚMERO DE PUNTOS NUEVOS HABILITADOS PARA LUMINARIAS'
+      concept: concepts/seguridad-alumbrado.md
+concepts:
+- concepts/macrodistrito.md
+- concepts/seguridad-alumbrado.md

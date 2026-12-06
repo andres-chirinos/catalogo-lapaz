@@ -30,12 +30,17 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: ESTADO DE LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES
       type: string
       description: 'Variable: ESTADO DE LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES'
+      concept: concepts/seguridad-alumbrado.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: Número
       type: integer
       description: 'Variable: Número'
+concepts:
+- concepts/macrodistrito.md
+- concepts/seguridad-alumbrado.md

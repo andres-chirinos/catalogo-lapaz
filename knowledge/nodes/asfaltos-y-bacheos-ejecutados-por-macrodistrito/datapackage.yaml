@@ -28,9 +28,14 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO DE ASFALTOS Y BACHEOS
       type: string
       description: 'Variable: NÚMERO DE ASFALTOS Y BACHEOS'
+      concept: concepts/infraestructura-vial.md
+concepts:
+- concepts/infraestructura-vial.md
+- concepts/macrodistrito.md

@@ -38,3 +38,6 @@ resources:
     - name: POBREZA
       type: integer
       description: 'Variable: POBREZA'
+      concept: concepts/demografia-pobreza.md
+concepts:
+- concepts/demografia-pobreza.md

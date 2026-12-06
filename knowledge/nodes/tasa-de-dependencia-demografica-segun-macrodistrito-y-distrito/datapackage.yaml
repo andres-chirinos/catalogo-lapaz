@@ -27,6 +27,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: DISTRITO
       type: string
       description: 'Variable: DISTRITO'
@@ -36,3 +37,5 @@ resources:
     - name: POBLACIÓN
       type: integer
       description: 'Variable: POBLACIÓN'
+concepts:
+- concepts/macrodistrito.md

@@ -48,12 +48,18 @@ resources:
     - name: INCIDENCIA DE POBREZA MODERADA
       type: integer
       description: 'Variable: INCIDENCIA DE POBREZA MODERADA'
+      concept: concepts/demografia-pobreza.md
     - name: INCIDENCIA DE POBREZA EXTREMA
       type: integer
       description: 'Variable: INCIDENCIA DE POBREZA EXTREMA'
+      concept: concepts/demografia-pobreza.md
     - name: BRECHA DE POBREZA
       type: integer
       description: 'Variable: BRECHA DE POBREZA'
+      concept: concepts/demografia-pobreza.md
     - name: SEVERIDAD DE POBREZA
       type: integer
       description: 'Variable: SEVERIDAD DE POBREZA'
+      concept: concepts/demografia-pobreza.md
+concepts:
+- concepts/demografia-pobreza.md

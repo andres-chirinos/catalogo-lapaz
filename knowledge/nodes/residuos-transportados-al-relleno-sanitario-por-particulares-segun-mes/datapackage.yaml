@@ -35,3 +35,6 @@ resources:
     - name: toneladas métricas
       type: integer
       description: 'Variable: toneladas métricas'
+      concept: concepts/residuos-solidos.md
+concepts:
+- concepts/residuos-solidos.md

@@ -27,9 +27,12 @@ resources:
     - name: DISTRITO CATASTRAL
       type: string
       description: 'Variable: DISTRITO CATASTRAL'
+      concept: concepts/distrito-catastral.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: PREDIOS REGISTRADOS
       type: integer
       description: 'Variable: PREDIOS REGISTRADOS'
+concepts:
+- concepts/distrito-catastral.md

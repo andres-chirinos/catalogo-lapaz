@@ -30,6 +30,7 @@ resources:
     - name: MACRODISTRITOS
       type: string
       description: 'Variable: MACRODISTRITOS'
+      concept: concepts/macrodistrito.md
     - name: DESCRIPCIÓN
       type: string
       description: 'Variable: DESCRIPCIÓN'
@@ -39,3 +40,5 @@ resources:
     - name: NÚMERO DE MUESTRAS
       type: integer
       description: 'Variable: NÚMERO DE MUESTRAS'
+concepts:
+- concepts/macrodistrito.md

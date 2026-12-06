@@ -28,9 +28,14 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: METROS CUADRADOS DE RECAPEO EJECUTADOS
       type: string
       description: 'Variable: METROS CUADRADOS DE RECAPEO EJECUTADOS'
+      concept: concepts/infraestructura-vial.md
+concepts:
+- concepts/infraestructura-vial.md
+- concepts/macrodistrito.md

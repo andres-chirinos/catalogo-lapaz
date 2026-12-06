@@ -29,9 +29,12 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO DE VÍAS EMPEDRADAS
       type: integer
       description: 'Variable: NÚMERO DE VÍAS EMPEDRADAS'
+concepts:
+- concepts/macrodistrito.md

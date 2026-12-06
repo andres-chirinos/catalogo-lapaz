@@ -29,12 +29,17 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: CONDICIÓN DE LAS INFRAESTRUCTURAS POLICIALES
       type: string
       description: 'Variable: CONDICIÓN DE LAS INFRAESTRUCTURAS POLICIALES'
+      concept: concepts/seguridad-alumbrado.md
     - name: Número
       type: integer
       description: 'Variable: Número'
+concepts:
+- concepts/macrodistrito.md
+- concepts/seguridad-alumbrado.md

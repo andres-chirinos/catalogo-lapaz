@@ -29,6 +29,7 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
+      concept: concepts/macrodistrito.md
     - name: TURNO
       type: string
       description: 'Variable: TURNO'
@@ -38,3 +39,5 @@ resources:
     - name: NÚMERO DE UNIDADES EDUCATIVAS
       type: integer
       description: 'Variable: NÚMERO DE UNIDADES EDUCATIVAS'
+concepts:
+- concepts/macrodistrito.md

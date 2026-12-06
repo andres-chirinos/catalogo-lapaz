@@ -27,9 +27,14 @@ resources:
     - name: DISTRITO CATASTRAL
       type: string
       description: 'Variable: DISTRITO CATASTRAL'
+      concept: concepts/distrito-catastral.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: INMUEBLES MUNICIPALES REGISTRADOS
       type: integer
       description: 'Variable: INMUEBLES MUNICIPALES REGISTRADOS'
+      concept: concepts/catastro-edificaciones.md
+concepts:
+- concepts/catastro-edificaciones.md
+- concepts/distrito-catastral.md
