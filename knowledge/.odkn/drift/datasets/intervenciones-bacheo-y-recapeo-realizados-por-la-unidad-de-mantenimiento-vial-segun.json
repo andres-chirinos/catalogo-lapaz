@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/intervenciones-bacheo-y-recapeo-realizados-por-la-unidad-de-mantenimiento-vial-segun",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4834,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 154
+      },
+      "target_ref": "nodes/intervenciones-bacheo-y-recapeo-realizados-por-la-unidad-de-mantenimiento-vial-segun/data.csv",
+      "target_sha256": "dda9fc04571ce2b7b9c130110fe160f959d4e341b4e6841d1c97535bea2b4fbd"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

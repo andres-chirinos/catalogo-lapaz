@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/recoleccion-y-transporte-de-residuos-de-poda-a-los-rellenos-sanitarios-de-mallasa-nue",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3491,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 168
+      },
+      "target_ref": "nodes/recoleccion-y-transporte-de-residuos-de-poda-a-los-rellenos-sanitarios-de-mallasa-nue/data.csv",
+      "target_sha256": "5f6d20aa40662064cc55c222c7442a6d4a0c70ca76666c24c27eeb8d0f3dd18b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

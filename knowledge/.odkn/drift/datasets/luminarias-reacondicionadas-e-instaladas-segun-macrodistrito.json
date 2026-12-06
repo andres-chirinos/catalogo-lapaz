@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/luminarias-reacondicionadas-e-instaladas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3007,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 135
+      },
+      "target_ref": "nodes/luminarias-reacondicionadas-e-instaladas-segun-macrodistrito/data.csv",
+      "target_sha256": "3ef499f9d6b5619b8de5894692fa9b5f0e272e18ceabb5ebe4cfa6c3a9ea369f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

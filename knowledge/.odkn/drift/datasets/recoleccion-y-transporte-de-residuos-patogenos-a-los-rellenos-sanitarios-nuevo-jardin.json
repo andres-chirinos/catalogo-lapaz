@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/recoleccion-y-transporte-de-residuos-patogenos-a-los-rellenos-sanitarios-nuevo-jardin",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4127,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 168
+      },
+      "target_ref": "nodes/recoleccion-y-transporte-de-residuos-patogenos-a-los-rellenos-sanitarios-nuevo-jardin/data.csv",
+      "target_sha256": "a61fcd85e8297fda800699e92d68fbe2ab82c9a771c51937b747488863927317"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

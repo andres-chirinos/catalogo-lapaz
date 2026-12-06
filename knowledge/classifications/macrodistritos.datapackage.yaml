@@ -1,0 +1,31 @@
+name: macrodistritos-lapaz
+title: Clasificador de Macrodistritos del Municipio de La Paz
+resources:
+- name: macrodistritos
+  type: table
+  path: macrodistritos.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: code
+      type: string
+      constraints:
+        required: true
+        unique: true
+    - name: label
+      type: string
+      constraints:
+        required: true
+    - name: tipo
+      type: string
+      constraints:
+        enum:
+        - urbano
+        - rural
+    - name: distritos_referencia
+      type: string
+    - name: notes
+      type: string
+    primaryKey: code

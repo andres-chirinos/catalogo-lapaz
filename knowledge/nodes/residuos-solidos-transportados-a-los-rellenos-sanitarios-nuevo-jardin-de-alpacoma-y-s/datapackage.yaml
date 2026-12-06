@@ -3,15 +3,6 @@ title: RESIDUOS SÓLIDOS TRANSPORTADOS A LOS RELLENOS SANITARIOS "NUEVO JARDÍN 
   y SAK´A CHURU, 2010-2024 (p)
 description: En 2024 se han transportado más de 230 mil toneladas de residuos sólidos
   a los rellenos sanitarios "NUEVO JARDÍN DE ALPACOMA" y SAK´A CHURU.
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '2010-01-01T00:00:00Z'
-  end: '2024-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: RESIDUOS SÓLIDOS TRANSPORTADOS A LOS RELLENOS SANITARIOS "NUEVO JARDÍN DE
     ALPACOMA" y SAK´A CHURU, 2010-2024 (p)
@@ -35,6 +26,3 @@ resources:
     - name: RESIDUOS SOLIDOS TRANSPORTADOS
       type: integer
       description: 'Variable: RESIDUOS SOLIDOS TRANSPORTADOS'
-      concept: concepts/residuos-solidos.md
-concepts:
-- concepts/residuos-solidos.md

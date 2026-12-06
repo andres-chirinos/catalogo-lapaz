@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/mantenimiento-de-luminarias-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9199,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 270
+      },
+      "target_ref": "nodes/mantenimiento-de-luminarias-segun-macrodistrito/data.csv",
+      "target_sha256": "f46409aea608e1205345d65c112c8ff4a34806ec920035d3a5bf2b4c67c43181"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

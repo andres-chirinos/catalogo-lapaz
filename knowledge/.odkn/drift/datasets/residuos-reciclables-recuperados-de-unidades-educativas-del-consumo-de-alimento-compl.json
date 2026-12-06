@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/residuos-reciclables-recuperados-de-unidades-educativas-del-consumo-de-alimento-compl",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1505,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 60
+      },
+      "target_ref": "nodes/residuos-reciclables-recuperados-de-unidades-educativas-del-consumo-de-alimento-compl/data.csv",
+      "target_sha256": "0fd0e19b6cd00960ac80aa32303a2df25523605b171ada9034a703e443af9d4d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

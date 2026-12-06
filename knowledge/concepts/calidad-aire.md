@@ -1,12 +1,28 @@
 ---
-type: concept
+type: Concept
 title: Calidad del Aire y Monitoreo Ambiental
-description: Monitoreo de contaminantes atmosféricos (PM10, NO2, O3) y control de
-  emisiones vehiculares e industriales.
-domain: Medio Ambiente
-skos:
-- http://www.wikidata.org/entity/Q5624508
-- https://schema.org/EnvironmentalSurveillance
+description: Monitoreo de contaminantes atmosféricos (PM10, NO2, O3) y control de emisiones vehiculares
+  e industriales.
+tags:
+- concepto
+- medio-ambiente
+- lapaz
+- TLP:CLEAR
+sources:
+- id: sit-portal
+  resource: https://sitservicios.lapaz.bo/portal-estadistico/
+  title: Portal Estadístico del Municipio de La Paz (GAMLP)
+generated:
+  by: antigravity/odkn-v0.4
+  at: '2026-12-06T05:15:43Z'
+x-odkn:
+  relations:
+  - predicate: dct:spatial
+    ref: https://www.wikidata.org/wiki/Q1491
+  - predicate: skos:exactMatch
+    ref: http://www.wikidata.org/entity/Q5624508
+  - predicate: skos:exactMatch
+    ref: https://schema.org/EnvironmentalSurveillance
 ---
 
 # Calidad del Aire y Monitoreo Ambiental
@@ -33,3 +49,9 @@ Para consultar este concepto a través del SDK o CLI de DataMesh de forma federa
 # Consultar microdatos municipales del concepto
 datamesh sql "SELECT * FROM 'https://datosbolivia.github.io/lapaz/raw/nodes/aprobacion-de-permisos-de-construccion-segun-macrodistrito/data.csv' LIMIT 10"
 ```
+
+---
+
+*Concepto de dominio alineado al Portal Estadístico del Municipio de La Paz.*[^sit-portal]
+
+[^sit-portal]: Portal Estadístico del Municipio de La Paz (GAMLP).

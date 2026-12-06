@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/aprobacion-de-permisos-de-construccion-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2308,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 105
+      },
+      "target_ref": "nodes/aprobacion-de-permisos-de-construccion-segun-macrodistrito/data.csv",
+      "target_sha256": "76bdc2ab9312602a1a81bb3e685ce47dc2cfc1e4d454bd1152b39bb4d96b43b1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

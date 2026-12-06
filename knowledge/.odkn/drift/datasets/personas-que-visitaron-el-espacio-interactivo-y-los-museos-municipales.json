@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/personas-que-visitaron-el-espacio-interactivo-y-los-museos-municipales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2683,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 60
+      },
+      "target_ref": "nodes/personas-que-visitaron-el-espacio-interactivo-y-los-museos-municipales/data.csv",
+      "target_sha256": "6956b14befbbac37a0aa79509ac80a906f47001b94c2a8be5b5d817557a3aa73"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

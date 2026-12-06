@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/aprobacion-de-planos-as-built-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1787,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 84
+      },
+      "target_ref": "nodes/aprobacion-de-planos-as-built-segun-macrodistrito/data.csv",
+      "target_sha256": "66f695c66c375d86f63d3656499ecd877008a58ada924b6fd610b0f130ea4f56"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

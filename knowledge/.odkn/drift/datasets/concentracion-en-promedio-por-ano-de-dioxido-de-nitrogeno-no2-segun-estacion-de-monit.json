@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/concentracion-en-promedio-por-ano-de-dioxido-de-nitrogeno-no2-segun-estacion-de-monit",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8315,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 225
+      },
+      "target_ref": "nodes/concentracion-en-promedio-por-ano-de-dioxido-de-nitrogeno-no2-segun-estacion-de-monit/data.csv",
+      "target_sha256": "06fbb61ffdfa900ce55c84a7f9b2ca337ce1f28ff7d200d5ba5526733c1a25fd"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

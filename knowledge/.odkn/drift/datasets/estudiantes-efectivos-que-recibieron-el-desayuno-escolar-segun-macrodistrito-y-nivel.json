@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/estudiantes-efectivos-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-nivel",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 32279,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 825
+      },
+      "target_ref": "nodes/estudiantes-efectivos-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-nivel/data.csv",
+      "target_sha256": "5a463453cfe1ef00398aaaf2166ff439427c04a6de11ea3b59d81b4bb1834830"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/percepcion-sobre-la-utilidad-del-desayuno-escolar-para-la-nutricion-segun-macrodistri",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5194,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 108
+      },
+      "target_ref": "nodes/percepcion-sobre-la-utilidad-del-desayuno-escolar-para-la-nutricion-segun-macrodistri/data.csv",
+      "target_sha256": "ee3967cdb2300211f8a198b09a587c3111474d4f0b4c5a45288854d1ef6cb607"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

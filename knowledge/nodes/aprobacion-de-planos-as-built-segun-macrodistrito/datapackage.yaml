@@ -3,15 +3,6 @@ title: APROBACION DE PLANOS AS BUILT SEGUN MACRODISTRITO, 2010-2024 (p)
 description: Entre 2010 a 2024 se han aprobado 1.633 planos as built en el Municipio
   de La Paz, donde el mayor número de estas se realizó en el macrodistrito Sur con
   813 aprobaciones.
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '2010-01-01T00:00:00Z'
-  end: '2024-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: APROBACION DE PLANOS AS BUILT SEGUN MACRODISTRITO, 2010-2024 (p)
   type: table
@@ -28,14 +19,9 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
-      concept: concepts/macrodistrito.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
     - name: NÚMERO DE APROBACIONES DE PLANOS AS BUILT
       type: integer
       description: 'Variable: NÚMERO DE APROBACIONES DE PLANOS AS BUILT'
-      concept: concepts/catastro-edificaciones.md
-concepts:
-- concepts/catastro-edificaciones.md
-- concepts/macrodistrito.md

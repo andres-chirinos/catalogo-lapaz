@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiales-por-macrodist",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiales-por-macrodist/data.csv",
+      "contract_ref": "nodes/refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiales-por-macrodist/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-dab-130",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/dato-abierto/download/130",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "dato-abierto/130",
+      "supported_formats": [
+        "text/csv"
+      ],
+      "contract_ref": "nodes/refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiales-por-macrodist/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

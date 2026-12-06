@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/personas-que-consultaron-bibliografia-en-las-bibliotecas-municipales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6711,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 135
+      },
+      "target_ref": "nodes/personas-que-consultaron-bibliografia-en-las-bibliotecas-municipales/data.csv",
+      "target_sha256": "3ec478e4eadcfee174b1d18dfb4e022aa966ddf22c81a63bab69a3afe0ba3887"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

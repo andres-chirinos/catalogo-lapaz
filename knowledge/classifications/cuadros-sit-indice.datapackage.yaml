@@ -1,0 +1,36 @@
+name: cuadros-sit-indice
+title: Índice Maestro de Cuadros Estadísticos del SIT La Paz (615 cuadros)
+resources:
+- name: cuadros_sit_indice
+  type: table
+  path: cuadros-sit-indice.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: cdr_id
+      type: integer
+      constraints:
+        required: true
+        unique: true
+    - name: cdr_capitulo
+      type: integer
+      constraints:
+        required: true
+    - name: cdr_orden
+      type: integer
+    - name: cdr_titulo
+      type: string
+      constraints:
+        required: true
+    - name: cdr_estado
+      type: string
+    - name: en_datos_abiertos
+      type: boolean
+    - name: dab_id
+      type: integer
+    - name: portal_url
+      type: string
+      format: uri
+    primaryKey: cdr_id

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/personal-que-trabaja-en-estaciones-integrales-y-modulos-policiales-segun-macrodistrit",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22776,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 546
+      },
+      "target_ref": "nodes/personal-que-trabaja-en-estaciones-integrales-y-modulos-policiales-segun-macrodistrit/data.csv",
+      "target_sha256": "bacf2c348543f055ebd5e2ab459f734c44ce4d4dd09126595d65a132be03d26d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

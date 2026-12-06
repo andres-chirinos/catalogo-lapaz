@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-nivel",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-nivel/data.csv",
+      "contract_ref": "nodes/unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-nivel/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 127292
+    },
+    {
+      "id": "sit-dab-128",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/dato-abierto/download/128",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "dato-abierto/128",
+      "supported_formats": [
+        "text/csv"
+      ],
+      "contract_ref": "nodes/unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-nivel/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

@@ -4,15 +4,6 @@ title: TRAMITES DE CERTIFICACION CATASTRAL DE PROPIEDAD HORIZONTAL SEGUN DISTRIT
 description: Entre 2010 a 2024 se ha realizado la certificación de más de 84 mil tramites
   catastrales, siendo 2010 el año con la mayor cantidad de certificaciones alcanzando
   más de 17 mil tramites catastrales.
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '2010-01-01T00:00:00Z'
-  end: '2022-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: TRAMITES DE CERTIFICACION CATASTRAL DE PROPIEDAD HORIZONTAL SEGUN DISTRITO
     CATASTRAL, 2010-2022 (p)
@@ -30,7 +21,6 @@ resources:
     - name: DISTRITO CATASTRAL
       type: string
       description: 'Variable: DISTRITO CATASTRAL'
-      concept: concepts/distrito-catastral.md
     - name: AÑO
       type: year
       description: 'Variable: AÑO'
@@ -38,7 +28,3 @@ resources:
       type: integer
       description: 'Variable: NÚMERO DE TRAMITES DE CERTIFICACIÓN CATASTRAL DE PROPIEDAD
         HORIZONTAL'
-      concept: concepts/catastro-edificaciones.md
-concepts:
-- concepts/catastro-edificaciones.md
-- concepts/distrito-catastral.md

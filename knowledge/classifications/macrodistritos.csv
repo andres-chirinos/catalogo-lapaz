@@ -1,0 +1,10 @@
+code,label,tipo,distritos_referencia,notes
+01,Cotahuma,urbano,"1,2,3,4",Macrodistrito urbano oeste de La Paz
+02,Max Paredes,urbano,"7,8,9,10",Macrodistrito urbano noroeste de alta densidad comercial
+03,Periférica,urbano,"11,12,13",Macrodistrito urbano noreste de laderas
+04,San Antonio,urbano,"14,15,16,17",Macrodistrito urbano este
+05,Sur,urbano,"18,19,21",Macrodistrito urbano sur residencial
+06,Mallasa,urbano,20,Macrodistrito urbano sur-este de baja densidad
+07,Centro,urbano,"1,2",Macrodistrito urbano central institucional y patrimonial
+08,Hampaturi,rural,22,Macrodistrito rural este de recarga hídrica
+09,Zongo,rural,23,Macrodistrito rural norte de valles y generación hidroeléctrica

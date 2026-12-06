@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/residuos-transportados-al-relleno-sanitario-por-particulares-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3659,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 180
+      },
+      "target_ref": "nodes/residuos-transportados-al-relleno-sanitario-por-particulares-segun-mes/data.csv",
+      "target_sha256": "5761fb7901ff875e0aecddd51325b9cd4c2a6dde0831e57199e7afaa3d312f07"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

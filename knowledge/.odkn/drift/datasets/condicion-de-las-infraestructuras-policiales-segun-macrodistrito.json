@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/condicion-de-las-infraestructuras-policiales-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9942,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 360
+      },
+      "target_ref": "nodes/condicion-de-las-infraestructuras-policiales-segun-macrodistrito/data.csv",
+      "target_sha256": "0eef23e48bceaafa7b7a2f76dea649355fa24a3f17ebfbf31ad4ae6e981ee47d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}
