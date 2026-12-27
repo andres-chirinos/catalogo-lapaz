@@ -1,0 +1,616 @@
+cdr_id,cdr_capitulo,cdr_orden,cdr_titulo,cdr_estado,en_datos_abiertos,dab_id,portal_url
+215,1,1,TEMPERATURA AMBIENTE SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=215&o=c
+218,1,1,SUPERFICIE SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=218&o=c
+216,1,2,HUMEDAD RELATIVA Y PRECIPITACIÓN PLUVIAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=216&o=c
+217,1,3,TOTAL DE PRECIPITACIÓN PLUVIAL POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=217&o=c
+225,2,1,LÍNEAS DE POBREZA Y POBREZA EXTREMA EN BOLIVIANOS POR PERSONA AL MES SEGÚN ÁREA,A,true,168,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=225&o=c
+232,2,1,"OCUPACIÓN PRINCIPAL DE LA POBLACIÓN POR SEXO, SEGÚN MACRODISTRITO Y ACTIVIDAD ECONÓMICA",A,true,135,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=232&o=c
+238,2,1,TASA DE ANALFABETISMO DE LA POBLACIÓN DE 15 AÑOS Y MÁS DE EDAD POR SEXO SEGÚN MACRODISTRITO (p),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=238&o=c
+243,2,1,TIPO DE VIVIENDA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=243&o=c
+249,2,1,PROCEDENCIA Y DISTRIBUCIÓN DEL AGUA EN LA VIVIENDA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=249&o=c
+254,2,1,"PRODUCTO INTERNO BRUTO, SEGÚN ACTIVIDAD ECONÓMICA A PRECIOS CONSTANTES",A,true,137,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=254&o=c
+257,2,1,INVERSIÓN PÚBLICA EJECUTADA POR DEPARTAMENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=257&o=c
+260,2,1,ÍNDICE DEL COSTO DE LA CONSTRUCCIÓN SEGÚN TIPO DE CONSTRUCCIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=260&o=c
+263,2,1,DISTURBIOS CIVILES REGISTRADOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=263&o=c
+268,2,1,AFILIADOS REGISTRADOS EN EL SEGURO SOCIAL OBLIGATORIO DE LARGO PLAZO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=268&o=c
+269,2,1,NACIMIENTOS INSCRITOS SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=269&o=c
+628,2,1,PROYECCIONES DE POBLACIÓN SEGÚN MUNICIPIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=628&o=c
+220,2,2,POBLACIÓN POR SEXO SEGÚN GRUPOS DE EDAD,A,true,144,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=220&o=c
+226,2,2,PERFIL DE POBREZA ESTIMADO POR EL MÉTODO DE LÍNEA DE POBREZA POR DEPARTAMENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=226&o=c
+233,2,2,CONDICIÓN DE ACTIVIDAD POR ÁREA GEOGRÁFICA SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=233&o=c
+239,2,2,AÑOS PROMEDIO DE ESTUDIO EN LA POBLACIÓN DE 19 AÑOS Y MÁS DE EDAD POR SEXO SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=239&o=c
+244,2,2,TENENCIA DE LA VIVIENDA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=244&o=c
+250,2,2,VIVIENDAS QUE TIENEN BAÑO SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=250&o=c
+255,2,2,"PRODUCTO INTERNO BRUTO, SEGÚN ACTIVIDAD ECONÓMICA A PRECIOS CORRIENTES",A,true,136,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=255&o=c
+258,2,2,RECURSOS DE COPARTICIPACIÓN TRIBUTARIA SEGÚN GOBIERNO AUTÓNOMO MUNICIPAL DE CIUDADES CAPITALES MÁS EL ALTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=258&o=c
+261,2,2,ÍNDICE DEL COSTO DE LA CONSTRUCCIÓN SEGÚN ACTIVIDAD E INSUMO DE CONSTRUCCIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=261&o=c
+264,2,2,"SERVICIOS DE SEGURIDAD CIUDADANA, SEGÚN TIPO DE AUXILIO PRESTADO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=264&o=c
+270,2,2,MATRIMONIOS POR AÑO DE INSCRIPCIÓN SEGÚN SEXO Y GRUPOS DE EDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=270&o=c
+221,2,3,POBLACIÓN SEGÚN MACRODISTRITO Y DISTRITO,A,true,156,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=221&o=c
+227,2,3,POBLACIÓN SEGÚN NECESIDADES BÁSICAS INSATISFECHAS POR MACRODISTRITO Y DISTRITO,A,true,138,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=227&o=c
+234,2,3,"SECTORES DEL MERCADO DE TRABAJO DE LA POBLACIÓN OCUPADA POR MACRODISTRITO Y DISTRITO, 2012",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=234&o=c
+240,2,3,NIVEL DE INSTRUCCIÓN MÁS ALTO ALCANZADO POR LA POBLACIÓN DE 19 AÑOS Y MÁS DE EDAD POR SEXO SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=240&o=c
+245,2,3,MATERIAL MÁS UTILIZADO EN LOS TECHOS DE LA VIVIENDA POR GESTIÓN SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=245&o=c
+251,2,3,DESAGÜE DEL BAÑO EN LA VIVIENDA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=251&o=c
+256,2,3,PRODUCTO INTERNO BRUTO POR AÑO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=256&o=c
+259,2,3,"INGRESOS POR IDH, IEHD, REGALÍAS, COPARTICIPACIÓN Y HIPC II SEGÚN DEPARTAMENTO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=259&o=c
+262,2,3,PRECIO PROMEDIO DE MATERIALES DE CONSTRUCCIÓN SEGÚN ARTÍCULO (BASE 2002),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=262&o=c
+265,2,3,DENUNCIAS DE DELITOS COMUNES POR TIPO DE DELITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=265&o=c
+271,2,3,DIVORCIOS POR AÑO SEGÚN SEXO Y GRUPOS DE EDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=271&o=c
+222,2,4,DENSIDAD POBLACIONAL SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=222&o=c
+228,2,4,POBLACIÓN EN CONDICIÓN DE POBREZA POR INGRESO SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=228&o=c
+235,2,4,CATEGORÍA OCUPACIONAL DE LA POBLACIÓN OCUPADA POR MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=235&o=c
+241,2,4,ESTUDIANTES MATRICULADOS DE OTROS DEPARTAMENTOS EN LA UNIVERSIDAD MAYOR DE SAN ANDRÉS SEGÚN FACULTADES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=241&o=c
+246,2,4,MATERIAL MÁS UTILIZADO EN LAS PAREDES DE LA VIVIENDA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=246&o=c
+252,2,4,DISPONIBILIDAD DE ENERGÍA ELÉCTRICA EN LA VIVIENDA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=252&o=c
+266,2,4,VEHÍCULOS Y AUTOPARTES ROBADOS SEGÚN TIPO DE VEHÍCULO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=266&o=c
+272,2,4,DEFUNCIONES SEGÚN SEXO Y GRUPOS DE EDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=272&o=c
+615,2,4,"PRECIOS PROMEDIO DEL INDICE DE COSTO DE CONSTRUCCIÓN, MATERIALES Y HERRAMIENTAS (BASE DIC-2020)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=615&o=c
+223,2,5,TASA DE DEPENDENCIA DEMOGRÁFICA (1) SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=223&o=c
+229,2,5,POBLACIÓN EN CONDICIÓN DE POBREZA POR GASTO SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=229&o=c
+236,2,5,INDICADORES DE EMPLEO POR ÁREA GEOGRÁFICA SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=236&o=c
+242,2,5,ESTUDIANTES MATRICULADOS EN LA UNIVERSIDAD MAYOR DE SAN ANDRÉS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=242&o=c
+247,2,5,MATERIAL MÁS UTILIZADO EN LOS PISOS DE LA VIVIENDA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=247&o=c
+253,2,5,COBERTURA DE GAS DOMICILIARIO POR AÑO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=253&o=c
+267,2,5,ACCIDENTES DE TRÁNSITO REGISTRADOS SEGÚN TIPOLOGÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=267&o=c
+273,2,5,REPORTE DE CÉDULAS DE IDENTIDAD EMITIDAS SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=273&o=c
+616,2,5,"ÍNDICE DE COSTO DE LA CONSTRUCCIÓN DE EDIFICACIONES RESIDENCIALES, SEGÚN FASE Y COMPONENTE",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=616&o=c
+224,2,6,INDICADORES DEMOGRÁFICOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=224&o=c
+230,2,6,POBLACIÓN POR POBREZA SUBJETIVA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=230&o=c
+237,2,6,PROMEDIO DE HORAS AL DÍA DEDICADAS A ACTIVIDADES DEL HOGAR POR MACRODISTRITO Y GRUPOS DE EDAD SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=237&o=c
+248,2,6,COMBUSTIBLE MÁS UTILIZADO PARA COCINAR SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=248&o=c
+274,2,6,CONSUMO DE COMBUSTIBLE POR TIPO DE VEHÍCULO Y TIPO DE COMBUSTIBLE,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=274&o=c
+609,2,6,MEDIDORES VIGENTES DE GAS DOMICILIARIO EN EL ÁREA ÚRBANA SEGÚN DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=609&o=c
+617,2,6,ÍNDICE DE COSTO DE LA CONSTRUCCIÓN DE EDIFICACIONES RESIDENCIALES POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=617&o=c
+231,2,7,ÍNDICE DE GINI(1) POR MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=231&o=c
+275,2,7,PARQUE AUTOMOTOR AGRUPADO POR CLASE (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=275&o=c
+1,3,1,VISITAS PROTOCOLARES AL MUNICIPIO DE LA PAZ,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=1&o=c
+6,3,1,PROCESOS CIVILES SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=6&o=c
+14,3,1,INSTRUMENTOS NORMATIVOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=14&o=c
+44,3,1,TURISTAS EXTRANJEROS ATENDIDOS SEGÚN CENTRO DE INFORMACIÓN TURÍSTICA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=44&o=c
+50,3,1,EQUIPOS DE COMPUTACIÓN ADQUIRIDOS POR EL GAMLP,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=50&o=c
+79,3,1,CAMPAÑAS DE EDUCACIÓN EN CULTURA CIUDADANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=79&o=c
+81,3,1,PERSONAS CAPACITADAS EN PROGRAMAS DE IMPACTO SOBRE ALIMENTACIÓN COMPLEMENTARIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=81&o=c
+82,3,1,CANTIDAD PROMEDIO DE RACIONES DE DESAYUNO ESCOLAR DISTRIBUIDAS AL DÍA SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=82&o=c
+88,3,1,JUEGOS DE MOBILIARIO ESCOLAR ENTREGADOS POR UNIDADES EDUCATIVAS SEGÚN NIVEL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=88&o=c
+128,3,1,CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=128&o=c
+137,3,1,CASOS INICIADOS EN DEFENSORÍAS DE LA NIÑEZ Y ADOLESCENCIA SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=137&o=c
+141,3,1,"ACTIVIDAD DE MASCOTAS Y ANIMALES VACUNADOS, CASOS DE RABIA, ESTERILIZACIÓN (1)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=141&o=c
+143,3,1,INVERSIÓN REALIZADA EN OBRAS DE INFRAESTRUCTURA DEPORTIVA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=143&o=c
+146,3,1,ACTIVIDADES Y POBLACIÓN BENEFICIADA DENTRO EL PROGRAMA DEPORTE RECREATIVO SEGÚN ACTIVIDAD,A,true,173,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=146&o=c
+161,3,1,CENTROS DE SALUD Y HOSPITALES CONSTRUIDOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=161&o=c
+163,3,1,"PRESTACIONES DEL SEGURO BÁSICO DE SALUD, SEGURO UNIVERSAL MATERNO INFANTIL,  PRESTACIONES DE SERVICIO DE SALUD INTEGRAL Y SISTEMA UNICO DE SALUD",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=163&o=c
+183,3,1,"ESTADO DE AVANCE DE BARRIOS DE MIL COLORES, SEGÚN MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=183&o=c
+190,3,1,PUENTES VEHICULARES CONSTRUIDOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=190&o=c
+193,3,1,CASOS DE EMERGENCIAS REPORTADOS A LA RED 114 (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=193&o=c
+197,3,1,INSTALACIÓN DE NUEVAS LUMINARIAS (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=197&o=c
+202,3,1,"ÁREAS/BARRIOS INTERVENIDOS CON ACCIONES DE MANTENIMIENTO Y/O MEJORAMIENTO, SEGÚN MACRODISTRITO",A,true,177,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=202&o=c
+308,3,1,CANTIDAD DE AULAS Y ESTUDIANTES SEGÚN MACRODISTRITO Y DEPENDENCIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=308&o=c
+313,3,1,"ESTUDIANTES MATRICULADOS POR TIPO DE DEPENDENCIA, NIVEL DE INSTRUCCIÓN Y SEXO SEGÚN MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=313&o=c
+319,3,1,INVERSIÓN PROGRAMADA Y EJECUTADA EN TEATROS Y SALAS CULTURALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=319&o=c
+326,3,1,PERSONAS QUE TIENEN ALGÚN SEGURO DE SALUD SEGÚN MACRODISTRITO Y  DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=326&o=c
+331,3,1,"INVERSIÓN EN EL ÁREA URBANA Y RURAL PARA CONSTRUCCIÓN, MANTENIMIENTO Y FORTALECIMIENTO DE ESPACIOS TURÍSTICOS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=331&o=c
+333,3,1,"PERNOCTACIÓN (1) DE VIAJEROS EN ESTABLECIMIENTOS DE HOSPEDAJE, SEGÚN CIUDAD Y TIPO DE VIAJERO (2)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=333&o=c
+348,3,1,CERTIFICACIONES CATASTRALES EMITIDAS (1) SEGÚN DISTRITO CATASTRAL,A,true,182,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=348&o=c
+367,3,1,PRINCIPALES INDICADORES DE ENDEUDAMIENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=367&o=c
+374,3,1,MERCADOS CONSTRUIDOS Y REFACCIONADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=374&o=c
+378,3,1,EVOLUCIÓN DEL COMERCIO EN VÍA PÚBLICA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=378&o=c
+390,3,1,RESULTADOS PLATAFORMA DE ACELERACIÓN DE EMPRESAS - CONCURSO PREMIO EMPRESARIAL LA PAZ LÍDER SEGÚN TAMAÑO Y RUBRO DE LA EMPRESA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=390&o=c
+400,3,1,RESULTADOS PLATAFORMA DE ACELERACIÓN DE EMPRESAS - ARTESANOS CAPACITADOS (1) Y EXPOSITORES DE LA EXPO JOYERÍA Y ARTESANÍA SEGÚN RUBRO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=400&o=c
+402,3,1,OPERATIVOS DE SUPERVISIÓN DE PUBLICIDAD URBANA SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=402&o=c
+409,3,1,EVENTOS Y FUNCIONES EN TEATROS MUNICIPALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=409&o=c
+421,3,1,DECLARACIÓN DE EDIFICACIONES PATRIMONIALES CON PROTECCIÓN LEGAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=421&o=c
+434,3,1,CANALIZACIONES REPARADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=434&o=c
+450,3,1,INFRAESTRUCTURAS POLICIALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=450&o=c
+463,3,1,ACCIONES EJECUTADAS EN EL PROGRAMA DE ZONAS SEGURAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=463&o=c
+483,3,1,ESTUDIOS ACÚSTICOS APROBADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=483&o=c
+491,3,1,CONCENTRACIÓN DE OZONO TROPOSFÉRICO (O3) EN PROMEDIO ANUAL SEGÚN ESTACIÓN DE MONITOREO,A,true,163,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=491&o=c
+498,3,1,CUMPLIMIENTO DE LAS METAS DE RECAUDACIÓN POR IMPUESTOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=498&o=c
+505,3,1,BARRIDO REALIZADO SEGÚN EMPRESA DE ASEO URBANO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=505&o=c
+521,3,1,CANTIDAD DE PARTICIPANTES EN EVENTOS DE FORMACIÓN O CAPACITACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=521&o=c
+557,3,1,EMPLEOS GENERADOS EN LA EJECUCIÓN DEL PARQUE URBANO CENTRAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=557&o=c
+558,3,1,NUEVOS EQUIPAMIENTOS RECREATIVOS Y ORNAMENTALES CONSTRUIDOS A TRAVÉS DE EMAVERDE SEGÚN TIPOLOGÍA,A,true,164,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=558&o=c
+574,3,1,REPRESENTANTES DE ORGANIZACIONES VECINALES EN LOS TALLERES DEL POA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=574&o=c
+586,3,1,PROGRAMA DE INFRAESTRUCTURA RESILIENTE OBRAS DE CANALIZACIÓN Y EMBOVEDADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=586&o=c
+2,3,2,VIAJES DEL ALCALDE AL EXTERIOR DEL PAÍS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=2&o=c
+7,3,2,PROCESOS PENALES SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=7&o=c
+15,3,2,DECRETOS MUNICIPALES PROMULGADOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=15&o=c
+28,3,2,INVERSIÓN PROGRAMADA Y EJECUTADA EN SERVICIOS HIGIÉNICOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=28&o=c
+45,3,2,PROGRAMA DE MEJORA CONTINUA DE LA CALIDAD TURÍSTICA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=45&o=c
+51,3,2,PUNTOS DE CABLEADO DE RED VIGENTES SEGÚN INFRAESTRUCTURA MUNICIPAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=51&o=c
+80,3,2,"DIRECTORES, PROFESORES, ESTUDIANTES Y SOCIEDAD CIVIL CAPACITADA EN CULTURA CIUDADANA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=80&o=c
+83,3,2,CANTIDAD PROMEDIO DE RACIONES DE DESAYUNO ESCOLAR DISTRIBUIDAS AL DÍA SEGÚN NIVEL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=83&o=c
+89,3,2,"MATERIAL DEL PROGRAMA ""MOCHILA ESCOLAR"" DISTRIBUIDO POR MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=89&o=c
+108,3,2,NIÑAS Y NIÑOS ATENDIDOS EN CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=108&o=c
+129,3,2,"CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES, POR TIPO DE CASO SEGÚN MACRODISTRITO DE PROCEDENCIA DE LA VÍCTIMA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=129&o=c
+144,3,2,CAMPOS DEPORTIVOS DISPONIBLES (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=144&o=c
+147,3,2,CARRERA DE COCHECITOS SIN MOTOR SEGÚN CATEGORÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=147&o=c
+162,3,2,HOSPITALES Y CENTROS DE SALUD POR NIVELES DE ATENCIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=162&o=c
+164,3,2,"INVERSIONES PROGRAMADAS Y EJECUTADAS EN SEGUROS DE SALUD, SBS, SUMI, PSSI Y SSPAM",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=164&o=c
+165,3,2,POBLACIÓN QUE SE ENCUENTRA DENTRO DE LA COBERTURA DE LAS REDES DE SERVICIOS DE SALUD (1) (2),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=165&o=c
+184,3,2,"INVERSIÓN Y BENEFICIARIOS EN BARRIOS DE MIL COLORES, SEGÚN MACRODISTRITO Y BARRIO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=184&o=c
+191,3,2,PUENTES VEHICULARES REFACCIONADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=191&o=c
+194,3,2,CASOS DE EMERGENCIA REPORTADOS A LA RED 114 SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=194&o=c
+198,3,2,INSTALACIÓN DE NUEVOS POSTES DE ALUMBRADO PÚBLICO (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=198&o=c
+203,3,2,INVERSIÓN EJECUTADA CON ACCIONES DE MANTENIMIENTO Y/O MEJORAMIENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=203&o=c
+294,3,2,TRÁMITES DE CERTIFICACIÓN CATASTRAL DE PROPIEDAD HORIZONTAL SEGÚN DISTRITO CATASTRAL,A,true,126,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=294&o=c
+314,3,2,"TASA DE PROMOCIÓN POR TIPO DE DEPENDENCIA, NIVEL DE INSTRUCCIÓN Y SEXO SEGÚN MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=314&o=c
+320,3,2,INVERSIÓN PROGRAMADA Y EJECUTADA EN MUSEOS MUNICIPALES,A,true,158,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=320&o=c
+332,3,2,INVERSIÓN PROGRAMADO Y EJECUTADO EN TURISMO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=332&o=c
+334,3,2,PROMEDIO DE TARIFA (1) SEGÚN CATEGORÍA HOTELERA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=334&o=c
+362,3,2,EJECUCIÓN ANUAL DEL PRESUPUESTO SEGÚN ESTADO DEL GASTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=362&o=c
+375,3,2,"VENDEDORES DE MERCADOS REGISTRADOS POR SEXO, SEGÚN MACRODISTRITO Y DISTRITO",A,true,134,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=375&o=c
+379,3,2,PUESTOS EN LOS MERCADOS MUNICIPALES SEGÚN RUBRO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=379&o=c
+391,3,2,RESULTADOS PLATAFORMA DE CREACIÓN DE EMPRESAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=391&o=c
+401,3,2,"PLATAFORMA DE EMPLEABILIDAD - ATENCIONES DEL ""CENTRO DE JÓVENES Y EMPLEO DE LA PAZ"" POR ÁREA DE SERVICIO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=401&o=c
+410,3,2,PERSONAS QUE ASISTIERON A ESPECTÁCULOS CULTURALES SEGÚN ESPACIO ESCÉNICO MUNICIPAL (TEATROS MUNICIPALES Y SALAS DE EXHIBICION AUDIOVISUAL Y ESCENICA),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=410&o=c
+422,3,2,INTERVENCIÓN EN BIENES MUEBLES E INMUEBLES POR LA ESCUELA TALLER LA PAZ,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=422&o=c
+435,3,2,LONGITUD DE REPARACIÓN EN CANALIZACIONES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=435&o=c
+451,3,2,ESTACIONES INTEGRALES Y MÓDULOS POLICIALES CONSTRUIDOS Y AMPLIADOS POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=451&o=c
+464,3,2,"CANTIDAD DE UNIDADES EDUCATIVAS, ESTUDIANTES, PADRES Y MAESTROS PARTICIPANTES DEL PROGRAMA DE FORMACIÓN DE JÓVENES LÍDERES EN SEGURIDAD CIUDADANA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=464&o=c
+484,3,2,CAMPAÑAS PARA EL CUIDADO DEL MEDIO AMBIENTE LLEVADAS A CABO POR EL VOLUNTARIADO AMBIENTAL MUNICIPAL SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=484&o=c
+492,3,2,"CONCENTRACIÓN, EN PROMEDIO POR AÑO, DE DIÓXIDO DE NITRÓGENO (NO2) SEGÚN ESTACIÓN DE MONITOREO",A,true,174,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=492&o=c
+502,3,2,"MONTO RECAUDADO EN IMPUESTOS DE INMUEBLES, VEHÍCULOS, TRANSFERENCIAS DE INMUEBLES Y  TRANSFERENCIAS DE  VEHÍCULOS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=502&o=c
+506,3,2,RECLAMOS ATENDIDOS POR EL SISTEMA DE REGULACIÓN MUNICIPAL (SIREMU),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=506&o=c
+522,3,2,CANTIDAD DE EVENTOS DE FORMACIÓN O CAPACITACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=522&o=c
+559,3,2,INGRESOS PERCIBIDOS POR CONCEPTO DE LA ADMINISTRACIÓN DE PARQUES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=559&o=c
+575,3,2,CANTIDAD DE DIRIGENTES VECINALES QUE PARTICIPARON EN AUDIENCIAS DISTRITALES SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=575&o=c
+591,3,2,DÉFICIT DE AULAS  (1) SEGÚN MACRODISTRITO Y DEPENDENCIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=591&o=c
+605,3,2,COBERTURA ANUAL DE VACUNACION ANTIRRABICA EN CANES Y FELINOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=605&o=c
+8,3,3,PROCESOS LABORALES SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=8&o=c
+18,3,3,NOTAS DE PRENSA EDITADAS POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=18&o=c
+43,3,3,ASOCIACIONES ESTRATÉGICAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=43&o=c
+46,3,3,INTERVENCIONES A LAS INFRAESTRUCTURAS Y EQUIPAMIENTOS TURÍSTICOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=46&o=c
+90,3,3,"INVERSIÓN REALIZADA PARA LA ADQUISICIÓN DE MATERIAL DEL PROGRAMA ""MOCHILA ESCOLAR""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=90&o=c
+130,3,3,CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES SEGÚN MACRODISTRITO POR GRUPO DE EDAD DE LA VÍCTIMA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=130&o=c
+138,3,3,CASOS ATENDIDOS POR LA LÍNEA DE EMERGENCIA 156 SEGÚN TIPO DE DENUNCIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=138&o=c
+145,3,3,CAMPOS DEPORTIVOS DISPONIBLES POR DISCIPLINA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=145&o=c
+148,3,3,ESCUELAS DEPORTIVAS SEGÚN DISCIPLINA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=148&o=c
+185,3,3,INFRAESTRUCTURA ENTREGADA EN BARRIOS DE MIL COLORES SEGÚN MACRODISTRITO Y BARRIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=185&o=c
+195,3,3,CASOS DE EMERGENCIA REPORTADOS RED 114 (1) SEGÚN TIPOLOGÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=195&o=c
+199,3,3,MANTENIMIENTO DE LUMINARIAS SEGÚN MACRODISTRITO,A,true,162,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=199&o=c
+280,3,3,CANTIDAD PROMEDIO DE ESTUDIANTES QUE RECIBIERON DESAYUNO ESCOLAR AL DÍA SEGÚN MACRODISTRITO Y NIVEL ESCOLAR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=280&o=c
+297,3,3,RECURSOS PROGRAMADOS POR EL FONDO DE ATENCIÓN CIUDADANA SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=297&o=c
+300,3,3,INVERSIÓN PROGRAMADA Y EJECUTADA EN PUENTES VEHICULARES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=300&o=c
+310,3,3,INVERSIÓN EN CONSTRUCCIÓN EN UNIDADES EDUCATIVAS INTERVENIDAS CON OBRAS DE CONSTRUCCIÓN SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=310&o=c
+315,3,3,"TASA DE REPROBACIÓN POR TIPO DE DEPENDENCIA, NIVEL DE INSTRUCCIÓN Y SEXO SEGÚN GESTIÓN Y MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=315&o=c
+323,3,3,INVERSIÓN CONSTRUCCIÓN DE HOSPITALES Y CENTROS DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=323&o=c
+327,3,3,INVERSIÓN EN ACTIVIDADES REALIZADAS EN SERVICIOS DE SALUD (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=327&o=c
+335,3,3,"INGRESOS DE VIAJEROS A ESTABLECIMIENTOS DE HOSPEDAJE, SEGÚN CIUDAD Y TIPO DE VIAJERO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=335&o=c
+349,3,3,PREDIOS REGISTRADOS SEGÚN DISTRITO CATASTRAL,A,true,127,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=349&o=c
+363,3,3,EJECUCIÓN DE LOS INGRESOS TOTALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=363&o=c
+376,3,3,VENDEDORES EN MERCADOS POR RUBRO DE VENTA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=376&o=c
+380,3,3,"CANTIDAD DE ESPACIOS PÚBLICOS REORDENADOS Y RECUPERADOS DEBIDO A LA REUBICACIÓN DE PUESTOS DE VENTA, SEGÚN MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=380&o=c
+392,3,3,RESULTADOS GLOBALES DE LA PLATAFORMA DE ACELERACIÓN DE EMPRESAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=392&o=c
+404,3,3,"PINTADO, RESTAURACIÓN, MANTENIMIENTO DE OBRAS ARTÍSTICAS (MURALES, ESCULTURAS)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=404&o=c
+411,3,3,EVENTOS (1) Y FUNCIONES (2) EN ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS MUNICIPALES Y SALAS DE EXHIBICION AUDIOVISUAL Y ESCENICA) POR TIPO DE EVENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=411&o=c
+436,3,3,NUEVOS EMBOVEDADOS CONSTRUIDOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=436&o=c
+452,3,3,REFACCIÓN Y MANTENIMIENTO DE ESTACIONES INTEGRALES Y MÓDULOS POLICIALES POR MACRODISTRITO,A,true,130,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=452&o=c
+465,3,3,CANTIDAD DE MEDIADORES SOCIALES CAPACITADOS EN TEMAS DE SEGURIDAD CIUDADANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=465&o=c
+485,3,3,TALLERES DE CAPACITACIÓN EN TEMAS AMBIENTALES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=485&o=c
+493,3,3,"CONCENTRACIÓN, EN PROMEDIO ANUAL, DE MATERIAL PARTICULADO EN SUSPENSIÓN (PM10) SEGÚN ESTACIÓN DE MONITOREO",A,true,169,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=493&o=c
+503,3,3,"CANTIDAD EN IMPUESTOS DE INMUEBLES, VEHÍCULOS, TRANSFERENCIAS DE INMUEBLES Y  TRANSFERENCIAS DE  VEHÍCULOS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=503&o=c
+507,3,3,EQUIPAMIENTO URBANO NUEVO PARA RESIDUOS SÓLIDOS,A,true,147,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=507&o=c
+523,3,3,EVENTOS DE CAPACITACIÓN A SERVIDORAS Y SERVIDORES MUNICIPALES EN COORDINACIÓN CON ENTIDADES EXTERNAS AL GAMLP,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=523&o=c
+527,3,3,"TALLERES DE CAPACITACIÓN E INTERVENCIONES CON NIÑOS, JÓVENES Y ADULTOS SOBRE CULTURA CIUDADANA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=527&o=c
+536,3,3,GASTOS DE MANTENIMIENTO DE LA TERMINAL DE BUSES SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=536&o=c
+560,3,3,VISITANTES A PARQUES MUNICIPALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=560&o=c
+576,3,3,CANTIDAD DE BARRIOS PARTICIPANTES EN AUDIENCIAS DISTRITALES SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=576&o=c
+3,3,4,"DECLARATORIAS, RECONOCIMIENTOS, DECLARATORIA DE HIJO PREDILECTO, DISTINCIONES Y CONDECORACIONES A CIUDADANOS NOTABLES  O INSTITUCIONES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=3&o=c
+9,3,4,PROCESOS COACTIVOS FISCALES SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=9&o=c
+19,3,4,"MICROPROGRAMA Y PERIÓDICO ""LAS COSAS CLARAS PARA LA PAZ"" EMITIDOS SEGÚN TIPO DE MEDIO DE COMUNICACIÓN Y MES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=19&o=c
+47,3,4,PROGRAMA DE SENSIBILIZACIÓN TURÍSTICA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=47&o=c
+131,3,4,CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES MUNICIPALES SEGÚN MACRODISTRITO Y PARENTESCO CON EL AGRESOR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=131&o=c
+139,3,4,CASOS ATENDIDOS POR LA LÍNEA DE EMERGENCIA 156 (1) SEGÚN VÍA DE DENUNCIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=139&o=c
+149,3,4,CARRERA PEDESTRE JÓVENES LÍDERES SEGÚN CATEGORÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=149&o=c
+166,3,4,CASOS ATENDIDOS POR EL CONSULTORIO MÓVIL (1) SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=166&o=c
+186,3,4,"BATERÍAS SANITARIAS ENTREGADAS EN BARRIOS DE MIL COLORES, SEGÚN MACRODISTRITO (1)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=186&o=c
+196,3,4,CASOS REPORTADOS DE EMERGENCIA SEGÚN INSTITUCIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=196&o=c
+200,3,4,LUMINARIAS REACONDICIONADAS (1) E INSTALADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=200&o=c
+204,3,4,PUENTES PEATONALES CONSTRUIDOS Y REFACCIONADOS  SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=204&o=c
+296,3,4,INVERSIÓN PROGRAMADA Y EJECUTADA EN PLAZAS Y PARQUES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=296&o=c
+311,3,4,INVERSIÓN EN UNIDADES EDUCATIVAS REFACCIONADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=311&o=c
+316,3,4,"TASA DE ABANDONO POR TIPO DE DEPENDENCIA, NIVEL Y SEXO SEGÚN GESTIÓN Y MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=316&o=c
+324,3,4,INVERSIÓN PROGRAMADA Y EJECUTADA EN REFACCIÓN Y MANTENIMIENTO DE HOSPITALES Y CENTROS DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=324&o=c
+336,3,4,GASTO TURÍSTICO DE EXTRANJEROS EN EL PAÍS SEGÚN TIPO DE GASTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=336&o=c
+350,3,4,RECAUDACIÓN POR CONCEPTO DE DUPLICADO DE CERTIFICACIONES CATASTRALES OTORGADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=350&o=c
+364,3,4,EJECUCIÓN PRESUPUESTARIA POR TIPO DE GASTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=364&o=c
+368,3,4,SERVICIO DE LA DEUDA SEGÚN CONCEPTO/ACREEDOR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=368&o=c
+370,3,4,CURSOS DE MANIPULACIÓN DE ALIMENTOS  POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=370&o=c
+381,3,4,GREMIALES CON PUESTOS DE VENTA MODERNIZADOS (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=381&o=c
+393,3,4,RESULTADOS PLATAFORMA DE EMPLEABILIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=393&o=c
+423,3,4,PUBLICACIONES SOBRE INVESTIGACIONES DEL PATRIMONIO CULTURAL POR GESTIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=423&o=c
+428,3,4,PRODUCCIÓN DE ESPECTÁCULOS CULTURALES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=428&o=c
+437,3,4,LONGITUD  DE NUEVOS EMBOVEDADOS CONSTRUIDOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=437&o=c
+453,3,4,REFACCIÓN Y MANTENIMIENTO DE ESTACIONES INTEGRALES Y MÓDULOS POLICIALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=453&o=c
+466,3,4,CANTIDAD DE FAMILIAS PARTICIPANTES DEL PROGRAMA FAMILIAS FUERTES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=466&o=c
+486,3,4,PERSONAS CAPACITADAS EN TEMAS AMBIENTALES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=486&o=c
+494,3,4,CONCENTRACIÓN DE MATERIAL PARTICULADO EN SUSPENSIÓN (PM10) (1) DURANTE LAS CAMPAÑAS DE SAN JUAN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=494&o=c
+508,3,4,PAGOS REALIZADOS POR ASEO URBANO SEGÚN EMPRESA OPERADORA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=508&o=c
+514,3,4,CANTIDAD DE RACIONES SÓLIDAS Y LÍQUIDAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR  DISTRIBUIDAS POR EMPRESA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=514&o=c
+524,3,4,RESUMEN RESULTADOS DE PROCESOS DE FORMACIÓN Y CAPACITACIÓN A SERVIDORES MUNICIPALES Y A SOCIEDAD CIVIL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=524&o=c
+528,3,4,EDUCADORES URBANOS (CEBRAS),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=528&o=c
+537,3,4,COBRO A PASAJEROS POR USO DE TERMINAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=537&o=c
+577,3,4,AUDIENCIAS DISTRITALES SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=577&o=c
+610,3,4,"CONTROL DE VECTORES EN DESRATIZACIÓN, DESINSECTACIÓN Y DESINFECCIÓN",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=610&o=c
+612,3,4,"ATENCIÓN LEGAL, TALLERES DE DIFUSIÓN Y PROMOCIÓN SOBRE LA TENENCIA DE LA MASCOTA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=612&o=c
+10,3,5,PRESENTACIÓN DE ACCIONES ANTE EL TRIBUNAL CONSTITUCIONAL SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=10&o=c
+20,3,5,CAMPAÑAS Y ANUNCIOS DIFUNDIDOS SEGÚN TIPO DE MEDIO DE COMUNICACIÓN Y MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=20&o=c
+27,3,5,"RECAUDACIÓN POR AUTORIZACIONES DE CASETAS, DEPÓSITOS, KIOSCOS Y ESPACIOS EN LA TERMINAL DE BUSES LA PAZ SEGÚN MES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=27&o=c
+48,3,5,"INVERSIÓN, NÚMERO DE PASEOS Y CANTIDAD DE PERSONAS QUE PARTICIPARON DEL SERVICIO DEL BUS TURÍSTICO GRATUITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=48&o=c
+62,3,5,PERSONAL DE PLANTA POR SEXO SEGÚN GRUPO DE EDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=62&o=c
+109,3,5,SEGUIMIENTO Y MONITOREO EN LOS CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=109&o=c
+132,3,5,SOLICITUDES DE ALBERGUE (1) ATENDIDAS EN LA LÍNEA 156 SEGÚN INSTITUCIÓN SOLICITANTE,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=132&o=c
+150,3,5,PROGRAMAS DE DEPORTE FORMATIVO (1) POR ACTIVIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=150&o=c
+187,3,5,"EQUIPAMIENTOS SOCIO-COMUNITARIOS CONSTRUIDOS EN BARRIOS DE MIL COLORES, SEGÚN NÚMERO DE PLANTAS (1)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=187&o=c
+192,3,5,INVERSIÓN PROGRAMADA Y EJECUTADA EN PUENTES PEATONALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=192&o=c
+201,3,5,PUNTOS NUEVOS HABILITADOS PARA LUMINARIAS (1) SEGÚN MACRODISTRITO,A,true,181,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=201&o=c
+279,3,5,INVERSIÓN PROGRAMADA Y EJECUTADA EN ATENCIÓN DE EMERGENCIAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=279&o=c
+312,3,5,MONTO DE LAS PRINCIPALES INVERSIONES EN INFRAESTRUCTURA POR UNIDAD EDUCATIVA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=312&o=c
+317,3,5,INCORPORACIÓN DE PERSONAS POSTALFABETIZADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=317&o=c
+325,3,5,CAMAS HABILITADAS PARA LA ATENCIÓN MÉDICA EN HOSPITALES Y CENTROS DE SALUD POR MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=325&o=c
+328,3,5,INVERSIÓN EN ACTIVIDADES PROGRAMADAS Y EJECUTADAS POR LA UNIDAD DE ATENCIÓN INTEGRAL DE ANIMALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=328&o=c
+344,3,5,PRIORIZACIÓN DE PROYECTOS VECINALES CON RECURSOS DEL FONDO DE ATENCIÓN CIUDADANA SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=344&o=c
+351,3,5,RECAUDACIÓN POR CONCEPTO DE CERTIFICACIONES CATASTRALES OTORGADAS POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=351&o=c
+365,3,5,EJECUCIÓN PRESUPUESTARIA DE GASTOS SEGÚN TIPO DE FONDO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=365&o=c
+369,3,5,SALDO DE LA DEUDA SEGÚN CONCEPTO/ACREEDOR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=369&o=c
+382,3,5,GREMIALES REUBICADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=382&o=c
+394,3,5,BENEFICIARIOS PLATAFORMA DE INNOVACIÓN SEGÚN  TIPO DE SERVICIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=394&o=c
+412,3,5,ESPECTÁCULOS INTERNACIONALES SEGÚN ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS MUNICIPALES Y SALAS DE EXHIBICIÓN AUDIOVISUAL Y ESCÉNICA) (2),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=412&o=c
+438,3,5,EMBOVEDADOS REPARADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=438&o=c
+454,3,5,POBLACIÓN BENEFICIADA CON MÓDULOS POLICIALES Y ESTACIONES INTEGRALES POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=454&o=c
+467,3,5,OPERATIVOS DE SEGURIDAD CIUDADANA - INTERVENCIONES DE CONTROL Y FISCALIZACIÓN A ACTIVIDADES ECONÓMICAS DE EXPENDIO Y CONSUMO DE BEBIDAS ALCOHÓLICAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=467&o=c
+489,3,5,INSTRUMENTOS DE REGULACIÓN DE ALCANCE PARTICULAR EN GESTIÓN AMBIENTAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=489&o=c
+495,3,5,ÍNDICES DE CALIDAD DE AGUA DE LOS RÍOS SEGÚN PUNTOS DE MONITOREO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=495&o=c
+509,3,5,"ASEO DE UNIDADES EDUCATIVAS, MERCADOS, VÍAS Y ÁREAS PÚBLICAS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=509&o=c
+515,3,5,SUPERVISIÓN A EMPRESAS PROVEEDORAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR (RACIONES SÓLIDAS Y LÍQUIDAS),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=515&o=c
+525,3,5,"ESTÁNDARES DE COMPETENCIA LABORAL, EVALUACIONES Y CERTIFICACIONES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=525&o=c
+529,3,5,ACTIVIDADES E INTERVENCIONES DE CULTURA CIUDADANA POR GESTIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=529&o=c
+538,3,5,EMPRESAS DE TRANSPORTE NACIONAL E INTERNACIONAL EN LA TERMINAL DE BUSES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=538&o=c
+21,3,6,TRANSMISIONES INSTITUCIONALES REALIZADAS SEGÚN TIPO DE MEDIO DE COMUNICACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=21&o=c
+63,3,6,ASPIRANTES A LA CARRERA ADMINISTRATIVA MUNICIPAL (CAM),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=63&o=c
+92,3,6,CASOS ATENDIDOS A PERSONAS DE ESCASOS RECURSOS EN APOYO SOCIAL SEGÚN MACRODISTRITO Y GÉNERO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=92&o=c
+110,3,6,"CASOS ATENDIDOS EN EL ÁREA DE PSICOLOGÍA, SEGÚN PROBLEMÁTICA EN LOS CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=110&o=c
+151,3,6,PROGRAMA DEPORTE ASOCIATIVO COMPETITIVO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=151&o=c
+167,3,6,"CASOS ATENDIDOS POR EL SEMA 165 (1), SEGÚN RED DE SALUD",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=167&o=c
+188,3,6,"REGULARIZACIONES DE DERECHO PROPIETARIO ENTREGADAS EN BARRIOS DE MIL COLORES, SEGÚN MACRODISTRITO (1)(2)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=188&o=c
+295,3,6,INMUEBLES MUNICIPALES REGISTRADOS SEGÚN DISTRITO CATASTRAL,A,true,167,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=295&o=c
+318,3,6,FACILITADORES DEL PROGRAMA DE ALFABETIZACIÓN SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=318&o=c
+343,3,6,INVERSIÓN PROGRAMADA Y EJECUTADA EN CULTURA CIUDADANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=343&o=c
+361,3,6,RECAUDACIÓN POR CONCEPTO DE TASA DE ALUMBRADO PÚBLICO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=361&o=c
+366,3,6,GASTO DE INVERSIÓN TOTAL Y PER CÁPITA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=366&o=c
+377,3,6,INVERSIÓN PROGRAMADA Y EJECUTADA EN INFRAESTRUCTURA DE MERCADOS MUNICIPALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=377&o=c
+383,3,6,GREMIALES EN VÍA PÚBLICA POR GÉNERO SEGÚN MACRODISTRITO Y DISTRITO,A,true,133,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=383&o=c
+395,3,6,BENEFICIARIOS PLATAFORMA DE INNOVACIÓN - CURSOS DE CAPACITACIÓN SEGÚN  ESPECIALIDAD Y SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=395&o=c
+413,3,6,RECAUDACIONES SEGÚN ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS MUNICIPALES Y SALAS DE EXHIBICIÓN AUDIOVISUAL Y ESCÉNICA),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=413&o=c
+439,3,6,LONGITUD DE REPARACIÓN EN EMBOVEDADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=439&o=c
+455,3,6,EQUIPAMIENTO ENTREGADO A LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=455&o=c
+468,3,6,OPERATIVOS DE CONTROL DE INOCUIDAD ALIMENTARIA Y EXPENDIO DE BEBIDAS ALCOHÓLICAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=468&o=c
+488,3,6,OPERATIVOS DE CONTROL DE CONTAMINACIÓN ACÚSTICA SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=488&o=c
+490,3,6,"LICENCIAS AMBIENTALES OTORGADAS A UNIDADES INDUSTRIALES, SEGÚN CATEGORÍA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=490&o=c
+510,3,6,"RECOLECCIÓN Y TRANSPORTE DE RESIDUOS PATÓGENOS (1), A LOS  RELLENOS SANITARIOS ""NUEVO JARDÍN DE ALPACOMA""  Y  ""SAK´A  CHURU""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=510&o=c
+516,3,6,CONTROL A EMPRESAS DE DISTRIBUCIÓN DEL ALIMENTO COMPLEMENTARIO ESCOLAR A LAS UNIDADES EDUCATIVAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=516&o=c
+530,3,6,PROCESOS SUMARIOS POR RESPONSABILIDAD ADMINISTRATIVA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=530&o=c
+539,3,6,COBRO POR SALIDA DE BUSES DE LA TERMINAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=539&o=c
+562,3,6,ASFALTOS Y BACHEOS EJECUTADOS POR MACRODISTRITO,A,true,143,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=562&o=c
+578,3,6,CANTIDAD DE TALLERES CON DIRIGENTES DISTRITALES Y JUNTAS VECINALES SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=578&o=c
+611,3,6,"ATENCIÓN DE BIENESTAR ANIMAL EN ENTREGAS DE ADOPCIÓN, EMERGENCIAS DE RESCATE DE CANES Y REGISTRO DE CARNETIZACIÓN DE MASCOTA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=611&o=c
+16,3,7,"PROCESAMIENTO DE DENUNCIAS, QUEJAS Y/O RECLAMOS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=16&o=c
+22,3,7,TRANSMISIONES INSTITUCIONALES REALIZADAS MEDIANTE REDES SOCIALES POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=22&o=c
+64,3,7,SALARIOS POR NIVEL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=64&o=c
+111,3,7,"CANTIDAD Y PORCENTAJE DE NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES DEL MUNICIPIO DE LA PAZ ATENDIDOS POR MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=111&o=c
+133,3,7,CANTIDAD DE PERSONAS ALBERGADAS SEGÚN GÉNERO POR REFUGIO TRANSITORIO DE INVIERNO Y NAVIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=133&o=c
+152,3,7,CAMPEONATOS Y ACTIVIDADES DEPORTIVAS AUSPICIADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=152&o=c
+168,3,7,PACIENTES TRASLADADOS POR LA RED SEMA 165 A DIFERENTES CENTROS HOSPITALARIOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=168&o=c
+189,3,7,"GASTOS DE ADMINISTRACIÓN E INVERSIÓN EJECUTADOS LA AGENCIA POR EL BIEN COMÚN, SEGÚN FUENTE DE FINANCIAMIENTO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=189&o=c
+205,3,7,INTERVENCIONES BACHEO Y RECAPEO REALIZADOS POR LA UNIDAD DE MANTENIMIENTO VIAL SEGÚN MACRODISTRITO,A,true,142,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=205&o=c
+276,3,7,INVERSIÓN PROGRAMADA Y EJECUTADA EN SANEAMIENTO BÁSICO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=276&o=c
+281,3,7,CANTIDAD PROMEDIO DE ESTUDIANTES QUE RECIBIERON DESAYUNO ESCOLAR AL DÍA SEGÚN MACRODISTRITO Y TURNO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=281&o=c
+293,3,7,INVERSIÓN PROGRAMADA Y EJECUTADA EN ALUMBRADO PÚBLICO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=293&o=c
+352,3,7,PLANIMETRÍAS CON AJUSTE CARTOGRÁFICO VALIDADO SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=352&o=c
+372,3,7,LICENCIAS DE FUNCIONAMIENTO EMITIDAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=372&o=c
+384,3,7,GREMIALES EN VÍA PÚBLICA POR UBICACIÓN DEL PUESTO SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=384&o=c
+414,3,7,PERSONAS QUE VISITARON EL ESPACIO INTERACTIVO Y LOS MUSEOS MUNICIPALES (1),A,true,159,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=414&o=c
+440,3,7,CONSTRUCCIÓN Y REFACCIÓN DE MUROS DE CONTENCIÓN SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=440&o=c
+456,3,7,PERSONAL QUE TRABAJA EN ESTACIONES INTEGRALES Y MÓDULOS POLICIALES SEGÚN MACRODISTRITO Y DISTRITO,A,true,151,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=456&o=c
+469,3,7,DECOMISOS SEGÚN TIPO DE ARTÍCULO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=469&o=c
+499,3,7,EMPADRONAMIENTO DE NUEVOS CONTRIBUYENTES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=499&o=c
+504,3,7,CAMPAÑAS DE INFORMACIÓN Y CONCIENTIZACIÓN EN GESTIÓN DE RESIDUOS SÓLIDOS,A,true,145,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=504&o=c
+511,3,7,"RECOLECCIÓN Y TRANSPORTE DE RESIDUOS DE PODA (1), A LOS RELLENOS SANITARIOS DE MALLASA, NUEVO JARDIN ALPACOMA Y SAK´A CHURU",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=511&o=c
+540,3,7,COBRO POR INGRESO DE VEHÍCULOS A LA TERMINAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=540&o=c
+579,3,7,CANTIDAD DE HORAS DESTINADAS A REUNIONES PARTICIPATIVAS (1) SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=579&o=c
+585,3,7,PERSONAL DOCENTE EN EDUCACIÓN REGULAR SEGÚN NIVEL Y CATEGORÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=585&o=c
+17,3,8,TRÁMITES ATENDIDOS Y CONTRATOS REQUERIDOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=17&o=c
+23,3,8,RADIO MUNICIPAL LA PAZ - PROGRAMAS RADIALES DIFUNDIDOS POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=23&o=c
+54,3,8,DISPOSICIÓN Y DESECHOS REALIZADOS SEGÚN TIPO DE ARTÍCULO DECOMISADO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=54&o=c
+65,3,8,PERSONAL DE PLANTA Y CONTRATO AFILIADOS A LAS ADMINISTRADORAS DE FONDO DE PENSIONES SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=65&o=c
+104,3,8,JÓVENES QUE PARTICIPARON EN LOS CENTROS DE INFORMACIÓN PARA JÓVENES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=104&o=c
+112,3,8,"PRINCIPALES SERVICIOS DEL ""CENTRO DE ESCUCHA Y ATENCIÓN A NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES"" DEL MUNICIPIO DE LA PAZ",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=112&o=c
+134,3,8,POBLACIÓN DE INGRESO DEL ALBERGUE DEL BICENTENARIO BOLIVIA SOLIDARIA POR GRUPO ETARIO MENSUAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=134&o=c
+153,3,8,ENTREGA DE MATERIAL DEPORTIVO SEGÚN CAMPEONATO DE LA ASOCIACIÓN DE LIGAS DEPORTIVAS ADELPAZ,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=153&o=c
+169,3,8,ATENCIÓN DE LA RED SEMA 165 SEGÚN TIPO DE SEGURO DEL PACIENTE,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=169&o=c
+214,3,8,CERTIFICACIONES JURISDICCIONALES EMITIDAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=214&o=c
+282,3,8,UNIDADES EDUCATIVAS QUE RECIBIERON EL DESAYUNO ESCOLAR SEGÚN MACRODISTRITO Y TURNO,A,true,152,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=282&o=c
+373,3,8,LICENCIAS DE FUNCIONAMIENTO EMITIDAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=373&o=c
+385,3,8,GREMIALES EN VÍA PÚBLICA SEGÚN TIPO DE PUESTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=385&o=c
+415,3,8,PARTICIPANTES EN ACTIVIDADES Y PROGRAMAS ESPECIALES EN MUSEOS,A,true,170,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=415&o=c
+441,3,8,ESTABILIZACIÓN DE DESLIZAMIENTOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=441&o=c
+457,3,8,CONDICIÓN DE LAS INFRAESTRUCTURAS POLICIALES SEGÚN MACRODISTRITO,A,true,150,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=457&o=c
+500,3,8,UNIVERSO TRIBUTARIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=500&o=c
+512,3,8,"RESIDUOS SÓLIDOS TRANSPORTADOS A LOS  RELLENOS SANITARIOS ""NUEVO JARDÍN DE ALPACOMA""  y  SAK´A  CHURU",A,true,160,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=512&o=c
+541,3,8,INGRESOS PERCIBIDOS POR USO DE MINGITORIOS DE LA TERMINAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=541&o=c
+563,3,8,RECAPEOS EJECUTADOS POR MACRODISTRITO,A,true,141,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=563&o=c
+11,3,9,"PROCESOS DE EXPROPIACIÓN CULMINADOS CON RESOLUCIÓN MUNICIPAL SEGÚN MACRODISTRITO, PROGRAMA Y DIRECCIÓN",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=11&o=c
+24,3,9,PUBLICACIÓN DE POST EN REDES SOCIALES POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=24&o=c
+66,3,9,PERSONAL DE PLANTA Y CONTRATO QUE RECIBE SUBSIDIOS PRENATAL Y LACTANCIA SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=66&o=c
+93,3,9,POBLACIÓN QUE INGRESÓ AL ALBERGUE INTEGRAL PARA MUJERES VÍCTIMAS DE VIOLENCIA Y SUS DEPENDIENTES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=93&o=c
+94,3,9,"PRINCIPALES ACTIVIDADES REALIZADAS POR NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES DEL MUNICIPIO DE LA PAZ",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=94&o=c
+105,3,9,JÓVENES QUE PARTICIPARON EN PROCESOS DE SENSIBILIZACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=105&o=c
+142,3,9,INSPECCIONES PARA OTORGACIÓN DE LICENCIA DE FUNCIONAMIENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=142&o=c
+154,3,9,"ASOCIACIONES DEPORTIVAS BENEFICIADAS CON MEDALLAS, TROFEOS, MATERIAL DEPORTIVO Y PRENDAS DEPORTIVAS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=154&o=c
+170,3,9,AMBULANCIAS DEL SEMA 165,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=170&o=c
+353,3,9,APROBACIÓN DE PERMISOS DE CONSTRUCCIÓN SEGÚN MACRODISTRITO,A,true,123,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=353&o=c
+386,3,9,OPERATIVOS (1) REALIZADOS POR LA UNIDAD DE COMERCIO EN VÍAS PÚBLICAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=386&o=c
+405,3,9,ACTIVIDADES DE SENSIBILIZACIÓN DE CONVIVENCIA INTERCULTURAL Y PROCESOS FORMATIVOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=405&o=c
+442,3,9,CAMELLONADOS (1) CONFORMADOS (2) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=442&o=c
+458,3,9,ESTADO DE LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES SEGÚN MACRODISTRITO,A,true,146,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=458&o=c
+470,3,9,APOYO DE LA GUARDIA MUNICIPAL EN LOS CASOS ATENDIDOS POR LA POLICÍA BOLIVIANA U OTRAS ORGANIZACIONES CIVILES O PÚBLICAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=470&o=c
+501,3,9,PROMEDIO DE LA CARGA TRIBUTARIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=501&o=c
+513,3,9,RESIDUOS TRANSPORTADOS AL RELLENO SANITARIO POR PARTICULARES SEGÚN MES,A,true,166,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=513&o=c
+517,3,9,IMPORTE CORRESPONDIENTE A PENALIDADES EJECUTADAS POR EMPRESA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=517&o=c
+542,3,9,RECAUDACIÓN TOTAL DE LA TERMINAL DE BUSES SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=542&o=c
+554,3,9,SUPERFICIE DE ÁREAS VERDES CONSTRUIDAS Y MANTENIDAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=554&o=c
+564,3,9,MEZCLA ASFÁLTICA PRODUCIDA POR EMAVIAS POR TIPOLOGÍA SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=564&o=c
+12,3,10,"TRÁMITES CONCLUIDOS RELACIONADOS A ADJUDICACIONES, REVERSIONES, DESGRAVÁMENES Y OTROS",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=12&o=c
+25,3,10,CANTIDAD DE VISITAS AL PORTAL AGENCIA MUNICIPAL DE NOTICIAS (AMUN) POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=25&o=c
+67,3,10,"ESTUDIANTES UNIVERSITARIOS QUE DESARROLLARON TRABAJO DIRIGIDO, PASANTÍAS E INTERNADO ROTATORIO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=67&o=c
+95,3,10,"NIÑOS Y NIÑAS PARTICIPANTES DEL PROGRAMA ""ATENCIÓN Y PROTECCIÓN PARA LOS NIÑOS Y NIÑAS TRABAJADORES"" POR MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=95&o=c
+106,3,10,JÓVENES QUE PARTICIPARON EN ACTIVIDADES MASIVAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=106&o=c
+135,3,10,"CANTIDAD DE FAMILIAS Y PERSONAS QUE HABITAN EN ALBERGUES MUNICIPALES DE EMERGENCIA, POR MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=135&o=c
+155,3,10,"ACTIVIDADES DESARROLLADAS Y POBLACIÓN BENEFICIADA  SEGÚN ACTIVIDAD, DENTRO EL PROGRAMA ACTIVIDAD FÍSICA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=155&o=c
+171,3,10,"SOLICITUD DE ATENCIÓN Y TRASLADO SEMA 165, SEGÚN ORIGEN DE LLAMADA, GESTIONES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=171&o=c
+283,3,10,UNIDADES EDUCATIVAS QUE RECIBIERON EL DESAYUNO ESCOLAR SEGÚN MACRODISTRITO Y NIVEL ESCOLAR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=283&o=c
+354,3,10,APROBACIÓN DE PLANOS AS BUILT SEGÚN MACRODISTRITO,A,true,161,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=354&o=c
+387,3,10,ASOCIACIONES DE COMERCIANTES EN VÍA PÚBLICA REGISTRADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=387&o=c
+403,3,10,PROYECTOS GESTIONADOS EN DISPOSICIÓN TEMPORAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=403&o=c
+416,3,10,RECAUDACIONES SEGÚN MUSEO MUNICIPAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=416&o=c
+443,3,10,CANALES MENORES CONSTRUIDOS Y REPARADOS (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=443&o=c
+459,3,10,SERVICIOS BÁSICOS DISPONIBLES EN LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES POR TIPO DE SERVICIO SEGÚN MACRODISTRITO,A,true,129,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=459&o=c
+471,3,10,TAREAS EN EL MARCO DE LA COMPETENCIAS MUNICIPALES REALIZADAS POR LA GUARDIA MUNICIPAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=471&o=c
+487,3,10,RESIDUOS RECICLABLES RECUPERADOS DE UNIDADES EDUCATIVAS DEL CONSUMO DE ALIMENTO COMPLEMENTARIO ESCOLAR PARA RECICLAJE,A,true,149,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=487&o=c
+543,3,10,INVERSIÓN PROGRAMADA Y EJECUTADA EN LA TERMINAL DE BUSES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=543&o=c
+555,3,10,PRODUCCIÓN DE PLANTINES SEGÚN TIPOLOGÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=555&o=c
+565,3,10,VOLUMEN DE CEMENTO ASFÁLTICO ADQUIRIDO POR EMAVIAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=565&o=c
+13,3,11,MINUTAS ELABORADAS SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=13&o=c
+26,3,11,REPORTE DE COBERTURA DE MEDIOS DE COMUNICACIÓN AL GAMLP POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=26&o=c
+68,3,11,BENEFICIOS SOCIALES PAGADOS A TRABAJADORES MUNICIPALES AMPARADOS BAJO LA LEY GENERAL DEL TRABAJO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=68&o=c
+84,3,11,"SEGUIMIENTO AL ESTADO NUTRICIONAL DE NIÑOS, NIÑAS Y ADOLESCENTES QUE ACTUALMENTE TIENEN SU CARNET DE SALUD",A,true,172,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=84&o=c
+113,3,11,ATENCIÓN DE LOS NIÑOS Y NIÑAS EN LOS CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=113&o=c
+136,3,11,"CANTIDAD DE FAMILIAS Y PERSONAS AFECTADAS Y/O DAMNIFICADAS, EN EVENTOS ADVERSOS EN EL MUNICIPIO DE LA PAZ",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=136&o=c
+156,3,11,ENTREVISTAS REALIZADAS Y DEPORTISTAS BECADOS DENTRO EL PROGRAMA CENTRO DE ALTO RENDIMIENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=156&o=c
+172,3,11,TIEMPO DE ACTIVACIÓN PARA LA ATENCIÓN DE CASOS SOLICITADOS (1) SEMA 165,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=172&o=c
+345,3,11,INVERSIÓN PROGRAMADA Y EJECUTADA EN PARTICIPACIÓN CIUDADANA (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=345&o=c
+355,3,11,PLANIMETRÍAS APROBADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=355&o=c
+371,3,11,CANTIDAD DE EFECTIVOS DE LA INTENDENCIA MUNICIPAL POR SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=371&o=c
+396,3,11,"RESULTADOS PLATAFORMA DE ACELERACIÓN DE EMPRESAS - CENTRO DE PROMOCIÓN ECONÓMICA ""PEDRO DOMINGO MURILLO""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=396&o=c
+417,3,11,EXPOSICIONES Y VISITANTES SEGÚN SALA CULTURAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=417&o=c
+444,3,11,DRENAJES (1) CONSTRUIDOS Y REPARADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=444&o=c
+460,3,11,ASIGNACIÓN DE VALES DE GASOLINA ESPECIAL PARA UNIDADES DE LA POLICÍA BOLIVIANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=460&o=c
+472,3,11,TAREAS DE CONTROL DEL COMERCIO EN VIA PÚBLICA DE PARTE DE LA GUARDIA MUNICIPAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=472&o=c
+544,3,11,COBRO POR USO DE PARQUEO DE LA TERMINAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=544&o=c
+556,3,11,PRODUCCIÓN DE PLANTINES EN VIVERO PARA LA FORESTACIÓN DEL EX-RELLENO SANITARIO DE MALLASA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=556&o=c
+566,3,11,EMPLEOS DIRECTOS GENERADOS POR EMAVIAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=566&o=c
+625,3,11,"RECOLECCIÓN Y TRANSPORTE DE RESIDUOS SOLIDOS DIFERENCIADOS, SEGÚN MES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=625&o=c
+52,3,12,ESTADO DE LOS TRÁMITES MUNICIPALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=52&o=c
+85,3,12,HUERTOS ORGÁNICOS ESCOLARES IMPLEMENTADAS POR UNIDAD EDUCATIVA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=85&o=c
+114,3,12,SEGUIMIENTO Y MONITOREO NUTRICIONAL ANUAL EN LOS CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=114&o=c
+157,3,12,"CANTIDAD DE ESPACIOS HABILITADOS Y POBLACIÓN BENEFICIADA DENTRO EL PROGRAMA LA PAZ ACTIVA - VÍA ACTIVA,",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=157&o=c
+173,3,12,TIEMPO DE CONTACTO O LLEGADA AL LUGAR DE LA SOLICITUD (1) SEMA 165,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=173&o=c
+356,3,12,REMODELACIONES APROBADAS SEGÚN MACRODISTRITO,A,true,155,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=356&o=c
+388,3,12,INVERSIÓN PROGRAMADA Y EJECUTADA EN REORDENAMIENTO DEL COMERCIO EN VÍAS PÚBLICAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=388&o=c
+397,3,12,RESULTADOS PLATAFORMA DE ACELERACIÓN DE EMPRESAS - FERIA GASTRONOMICA SABOREA Y VIVE LA PAZ,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=397&o=c
+406,3,12,ACTIVIDADES DE EXPOSICIÓN DE GIGANTOGRAFÍAS EN LA GALERÍA ARTE AL AIRE LIBRE DE BAJO SEGUENCOMA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=406&o=c
+445,3,12,ESTABILIZACIÓN DE TALUDES (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=445&o=c
+461,3,12,ASIGNACIÓN DE VALES DE DIÉSEL OÍL PARA UNIDADES DE LA POLICÍA BOLIVIANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=461&o=c
+473,3,12,INTERVENCIONES Y TAREAS DE APOYO A INSPECCIONES EN LOS OPERATIVOS DE CONTROL A ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHÓLICAS Y ALIMENTOS POR PARTE DE LA GUARDIA MUNICIPAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=473&o=c
+496,3,12,ÁRBOLES PLANTADOS POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=496&o=c
+526,3,12,PROGRAMAS Y PARTICIPANTES DE FORMACIÓN POSTGRADUAL ESPECIALIZADA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=526&o=c
+545,3,12,LISTADO DE LÍNEAS DE TRANSPORTE QUE UTILIZAN LA TERMINAL DE BUSES MINASA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=545&o=c
+567,3,12,MAQUINARIA UTILIZADA POR EMAVIAS SEGÚN TIPOLOGÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=567&o=c
+618,3,12,JÓVENES QUE PARTICIPARON EN EVENTOS COLECTIVOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=618&o=c
+626,3,12,RESIDUOS INORGÁNICOS INGRESADO EN LA PLANTA DE CLASIFICACIÓN SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=626&o=c
+4,3,13,INFORMES DE AUDITORÍA INTERNA SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=4&o=c
+69,3,13,CONVENIOS CON UNIVERSIDADES E INSTITUTOS DE CAPACITACIÓN PARA PRÁCTICAS PRE - PROFESIONALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=69&o=c
+86,3,13,"FAMILIAS BENEFICIADAS POR EL PROYECTO ""HUERTOS ORGÁNICOS FAMILIARES"" SEGÚN TIPO DE PRODUCCIÓN Y COMUNIDAD",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=86&o=c
+115,3,13,NIÑOS Y NIÑAS ATENDIDOS EN LOS CENTROS DE DÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=115&o=c
+158,3,13,INVERSIÓN PROGRAMADA Y EJECUTADA EN INFRAESTRUCTURA Y PROMOCIÓN DE LA ACTIVIDAD DEPORTIVA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=158&o=c
+174,3,13,INVERSIÓN PROGRAMADA Y EJECUTADA POR EL SEMA 165 (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=174&o=c
+301,3,13,INVERSIÓN PROGRAMADA Y EJECUTADA EN ASFALTOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=301&o=c
+357,3,13,PLANOS DE DIVISIÓN Y PARTICIÓN APROBADOS SEGÚN MACRODISTRITO,A,true,124,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=357&o=c
+398,3,13,PLATAFORMA DE ACELERACIÓN DE EMPRESAS - ENCUENTRO EMPRESARIAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=398&o=c
+418,3,13,PERSONAS QUE ASISTIERON A LAS BIBLIOTECAS MUNICIPALES,A,true,175,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=418&o=c
+446,3,13,PLATAFORMAS CONSTRUIDAS Y REPARADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=446&o=c
+462,3,13,PARQUE AUTOMOTOR DOTADO POR EL GAMLP A LA POLICÍA BOLIVIANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=462&o=c
+497,3,13,INVERSIÓN EJECUTADA EN EL PROGRAMA DE REFORESTACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=497&o=c
+546,3,13,"COBRO POR SALIDA DE BUSES DE LA TERMINAL MINASA, SEGÚN MES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=546&o=c
+627,3,13,RESIDUOS INORGÁNICOS RECUPERADOS (1) EN LA PLANTA DE CLASIFICACIÓN SEGÚN  MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=627&o=c
+5,3,14,AUDITORÍAS Y OTRAS REALIZADAS SEGÚN ESTADO DE SITUACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=5&o=c
+70,3,14,ACCIDENTES DE TRABAJO REGISTRADOS POR GESTIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=70&o=c
+116,3,14,EQUIPO DE APOYO CENTROS DE DÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=116&o=c
+175,3,14,VACUNACIÓN TERCERA DOSIS PENTAVALENTE (1) SEGÚN REDES MUNICIPALES DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=175&o=c
+277,3,14,INVERSIÓN PROGRAMADA Y EJECUTADA EN ÁREAS VERDES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=277&o=c
+284,3,14,"PERCEPCIÓN SOBRE LA UTILIDAD DEL DESAYUNO ESCOLAR PARA LA NUTRICIÓN, SEGÚN MACRODISTRITO",A,true,131,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=284&o=c
+286,3,14,INVERSIÓN PROGRAMADA Y EJECUTADA EN SEGURIDAD CIUDADANA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=286&o=c
+358,3,14,REGULARIZACIÓN DE TRAZOS VIALES APROBADOS SEGÚN MACRODISTRITO,A,true,125,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=358&o=c
+399,3,14,RESULTADOS Y EJECUCIÓN PRESUPUESTARIA DE LA AGENCIA DE DESARROLLO ECONÓMICO LOCAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=399&o=c
+419,3,14,PERSONAS QUE CONSULTARON BIBLIOGRAFÍA EN LAS BIBLIOTECAS MUNICIPALES,A,true,148,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=419&o=c
+447,3,14,ESCOLLERAS (1) CONFORMADAS (2) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=447&o=c
+547,3,14,COBRO POR INGRESO DE VEHÍCULOS A LA TERMINAL MINASA SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=547&o=c
+568,3,14,VÍAS EMPEDRADAS (1) SEGÚN MACRODISTRITO,A,true,154,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=568&o=c
+71,3,15,ACCIDENTES DE TRABAJO SEGÚN UNIDADES DE MAYOR RIESGO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=71&o=c
+96,3,15,PERSONAS BENEFICIADAS DE LOS CENTROS DE INFORMACIÓN PARA JÓVENES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=96&o=c
+176,3,15,NIÑOS CONTROLADOS EN CRECIMIENTO Y DESARROLLO (1) SEGÚN REDES MUNICIPALES DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=176&o=c
+287,3,15,"PERSONAS MAYORES DE 18 AÑOS QUE SUFRIERON ALGÚN TIPO DE VIOLENCIA FÍSICA, PSICOLÓGICA O ECONÓMICA EN LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=287&o=c
+337,3,15,BASE EMPRESARIAL VIGENTE SEGÚN TIPO SOCIETARIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=337&o=c
+359,3,15,"SOLICITUDES DE AUTORIZACIÓN DE UBICACIÓN, EMPLAZAMIENTO Y MANTENIMIENTO DE SOPORTES DE ANTENAS DE TELECOMUNICACIONES SEGÚN EMPRESA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=359&o=c
+429,3,15,"PERSONAS QUE ASISTIERON A LAS FERIAS DOMINICALES, PASEO EL PRADO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=429&o=c
+448,3,15,MEDIDAS DE PREVENCIÓN SEGÚN CUENCA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=448&o=c
+518,3,15,CANTIDAD DE SUPERVISIONES AL PROCESO DE DISTRIBUCIÓN DEL ALIMENTO COMPLEMENTARIO ESCOLAR EN EL ÁREA RURAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=518&o=c
+548,3,15,"INGRESOS PERCIBIDOS POR USO DE MINGITORIOS DE LA TERMINAL MINASA, SEGÚN MES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=548&o=c
+569,3,15,VÍAS EMPEDRADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=569&o=c
+72,3,16,TASA DE ACCIDENTES DE FUNCIONARIOS MUNICIPALES POR TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=72&o=c
+97,3,16,"JÓVENES PROFESIONALES BENEFICIADOS (1) POR EL PROGRAMA ""MI PRIMER EMPLEO"" SEGÚN SEXO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=97&o=c
+177,3,16,CONSULTAS EXTERNAS NUEVAS SEGÚN REDES MUNICIPALES DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=177&o=c
+288,3,16,PERSONAS MAYORES DE 18 AÑOS QUE SUFRIERON ALGÚN TIPO DE ACOSO EN LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=288&o=c
+302,3,16,INVERSIÓN PROGRAMADA Y EJECUTADA EN EMPEDRADOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=302&o=c
+338,3,16,BASE EMPRESARIAL VIGENTE SEGÚN ACTIVIDAD ECONÓMICA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=338&o=c
+360,3,16,INVERSIÓN PROGRAMADA Y EJECUTADA EN GESTIÓN TERRITORIAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=360&o=c
+430,3,16,FRATERNIDADES PARTICIPANTES EN LAS PRINCIPALES ENTRADAS FOLKLÓRICAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=430&o=c
+519,3,16,IMPORTE DE PRELIQUIDACIONES DE PAGOS EFECTUADOS A EMPRESAS PROVEEDORAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=519&o=c
+549,3,16,RECAUDACIÓN TOTAL DE LA TERMINAL DE BUSES MINASA SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=549&o=c
+73,3,17,INSPECCIONES Y EVALUACIONES TÉCNICAS EN SEGURIDAD Y SALUD OCUPACIONAL A DIFERENTES ÁREAS ORGANIZACIONALES DEL GAMLP,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=73&o=c
+87,3,17,INVERSIÓN EJECUTADA Y PROGRAMADA EN DESAYUNO ESCOLAR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=87&o=c
+98,3,17,"JÓVENES PROFESIONALES BENEFICIADOS POR EL PROGRAMA ""MI PRIMER EMPLEO"" SEGÚN ÁREA FUNCIONAL DE DESTINO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=98&o=c
+178,3,17,CONSULTAS EXTERNAS REPETIDAS (1) SEGÚN REDES MUNICIPALES DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=178&o=c
+278,3,17,INVERSIÓN EJECUTADA EN PREVENCIÓN DE RIESGOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=278&o=c
+289,3,17,PERSONAS MAYORES DE 18 AÑOS QUE SE SIENTEN SEGUROS CAMINANDO SOLO(A) POR SU VECINDARIO DE NOCHE POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=289&o=c
+339,3,17,BASE EMPRESARIAL VIGENTE POR GESTIÓN SEGÚN DEPARTAMENTO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=339&o=c
+431,3,17,ESPECTADORES SEGÚN PRINCIPALES ENTRADAS O EXPRESIONES FOLKLÓRICAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=431&o=c
+550,3,17,INVERSIÓN PROGRAMADA Y EJECUTADA EN LA TERMINAL DE BUSES MINASA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=550&o=c
+570,3,17,GRADERÍAS CONSTRUIDAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=570&o=c
+620,3,17,"INSTRUMENTOS DE ADMINISTRACION TERRITORIAL SEGÚN TIPOLOGIA (PLANIMETRIAS, PLANES DE INTERVENCION VIAL, PLANO DE DIVISION Y PARTICIÓN, etc)",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=620&o=c
+55,3,18,ACTIVOS FIJOS SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=55&o=c
+99,3,18,"JÓVENES PROFESIONALES BENEFICIADOS POR EL PROGRAMA ""MI PRIMER EMPLEO"" (1) SEGÚN UNIVERSIDAD",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=99&o=c
+179,3,18,MUJERES QUE SE REALIZARON EL CUARTO CONTROL PRENATAL  SEGÚN REDES MUNICIPALES DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=179&o=c
+285,3,18,PREVALENCIA DE INSEGURIDAD ALIMENTARIA EN LOS HOGARES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=285&o=c
+290,3,18,"PERSONAS MAYORES DE 18 AÑOS QUE FUERON O SE SINTIERON DISCRIMINADOS, DURANTE LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=290&o=c
+340,3,18,CANTIDAD DE EMPRESAS VIGENTES SEGÚN TIPO SOCIETARIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=340&o=c
+432,3,18,DECLARATORIAS DE PATRIMONIO INMATERIAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=432&o=c
+551,3,18,"RECAUDACIÓN POR AUTORIZACIONES DE CASETAS, DEPÓSITOS, KIOSCOS Y ESPACIOS EN LA TERMINAL DE BUSES MINASA SEGÚN MES",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=551&o=c
+571,3,18,GRADERÍAS CONSTRUIDAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=571&o=c
+621,3,18,INSTRUMENTOS DE ADMINISTRACIÓN TERRITORIAL APROBADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=621&o=c
+29,3,19,"INHUMACIONES, EXHUMACIONES Y CREMACIONES REALIZADAS EN EL CEMENTERIO GENERAL",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=29&o=c
+56,3,19,INSCRIPCIÓN EN DERECHOS REALES DE NUEVOS PREDIOS MUNICIPALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=56&o=c
+100,3,19,"INVERSIÓN PROGRAMADA Y EJECUTADA EN EL PROGRAMA ""MI PRIMER EMPLEO""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=100&o=c
+180,3,19,ATENCIÓN DE PARTO EN SERVICIO (1) SEGÚN REDES MUNICIPALES DE SALUD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=180&o=c
+291,3,19,PERSONAS QUE CONSUMIERON BEBIDAS ALCOHÓLICAS LA ÚLTIMA SEMANA SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=291&o=c
+303,3,19,INVERSIÓN PROGRAMADA Y EJECUTADA EN GRADERÍAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=303&o=c
+341,3,19,CANTIDAD DE EMPRESAS INSCRITAS SEGÚN TIPO SOCIETARIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=341&o=c
+424,3,19,INMUEBLES PATRIMONIALES PRESERVADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=424&o=c
+30,3,20,CERTIFICADOS DE ÓBITO EMITIDOS EN EL CEMENTERIO GENERAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=30&o=c
+57,3,20,CANTIDAD Y VALOR DE LOS BIENES PATRIMONIALES EN TERRENOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=57&o=c
+101,3,20,PERSONAS EN SITUACIÓN DE CALLE ATENDIDAS  SEGÚN PROCEDENCIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=101&o=c
+292,3,20,PERSONAS QUE HAN FUMADO CIGARRILLOS DURANTE LOS ÚLTIMOS 12 MESES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=292&o=c
+329,3,20,NIÑOS VACUNADOS (1) CON TRIPLE SPR DENTRO Y FUERA DEL SERVICIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=329&o=c
+342,3,20,CANTIDAD DE EMPRESAS CANCELADAS SEGÚN TIPO SOCIETARIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=342&o=c
+425,3,20,POBLACIÓN ESCOLAR SENSIBILIZADA SOBRE LA TEMÁTICA DE PATRIMONIO CULTURAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=425&o=c
+572,3,20,CORDONES DE ACERA CONSTRUIDOS SEGÚN GESTIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=572&o=c
+31,3,21,MAUSOLEOS REFACCIONADOS EN EL CEMENTERIO GENERAL (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=31&o=c
+58,3,21,CANTIDAD Y VALOR DE LOS BIENES PATRIMONIALES EN EDIFICACIONES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=58&o=c
+117,3,21,ACTIVIDADES ORGANIZADAS PARA LAS PERSONAS ADULTAS MAYORES SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=117&o=c
+330,3,21,"INTERNACIONES HOSPITALARIAS SEGÚN INGRESOS, EGRESOS, FALLECIDOS Y DÍAS CAMA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=330&o=c
+407,3,21,PROMOCIÓN Y DIFUSIÓN DE ACTIVIDADES ARTÍSTICO CULTURALES A TRAVÉS DE HERRAMIENTAS COMUNICACIONALES MASIVAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=407&o=c
+573,3,21,VÍAS MEJORADAS (1) SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=573&o=c
+32,3,22,RECAUDACIONES DEL CEMENTERIO GENERAL SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=32&o=c
+59,3,22,BIENES INMUEBLES MUNICIPALES SEGÚN TIPO Y MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=59&o=c
+118,3,22,CANTIDAD DE PERSONAS ADULTAS MAYORES QUE CUENTAN CON LA TARJETA DEL ADULTO MAYOR,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=118&o=c
+304,3,22,INVERSIÓN PROGRAMADA Y EJECUTADA EN MEJORAMIENTO VIAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=304&o=c
+433,3,22,"ACTIVIDADES REALIZADAS A INICIATIVA DE ACTORES, GESTORES CULTURALES Y SOCIEDAD EN GENERAL",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=433&o=c
+592,3,22,CASOS CONFIRMADOS DE COVID-19 POR MES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=592&o=c
+33,3,23,GASTOS DE MANTENIMIENTO DEL CEMENTERIO SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=33&o=c
+102,3,23,ACTIVIDADES DE LAS CASAS COMUNALES DEL ADULTO MAYOR POR TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=102&o=c
+206,3,23,SEÑALIZACIÓN DE VÍAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=206&o=c
+426,3,23,RESULTADOS DE SEGUIMIENTO ACADÉMICO DE LA ESCUELA TALLER LA PAZ,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=426&o=c
+580,3,23,PROCESOS DE FISCALIZACIÓN TERRITORIAL INICIADOS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=580&o=c
+593,3,23,CASOS CONFIRMADOS DE COVID-19 POR MES SEGÚN SEXO Y EDAD AGRUPADA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=593&o=c
+34,3,24,INVERSIÓN PROGRAMADA Y EJECUTADA EN EL CEMENTERIO GENERAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=34&o=c
+119,3,24,PROYECTO DE DESARROLLO DE GESTORES SOCIALES DENOMINADO UNIVERSIDAD MUNICIPAL DEL ADULTO MAYOR (UMAM),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=119&o=c
+207,3,24,ROMPEMUELLES (MEZCLA ASFÁLTICA Y PINTADO BASE) PARA VÍAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=207&o=c
+210,3,24,FISCALIZACIÓN DE CARPETAS DE OBRAS SEGÚN ESTADO Y UNIDAD EJECUTORA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=210&o=c
+321,3,24,INVERSIÓN PROGRAMADA Y EJECUTADA EN PROMOCIÓN DE LA CULTURA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=321&o=c
+594,3,24,INTERNACIONES DE CASOS COVID-19 EN HOSPITALES DE SEGUNDO NIVEL POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=594&o=c
+35,3,25,VISITANTES AL ZOOLÓGICO POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=35&o=c
+120,3,25,"ACTIVIDADES DE TERAPIAS (1) DE AUTOAYUDA ""PARA VIVIR MEJOR""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=120&o=c
+211,3,25,"FISCALIZACIÓN DE CARPETAS DE OBRAS (PAGOS) POR ESTADO, SEGÚN UNIDAD EJECUTORA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=211&o=c
+475,3,25,NUEVAS INTERSECCIONES SEMAFORIZADAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=475&o=c
+595,3,25,TASA DE LETALIDAD DE COVID-19 POR MES SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=595&o=c
+36,3,26,ANIMALES DEL ZOOLÓGICO MUNICIPAL POR NÚMERO DE ESPECIES Y ANIMALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=36&o=c
+121,3,26,ACTIVIDADES PARA LA GESTIÓN CON PERSONAS QUE TIENEN DISCAPACIDAD SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=121&o=c
+209,3,26,ESTADO DE SITUACIÓN DE LA ADMINISTRACIÓN DE PRECIOS UNITARIOS POR ACTUALIZACIONES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=209&o=c
+305,3,26,TIPO DE TRANSPORTE QUE UTILIZAN  LAS PERSONAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=305&o=c
+596,3,26,TASA DE CONTAGIO DEL COVID-19 POR CADA 1000 HABITANTES  SEGÚN MES Y  MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=596&o=c
+37,3,27,"REFACCIÓN, AMPLIACIÓN Y EQUIPAMIENTO DE AMBIENTES PARA VISITANTES EN EL ZOOLÓGICO MUNICIPAL",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=37&o=c
+122,3,27,PERSONAS CON DISCAPACIDAD ATENDIDAS POR TIPOLOGÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=122&o=c
+212,3,27,ESTADO DE SITUACIÓN DE AUTORIZACIONES PARA EJECUCION DE OBRAS CIVILES POR EMPRESAS DE SERVICIOS SEGÚN EMPRESA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=212&o=c
+476,3,27,RUTAS DE TRANSPORTE PÚBLICO (1) QUE PASAN POR LOS MACRODISTRITOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=476&o=c
+38,3,28,RECAUDACIONES OBTENIDAS POR EL ZOOLÓGICO MUNICIPAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=38&o=c
+123,3,28,PERSONAS CON DISCAPACIDAD ATENDIDAS POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=123&o=c
+477,3,28,RUTAS DEL SERVICIO PÚBLICO DE TRANSPORTE SEGÚN MODALIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=477&o=c
+581,3,28,INSPECCIONES PARA SEGUIMIENTO DE OBRAS SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=581&o=c
+39,3,29,GASTOS DE MANTENIMIENTO DEL ZOOLÓGICO SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=39&o=c
+74,3,29,CANTIDAD DE EVALUACIONES DE DESEMPEÑO DE PERSONAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=74&o=c
+322,3,29,PERSONAS CON ALGUNA DISCAPACIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=322&o=c
+478,3,29,RUTAS DE TRANSPORTE PÚBLICO POR MODALIDAD SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=478&o=c
+40,3,30,"INVERSIÓN PROGRAMADA Y EJECUTADA EN CONSTRUCCIÓN, REFACCIÓN Y OTROS EN EL ZOOLÓGICO MUNICIPAL",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=40&o=c
+60,3,30,CONSUMO POR SERVICIO DE TELEFONÍA SEGÚN TIPO DE SERVICIO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=60&o=c
+124,3,30,CASOS DE MALTRATO AL ADULTO MAYOR Y PERSONAS CON DISCAPACIDAD POR SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=124&o=c
+479,3,30,TRAMOS DE VÍA CON MAYOR DENSIDAD (1) DE RUTAS DE TRANSPORTE PÚBLICO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=479&o=c
+41,3,31,RECAUDACIONES POR FAENEADO DE GANADO POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=41&o=c
+61,3,31,CONSUMO Y PAGO POR TIPO DE COMBUSTIBLE,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=61&o=c
+125,3,31,"PLATAFORMA DE ATENCIÓN INMEDIATA AL ADULTO MAYOR ""PAIAM""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=125&o=c
+306,3,31,"ESTACIONES DE SERVICIO DE GASOLINA ESPECIAL, GASOLINA PREMIUM, DIÉSEL Y GAS NATURAL VEHICULAR",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=306&o=c
+42,3,32,CANTIDAD DE GANADO FAENEADO EN EL MATADERO MUNICIPAL POR MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=42&o=c
+103,3,32,CASOS ATENDIDOS POR EL PROGRAMA BRAZO SOCIAL SEGÚN TIPO DE AYUDA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=103&o=c
+347,3,32,FOROP PROCESADOS Y APROBADOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=347&o=c
+480,3,32,PROMEDIO DE VEHÍCULOS POR LÍNEA DE TRANSPORTE SEGÚN MODALIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=480&o=c
+75,3,33,"CONTRATOS, ÓRDENES DE COMPRA Y ÓRDENES DE SERVICIO DEL GAMLP POR TIPO DE CONTRATACIÓN",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=75&o=c
+126,3,33,PERSONAS QUE PARTICIPARON EN PROCESOS DE SENSIBILIZACIÓN,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=126&o=c
+208,3,33,SERVICIO PRESTADO Y NÚMERO DE MUESTRAS PROCESADAS POR MACRODISTRITO,A,true,178,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=208&o=c
+531,3,33,HORAS PROGRAMADAS Y EJECUTADAS DE MAQUINARIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=531&o=c
+76,3,34,"CONTRATOS, ÓRDENES DE COMPRA Y ÓRDENES DE SERVICIO  REALIZADOS O EJECUTADOS SEGÚN ÁREA Y TIPO DE CONTRATACIÓN",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=76&o=c
+140,3,34,CONTROL DE ALIMENTOS Y BEBIDAS POR MACRODISTRITO,A,true,153,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=140&o=c
+532,3,34,HORAS DE MAQUINARIA EJECUTADAS SEGÚN ÁREA ORGANIZACIONAL,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=532&o=c
+77,3,35,"CONTRATOS, ÓRDENES DE COMPRA Y ÓRDENES DE SERVICIO DEL GAMLP POR MODALIDAD DE CONTRATACIÓN",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=77&o=c
+520,3,35,INVERSIÓN PROGRAMADA Y EJECUTADA POR EL SIREMU,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=520&o=c
+533,3,35,MAQUINARIA Y EQUIPOS EN FUNCIONAMIENTO SEGÚN TIPO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=533&o=c
+78,3,36,"BOLETAS DE GARANTÍA, GARANTÍAS A PRIMER REQUERIMIENTO Y PÓLIZAS DE SEGURO DE CAUCIÓN SEGÚN DESCRIPCIÓN",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=78&o=c
+298,3,36,"CANTIDAD DE ENERGÍA ELÉCTRICA FACTURADA POR TIPO DE USUARIO, POR LA EMPRESA ""DELAPAZ""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=298&o=c
+534,3,36,MAQUINARIA Y EQUIPOS EN REPARACIÓN SEGÚN MES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=534&o=c
+213,3,37,OBRAS DE CONSTRUCCIÓN SUPERVISADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=213&o=c
+299,3,37,"CANTIDAD DE CONEXIONES DISPONIBLES POR TIPO DE USUARIO, POR LA EMPRESA ""DELAPAZ""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=299&o=c
+307,3,37,INVERSIÓN PROGRAMADA Y EJECUTADA EN ALQUILER DE MAQUINARIA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=307&o=c
+583,3,38,"SATISFACCIÓN GENERAL DE LOS USUARIOS DE ""LA PAZ BUS - PUMAKATARI""",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=583&o=c
+584,3,39,"PASAJEROS TRANSPORTADOS POR ""LA PAZ BUS - PUMAKATARI"" SEGÚN FORMA DE PAGO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=584&o=c
+589,3,40,"CABINAS Y TORRES CONSTRUIDAS PARA EL TRANSPORTE POR CABLE ""MI TELEFÉRICO"" SEGÚN LINEA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=589&o=c
+590,3,41,"PASAJEROS TRANSPORTADOS POR ""MI TELEFÉRICO"" SEGÚN LINEA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=590&o=c
+599,3,51,PUNTOS DE MONITOREO GEODINÁMICO MEDIANTE INCLINÓMETRO ADMINISTRADOS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=599&o=c
+600,3,52,PUNTOS DE MONITOREO GEODINÁMICO GEODÉSICO(1) ADMINISTRADOS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=600&o=c
+601,3,53,ESTACIONES PLUVIOMÉTRICAS ADMINISTRADAS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN CUENCA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=601&o=c
+602,3,54,ESTACIONES HIDROMÉTRICAS ADMINISTRADAS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN CUENCA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=602&o=c
+603,3,55,CÁMARAS DE VIGILANCIA ADMINISTRADAS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN CUENCA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=603&o=c
+604,3,100,CANTIDAD DE LLAMADAS ATENDIDAS POR LA LÍNEA 156 SEGÚN TIPOLOGÍA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=604&o=c
+607,3,101,CANTIDAD DE POLICÍAS DESTINADOS SEGÚN GRADO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=607&o=c
+561,4,1,LISTADO DE PLAZAS Y PARQUES CON ÁREAS VERDES INTERVENIDAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=561&o=c
+427,4,2,LISTADO DE ESPACIOS PÚBLICOS NOMINADOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=427&o=c
+420,4,3,ESPACIOS CULTURALES MUNICIPALES EXISTENTES EN EL MUNICIPIO DE LA PAZ,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=420&o=c
+49,4,4,PRINCIPALES MIRADORES TURÍSTICOS DEL MUNICIPIO,A,true,165,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=49&o=c
+107,4,5,CENTROS DE INFORMACIÓN PARA JÓVENES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=107&o=c
+127,4,6,LISTADO DE CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=127&o=c
+159,4,7,PROGRAMAS Y ACTIVIDADES DEPORTIVAS REALIZADAS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=159&o=c
+160,4,8,LISTADO COMPLETO Y CLASIFICACIÓN POR TIPO DE INFRAESTRUCTURA DEPORTIVA SEGÚN MACRODISTRITO Y DISTRITO (1),A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=160&o=c
+481,4,9,LISTADO DE RUTAS DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO DE PASAJEROS SEGÚN TIPO DE RUTA,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=481&o=c
+552,4,10,LISTADO DE LÍNEAS DE TRANSPORTE QUE UTILIZAN LA TERMINAL DE BUSES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=552&o=c
+482,4,11,LONGITUD DE RECORRIDOS DE RUTAS DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO SEGÚN MODALIDAD,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=482&o=c
+389,4,12,"LISTADO DE MERCADOS POR MACRODISTRITO, UBICACIÓN Y ZONA",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=389&o=c
+91,4,13,LISTADO DE UNIDADES EDUCATIVAS EXISTENTES POR MACRODISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=91&o=c
+181,4,14,LISTADO DE CENTROS DE SALUD Y HOSPITALES POR MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=181&o=c
+182,4,15,REDES DE SALUD POR ESTABLECIMIENTOS HORARIOS DE ATENCIÓN Y ESTADO DE LA INFRAESTRUCTURA Y SERVICIOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=182&o=c
+474,4,16,LISTADO DE LAS ESTACIONES INTEGRALES Y MÓDULOS POLICIALES,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=474&o=c
+408,4,17,"CALENDARIO FESTIVO, FOLKLÓRICO, RITUAL Y CÍVICO DEL MUNICIPIO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=408&o=c
+53,4,18,SISTEMAS INFORMÁTICOS DESARROLLADOS,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=53&o=c
+346,4,19,CARACTERÍSTICAS GENERALES DE LAS CANCHAS SEGÚN DISTRITO Y CAMPO DEPORTIVO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=346&o=c
+598,4,20,LISTADO DE LÍNEAS DE RADIO TAXI,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=598&o=c
+606,4,21,REGISTRO DE UNIONES LIBRES POR AÑO DE REGISTRO SEGÚN SEXO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=606&o=c
+613,4,22,CANTIDAD DE HIDRANTES SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=613&o=c
+614,4,23,LISTADO DE HIDRANTES SEGÚN MACRODISTRITO Y DISTRITO,A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=614&o=c
+608,4,24,"CANTIDAD DE DENUNCIAS DE ROBO, VIOLENCIA, HECHOS DE TRANSITO y  DELITOS CONTRA LA VIDA SEGÚN MACRODISTRITO",A,false,,https://sitservicios.lapaz.bo/portal-estadistico/#/service?id=608&o=c

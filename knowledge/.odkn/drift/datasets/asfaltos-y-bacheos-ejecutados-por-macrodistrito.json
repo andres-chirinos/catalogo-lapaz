@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/asfaltos-y-bacheos-ejecutados-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2940,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 121
+      },
+      "target_ref": "nodes/asfaltos-y-bacheos-ejecutados-por-macrodistrito/data.csv",
+      "target_sha256": "47882d35b3d38c9548354cae4780a3f287688a310032e00655579845b68d0bf9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

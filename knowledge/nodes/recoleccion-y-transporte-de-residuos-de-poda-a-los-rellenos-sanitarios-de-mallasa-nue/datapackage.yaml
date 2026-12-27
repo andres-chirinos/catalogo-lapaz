@@ -3,15 +3,6 @@ title: RECOLECCIÓN Y TRANSPORTE DE RESIDUOS DE PODA, A LOS RELLENOS SANITARIOS 
   MALLASA, NUEVO JARDIN ALPACOMA Y SAK´A CHURU, 2011-2024 (p)
 description: En 2024 se recolectaron y transportaron 3.673 toneladas de residuos de
   poda
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '2011-01-01T00:00:00Z'
-  end: '2024-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: RECOLECCIÓN Y TRANSPORTE DE RESIDUOS DE PODA, A LOS RELLENOS SANITARIOS DE
     MALLASA, NUEVO JARDIN ALPACOMA Y SAK´A CHURU, 2011-2024 (p)

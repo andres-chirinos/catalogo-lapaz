@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/planos-de-division-y-particion-aprobados-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2204,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 105
+      },
+      "target_ref": "nodes/planos-de-division-y-particion-aprobados-segun-macrodistrito/data.csv",
+      "target_sha256": "5f5605964d64651f3141ededaffd9e86cab12da32b18acea7f9b55c85d8a5b24"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

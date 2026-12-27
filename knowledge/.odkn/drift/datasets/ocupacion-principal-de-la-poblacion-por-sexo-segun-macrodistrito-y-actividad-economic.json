@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/ocupacion-principal-de-la-poblacion-por-sexo-segun-macrodistrito-y-actividad-economic",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 78990,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 1224
+      },
+      "target_ref": "nodes/ocupacion-principal-de-la-poblacion-por-sexo-segun-macrodistrito-y-actividad-economic/data.csv",
+      "target_sha256": "7c61f3807c0deb1aab83692c8e3eea8e17eecb599f046b936b1d65f8587cd93f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

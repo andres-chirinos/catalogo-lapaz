@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/actividades-y-poblacion-beneficiada-dentro-el-programa-deporte-recreativo-segun-activ",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22525,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 390
+      },
+      "target_ref": "nodes/actividades-y-poblacion-beneficiada-dentro-el-programa-deporte-recreativo-segun-activ/data.csv",
+      "target_sha256": "aa110b220aef9d3c78ebaabe4647774a5c6189c87f955c45d57b88d6ed0f17a3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

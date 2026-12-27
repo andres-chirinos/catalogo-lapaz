@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/gremiales-en-via-publica-por-genero-segun-macrodistrito-y-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 27024,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 630
+      },
+      "target_ref": "nodes/gremiales-en-via-publica-por-genero-segun-macrodistrito-y-distrito/data.csv",
+      "target_sha256": "fab1af71cefc4eb5d311fe987a05e46e064c4716e7b8acc1adf55c6bd26479b8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

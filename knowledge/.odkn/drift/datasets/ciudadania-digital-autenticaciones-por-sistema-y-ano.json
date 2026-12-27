@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/ciudadania-digital-autenticaciones-por-sistema-y-ano",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2546,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/ciudadania-digital-autenticaciones-por-sistema-y-ano/data.csv",
+      "target_sha256": "a1e352434ea45ee48e7d65f7655e49b0d62026327ecd2d2b91072ea8e85d305b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

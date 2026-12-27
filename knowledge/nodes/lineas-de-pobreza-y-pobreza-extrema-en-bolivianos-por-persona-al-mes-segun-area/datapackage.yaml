@@ -3,15 +3,6 @@ title: LINEAS DE POBREZA Y POBREZA EXTREMA EN BOLIVIANOS POR PERSONA AL MES, SEG
   ÁREA, 2010-2023
 description: En 2023, en el Municipio de La Paz se tenia una línea de pobreza de Bs1.092
   por persona/mes y Bs532,9 por persona/mes en línea e pobreza extrema
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '2010-01-01T00:00:00Z'
-  end: '2023-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: LINEAS DE POBREZA Y POBREZA EXTREMA EN BOLIVIANOS POR PERSONA AL MES, SEGÚN
     ÁREA, 2010-2023
@@ -38,6 +29,3 @@ resources:
     - name: POBREZA
       type: integer
       description: 'Variable: POBREZA'
-      concept: concepts/demografia-pobreza.md
-concepts:
-- concepts/demografia-pobreza.md

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/puntos-nuevos-habilitados-para-luminarias-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2737,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/puntos-nuevos-habilitados-para-luminarias-segun-macrodistrito/data.csv",
+      "target_sha256": "75382359f8ec168086e0ab45eca8149623b8226d8e614269dea86eae19d6ff6f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

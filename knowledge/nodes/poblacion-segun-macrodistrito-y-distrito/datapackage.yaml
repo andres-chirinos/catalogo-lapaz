@@ -3,15 +3,6 @@ title: POBLACION SEGUN MACRODISTRITO Y DISTRITO, 1992, 2001,2025
 description: En 2025, se proyecta que la población en el municipio de La Paz supere
   el millón de habitantes; Max Paredes es el macrodistrito con mayor población (206.865)
   seguido por Periférica (199.467).
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '1992-01-01T00:00:00Z'
-  end: '2001-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: POBLACION SEGUN MACRODISTRITO Y DISTRITO, 1992, 2001,2025
   type: table
@@ -28,7 +19,6 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
-      concept: concepts/macrodistrito.md
     - name: DISTRITO
       type: string
       description: 'Variable: DISTRITO'
@@ -38,5 +28,3 @@ resources:
     - name: POBLACIÓN
       type: integer
       description: 'Variable: POBLACIÓN'
-concepts:
-- concepts/macrodistrito.md

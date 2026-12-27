@@ -1,12 +1,28 @@
 ---
-type: concept
+type: Concept
 title: Alimentación Complementaria Escolar y Educación
-description: Provisión de raciones nutricionales escolares, diagnóstico edilicio y
-  equipamiento en unidades educativas públicas.
-domain: Educación y Salud
-skos:
-- http://www.wikidata.org/entity/Q1084
-- https://schema.org/EducationalOrganization
+description: Provisión de raciones nutricionales escolares, diagnóstico edilicio y equipamiento en unidades
+  educativas públicas.
+tags:
+- concepto
+- educacion-y-salud
+- lapaz
+- TLP:CLEAR
+sources:
+- id: sit-portal
+  resource: https://sitservicios.lapaz.bo/portal-estadistico/
+  title: Portal Estadístico del Municipio de La Paz (GAMLP)
+generated:
+  by: antigravity/odkn-v0.4
+  at: '2026-12-06T05:15:43Z'
+x-odkn:
+  relations:
+  - predicate: dct:spatial
+    ref: https://www.wikidata.org/wiki/Q1491
+  - predicate: skos:exactMatch
+    ref: http://www.wikidata.org/entity/Q1084
+  - predicate: skos:exactMatch
+    ref: https://schema.org/EducationalOrganization
 ---
 
 # Alimentación Complementaria Escolar y Educación
@@ -33,3 +49,9 @@ Para consultar este concepto a través del SDK o CLI de DataMesh de forma federa
 # Consultar microdatos municipales del concepto
 datamesh sql "SELECT * FROM 'https://datosbolivia.github.io/lapaz/raw/nodes/aprobacion-de-permisos-de-construccion-segun-macrodistrito/data.csv' LIMIT 10"
 ```
+
+---
+
+*Concepto de dominio alineado al Portal Estadístico del Municipio de La Paz.*[^sit-portal]
+
+[^sit-portal]: Portal Estadístico del Municipio de La Paz (GAMLP).

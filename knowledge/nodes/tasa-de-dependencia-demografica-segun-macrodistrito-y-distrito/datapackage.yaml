@@ -2,15 +2,6 @@ name: tasa-de-dependencia-demografica-segun-macrodistrito-y-distrito
 title: TASA DE DEPENDENCIA DEMOGRÁFICA (1) SEGUN MACRODISTRITO Y DISTRITO, 1992,2001,2023
 description: La tasa de dependencia demográfica del municipio de La Paz según macrodistrito
   y distrito para el año 2023 alcanzó 46,1%
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '1992-01-01T00:00:00Z'
-  end: '2001-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: TASA DE DEPENDENCIA DEMOGRÁFICA (1) SEGUN MACRODISTRITO Y DISTRITO, 1992,2001,2023
   type: table
@@ -27,7 +18,6 @@ resources:
     - name: MACRODISTRITO
       type: string
       description: 'Variable: MACRODISTRITO'
-      concept: concepts/macrodistrito.md
     - name: DISTRITO
       type: string
       description: 'Variable: DISTRITO'
@@ -37,5 +27,3 @@ resources:
     - name: POBLACIÓN
       type: integer
       description: 'Variable: POBLACIÓN'
-concepts:
-- concepts/macrodistrito.md

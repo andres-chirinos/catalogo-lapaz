@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/infraestructuras-educativas-municipales-2024",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 44956,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 427
+      },
+      "target_ref": "nodes/infraestructuras-educativas-municipales-2024/data.csv",
+      "target_sha256": "d35d775565f5f28c5de19005d5bedcb1a6c62b9c1d028a728ad948ef5d60849f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

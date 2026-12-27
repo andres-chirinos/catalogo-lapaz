@@ -4,15 +4,6 @@ title: PERFIL DE POBREZA ESTIMADO POR EL MÉTODO DE LÍNEA DE POBREZA SEGÚN DEP
 description: Para 2023, el perfil de pobreza estimado por el método de pobreza por
   departamento y área geográfica muestra que el 36,4% de la población es en pobreza
   moderada y 11,9% en pobreza extrema
-spatial:
-  country: BO
-  city: La Paz
-  granularity: municipio
-temporal:
-  start: '2023-01-01T00:00:00Z'
-  end: '2023-12-31T23:59:59Z'
-quality:
-  status: verified
 resources:
 - name: PERFIL DE POBREZA ESTIMADO POR EL MÉTODO DE LÍNEA DE POBREZA SEGÚN DEPARTAMENTO,
     2023
@@ -48,18 +39,12 @@ resources:
     - name: INCIDENCIA DE POBREZA MODERADA
       type: integer
       description: 'Variable: INCIDENCIA DE POBREZA MODERADA'
-      concept: concepts/demografia-pobreza.md
     - name: INCIDENCIA DE POBREZA EXTREMA
       type: integer
       description: 'Variable: INCIDENCIA DE POBREZA EXTREMA'
-      concept: concepts/demografia-pobreza.md
     - name: BRECHA DE POBREZA
       type: integer
       description: 'Variable: BRECHA DE POBREZA'
-      concept: concepts/demografia-pobreza.md
     - name: SEVERIDAD DE POBREZA
       type: integer
       description: 'Variable: SEVERIDAD DE POBREZA'
-      concept: concepts/demografia-pobreza.md
-concepts:
-- concepts/demografia-pobreza.md

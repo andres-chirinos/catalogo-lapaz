@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/estado-de-las-estaciones-integrales-y-modulos-policiales-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 16038,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 360
+      },
+      "target_ref": "nodes/estado-de-las-estaciones-integrales-y-modulos-policiales-segun-macrodistrito/data.csv",
+      "target_sha256": "8f54243ed763deb68f80eea9bc7cf1676c7241c3db8a867af59b59f5354d6dd9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

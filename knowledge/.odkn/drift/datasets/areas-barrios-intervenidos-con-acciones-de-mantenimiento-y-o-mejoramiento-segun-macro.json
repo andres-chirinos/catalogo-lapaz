@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/areas-barrios-intervenidos-con-acciones-de-mantenimiento-y-o-mejoramiento-segun-macro",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2798,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 135
+      },
+      "target_ref": "nodes/areas-barrios-intervenidos-con-acciones-de-mantenimiento-y-o-mejoramiento-segun-macro/data.csv",
+      "target_sha256": "6ae80d3606f71197951018d9c769b79d4e7f3a9e48700080e9241b6681564313"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

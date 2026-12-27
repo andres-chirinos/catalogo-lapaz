@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/control-de-alimentos-y-bebidas-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 79869,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 1300
+      },
+      "target_ref": "nodes/control-de-alimentos-y-bebidas-por-macrodistrito/data.csv",
+      "target_sha256": "09466a8b9d5ff2494f829518e9258698bba37e9393ad22354fde7184bad80ec2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

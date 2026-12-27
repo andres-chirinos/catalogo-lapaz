@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/diagnostico-servicios-y-equipamiento-unidades-educativas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 92423,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 211
+      },
+      "target_ref": "nodes/diagnostico-servicios-y-equipamiento-unidades-educativas/data.csv",
+      "target_sha256": "d48b0e8277e4531d49c39daf4f027e3702ed65585fab01b24785e476ea3c429b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

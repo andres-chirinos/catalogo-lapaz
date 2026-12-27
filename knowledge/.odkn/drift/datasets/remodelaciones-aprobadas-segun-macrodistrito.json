@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/remodelaciones-aprobadas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2276,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/remodelaciones-aprobadas-segun-macrodistrito/data.csv",
+      "target_sha256": "4cb361a0f67f6f44754e116c366ae7abac13cb36a179a88c50055656da233f42"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

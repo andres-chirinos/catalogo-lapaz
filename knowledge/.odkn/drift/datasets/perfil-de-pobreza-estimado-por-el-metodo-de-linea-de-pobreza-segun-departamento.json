@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/perfil-de-pobreza-estimado-por-el-metodo-de-linea-de-pobreza-segun-departamento",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2780,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 36
+      },
+      "target_ref": "nodes/perfil-de-pobreza-estimado-por-el-metodo-de-linea-de-pobreza-segun-departamento/data.csv",
+      "target_sha256": "82433076c0f14ab66ffc9d15c198a7614bce39b6e47939af2c68b3f7be3226c3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

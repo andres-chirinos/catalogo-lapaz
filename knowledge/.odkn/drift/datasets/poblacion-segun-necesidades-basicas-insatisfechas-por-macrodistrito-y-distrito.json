@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13166,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 230
+      },
+      "target_ref": "nodes/poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y-distrito/data.csv",
+      "target_sha256": "0669e6a2102bfabf6902055e0a2aae10148f7aa4ee4d4671ececd85318f3efa2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

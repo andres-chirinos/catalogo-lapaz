@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/nuevos-equipamientos-recreativos-y-ornamentales-construidos-a-traves-de-emaverde-segu",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2013,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 75
+      },
+      "target_ref": "nodes/nuevos-equipamientos-recreativos-y-ornamentales-construidos-a-traves-de-emaverde-segu/data.csv",
+      "target_sha256": "ab70f0374bd9f2be9534a1cbe1cd18fa536ac8749cca5995d4f351fb3b1b6e1b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/regularizacion-de-trazos-viales-aprobados-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2215,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 105
+      },
+      "target_ref": "nodes/regularizacion-de-trazos-viales-aprobados-segun-macrodistrito/data.csv",
+      "target_sha256": "eae82d607ac6a3401a882c1e7a4e72c58f42171a5b08bdfbbca2bee0e7a9b824"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

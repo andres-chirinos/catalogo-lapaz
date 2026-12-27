@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "classifications/macrodistritos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 695,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 9
+      },
+      "target_ref": "classifications/macrodistritos.csv",
+      "target_sha256": "ed5d5147cbc5184f8068c849e3cb0ebd6173ca3fbe37cb4bc56043d12387922f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

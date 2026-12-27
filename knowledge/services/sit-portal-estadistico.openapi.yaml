@@ -1,0 +1,58 @@
+openapi: 3.1.0
+info:
+  title: API Interna del Portal Estadístico del Municipio de La Paz (SIT)
+  version: '20.25'
+  description: Endpoints REST JSON/CSV consumidos por la SPA Angular del Portal Estadístico
+    del GAMLP vía proxy2.jsp.
+servers:
+- url: https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081
+  description: Proxy público HTTPS hacia el servicio estadístico municipal
+paths:
+  /cuadro/indice:
+    post:
+      summary: Listar índice de los 615 cuadros estadísticos por capítulo
+      responses:
+        '200':
+          description: Lista JSON de cuadros con cdr_id, cdr_titulo y cdr_capitulo
+  /cuadro/{cdr_id}:
+    get:
+      summary: Obtener metadatos y matriz cdr_data de un cuadro estadístico
+      parameters:
+      - name: cdr_id
+        in: path
+        required: true
+        schema:
+          type: integer
+      responses:
+        '200':
+          description: Objeto JSON del cuadro estadístico
+  /cuadro/last-update:
+    post:
+      summary: Consultar cuadros actualizados recientemente para monitoreo de drift
+      responses:
+        '200':
+          description: Lista JSON de actualizaciones recientes
+  /dato-abierto-categoria/anuario:
+    post:
+      summary: Listar categorías de Datos Abiertos para un anuario
+      responses:
+        '200':
+          description: Lista JSON de categorías con dac_id
+  /dato-abierto/categoria:
+    post:
+      summary: Listar datasets de Datos Abiertos por categoría y anuario
+      responses:
+        '200':
+          description: Lista JSON de datasets con dab_id y metadatos
+  /dato-abierto/download/{dab_id}:
+    get:
+      summary: Descargar CSV delimitado por punto y coma de un dataset de Datos Abiertos
+      parameters:
+      - name: dab_id
+        in: path
+        required: true
+        schema:
+          type: integer
+      responses:
+        '200':
+          description: Archivo CSV UTF-8

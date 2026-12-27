@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-turno",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9366,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 330
+      },
+      "target_ref": "nodes/unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodistrito-y-turno/data.csv",
+      "target_sha256": "1a9fa53a8d6b95c26de83a855abc5b7ddaae626b6d8d18266352028510d7c251"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

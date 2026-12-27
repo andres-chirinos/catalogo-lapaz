@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/tasa-de-dependencia-demografica-segun-macrodistrito-y-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2794,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 69
+      },
+      "target_ref": "nodes/tasa-de-dependencia-demografica-segun-macrodistrito-y-distrito/data.csv",
+      "target_sha256": "929d7d86a6ce394f610864305593f89a6d0f9436be4890ea6cddb345bc9f914e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

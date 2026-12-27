@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y-distrito",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y-distrito/data.csv",
+      "contract_ref": "nodes/poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y-distrito/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-dab-138",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/dato-abierto/download/138",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "dato-abierto/138",
+      "supported_formats": [
+        "text/csv"
+      ],
+      "contract_ref": "nodes/poblacion-segun-necesidades-basicas-insatisfechas-por-macrodistrito-y-distrito/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

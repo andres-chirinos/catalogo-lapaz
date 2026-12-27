@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/residuos-solidos-transportados-a-los-rellenos-sanitarios-nuevo-jardin-de-alpacoma-y-s",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4980,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 180
+      },
+      "target_ref": "nodes/residuos-solidos-transportados-a-los-rellenos-sanitarios-nuevo-jardin-de-alpacoma-y-s/data.csv",
+      "target_sha256": "bc898c860e72d71b4701502aa5dd916f60fc52b13e1165b1b81f59f2a916b060"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

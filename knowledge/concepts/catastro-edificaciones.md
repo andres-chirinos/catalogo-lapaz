@@ -1,12 +1,28 @@
 ---
-type: concept
+type: Concept
 title: Edificaciones, Permisos de Construcción y As-Built
-description: Regulación de licencias de construcción, planos as-built, divisiones
-  prediales e inventario de inmuebles públicos.
-domain: Planificación y Catastro
-skos:
-- http://www.wikidata.org/entity/Q125191
-- https://schema.org/LandmarksOrHistoricalBuildings
+description: Regulación de licencias de construcción, planos as-built, divisiones prediales e inventario
+  de inmuebles públicos.
+tags:
+- concepto
+- planificacion-y-catastro
+- lapaz
+- TLP:CLEAR
+sources:
+- id: sit-portal
+  resource: https://sitservicios.lapaz.bo/portal-estadistico/
+  title: Portal Estadístico del Municipio de La Paz (GAMLP)
+generated:
+  by: antigravity/odkn-v0.4
+  at: '2026-12-06T05:15:43Z'
+x-odkn:
+  relations:
+  - predicate: dct:spatial
+    ref: https://www.wikidata.org/wiki/Q1491
+  - predicate: skos:exactMatch
+    ref: http://www.wikidata.org/entity/Q125191
+  - predicate: skos:exactMatch
+    ref: https://schema.org/LandmarksOrHistoricalBuildings
 ---
 
 # Edificaciones, Permisos de Construcción y As-Built
@@ -33,3 +49,9 @@ Para consultar este concepto a través del SDK o CLI de DataMesh de forma federa
 # Consultar microdatos municipales del concepto
 datamesh sql "SELECT * FROM 'https://datosbolivia.github.io/lapaz/raw/nodes/aprobacion-de-permisos-de-construccion-segun-macrodistrito/data.csv' LIMIT 10"
 ```
+
+---
+
+*Concepto de dominio alineado al Portal Estadístico del Municipio de La Paz.*[^sit-portal]
+
+[^sit-portal]: Portal Estadístico del Municipio de La Paz (GAMLP).

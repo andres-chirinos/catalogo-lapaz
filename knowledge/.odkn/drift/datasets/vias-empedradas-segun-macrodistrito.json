@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/vias-empedradas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2804,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 135
+      },
+      "target_ref": "nodes/vias-empedradas-segun-macrodistrito/data.csv",
+      "target_sha256": "e3eb75d5a4033886a466883e50b7eab2441dd251af623ebd07f38a81876147dc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

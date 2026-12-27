@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:16:38Z",
+  "concept_id": "datasets/refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiales-por-macrodist",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2627,
+        "profiled_at": "2026-12-06T05:16:38Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/refaccion-y-mantenimiento-de-estaciones-integrales-y-modulos-policiales-por-macrodist/data.csv",
+      "target_sha256": "1e6fb5790eedd742f8fb1f6ef3acf5daa820d2982844a6c2f0549d1305746f11"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}
