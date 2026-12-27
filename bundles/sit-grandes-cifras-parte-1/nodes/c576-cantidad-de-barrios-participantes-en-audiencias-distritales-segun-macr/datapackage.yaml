@@ -1,0 +1,21 @@
+name: c576-cantidad-de-barrios-participantes-en-audiencias-distritales-segun-macr
+title: CANTIDAD DE BARRIOS PARTICIPANTES EN AUDIENCIAS DISTRITALES SEGÚN MACRODISTRITO
+  Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE BARRIOS PARTICIPANTES
+  EN AUDIENCIAS DISTRITALES SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Subalcaldías.'
+resources:
+- name: c576-cantidad-de-barrios-participantes-en-audiencias-distritales-segun-macr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

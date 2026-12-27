@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c167-casos-atendidos-por-el-sema-165-1-segun-red-de-salud",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6491,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c167-casos-atendidos-por-el-sema-165-1-segun-red-de-salud/data.csv",
+      "target_sha256": "8de12d9022a7d81f2dc4920783d83d0fa94e7b3a5c951f6bd61dbdb47655df32"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

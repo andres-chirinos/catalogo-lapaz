@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c25-cantidad-de-visitas-al-portal-agencia-municipal-de-noticias-amun-por-me",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1584,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 84
+      },
+      "target_ref": "nodes/c25-cantidad-de-visitas-al-portal-agencia-municipal-de-noticias-amun-por-me/data.csv",
+      "target_sha256": "f1b8ce0121aea5c00b65785cdca5b574124cb115afa235f9126aea89438ff1cc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

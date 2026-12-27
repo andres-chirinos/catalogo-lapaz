@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c2-viajes-del-alcalde-al-exterior-del-pais",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 207,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 15
+      },
+      "target_ref": "nodes/c2-viajes-del-alcalde-al-exterior-del-pais/data.csv",
+      "target_sha256": "66512dc349ae12ebf849447b8609b5f5bdb7c8e0bee33b38eea16ac9dc1f7ed8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

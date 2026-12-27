@@ -1,0 +1,21 @@
+name: c125-plataforma-de-atencion-inmediata-al-adulto-mayor-paiam
+title: PLATAFORMA DE ATENCIÓN INMEDIATA AL ADULTO MAYOR "PAIAM"
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PLATAFORMA DE ATENCIÓN INMEDIATA
+  AL ADULTO MAYOR "PAIAM", 2012 - 2021 (p). Unidad: (En número de atenciones). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  -Unidad del Adulto Mayor.'
+resources:
+- name: c125-plataforma-de-atencion-inmediata-al-adulto-mayor-paiam
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GRUPO VULNERABILIZADO
+      type: string
+    - name: valor
+      type: string

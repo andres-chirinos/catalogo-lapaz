@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c61-consumo-y-pago-por-tipo-de-combustible",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 15718,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 672
+      },
+      "target_ref": "nodes/c61-consumo-y-pago-por-tipo-de-combustible/data.csv",
+      "target_sha256": "ef32de447da150568195db78e16d1d0f139816d7f9408a3b61240589f58e447f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

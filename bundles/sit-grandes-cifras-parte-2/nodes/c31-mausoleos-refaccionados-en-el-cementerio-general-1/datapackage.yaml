@@ -1,0 +1,20 @@
+name: c31-mausoleos-refaccionados-en-el-cementerio-general-1
+title: MAUSOLEOS REFACCIONADOS EN EL CEMENTERIO GENERAL (1)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MAUSOLEOS REFACCIONADOS EN EL
+  CEMENTERIO GENERAL, 2010 - 2021 (p). Unidad: (En número). Fuente: Entidad Descentralizada
+  Municipal de Cementerios de La Paz.'
+resources:
+- name: c31-mausoleos-refaccionados-en-el-cementerio-general-1
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

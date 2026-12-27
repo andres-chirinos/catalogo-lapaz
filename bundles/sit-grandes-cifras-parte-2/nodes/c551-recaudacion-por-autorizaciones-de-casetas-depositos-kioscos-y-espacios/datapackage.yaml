@@ -1,0 +1,22 @@
+name: c551-recaudacion-por-autorizaciones-de-casetas-depositos-kioscos-y-espacios
+title: RECAUDACIÓN POR AUTORIZACIONES DE CASETAS, DEPÓSITOS, KIOSCOS Y ESPACIOS EN
+  LA TERMINAL DE BUSES MINASA SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIÓN POR AUTORIZACIONES
+  DE CASETAS, DEPÓSITOS, KIOSCOS Y ESPACIOS EN LA TERMINAL DE BUSES MINASA SEGÚN MES,
+  2017 - 2021 (p). Unidad: (En bolivianos). Fuente: Entidad Descentralizada Municipal
+  Terminal de Buses La Paz - Terminal Minasa.'
+resources:
+- name: c551-recaudacion-por-autorizaciones-de-casetas-depositos-kioscos-y-espacios
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

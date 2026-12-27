@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c30-certificados-de-obito-emitidos-en-el-cementerio-general-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13762,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 384
+      },
+      "target_ref": "nodes/c30-certificados-de-obito-emitidos-en-el-cementerio-general-segun-mes/data.csv",
+      "target_sha256": "59b2bf4a4f551eeebef0fba02c3b45820df8972a52ecc081c9135de835b78737"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

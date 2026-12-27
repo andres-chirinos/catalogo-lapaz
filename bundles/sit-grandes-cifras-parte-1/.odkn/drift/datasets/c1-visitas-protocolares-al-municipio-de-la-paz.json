@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c1-visitas-protocolares-al-municipio-de-la-paz",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 420,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c1-visitas-protocolares-al-municipio-de-la-paz/data.csv",
+      "target_sha256": "bb1a763a1282496b2953dfb342428ade8cdf565efdc62467c96355c1267fedd9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

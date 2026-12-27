@@ -1,0 +1,19 @@
+name: c568-vias-empedradas-1-segun-macrodistrito
+title: VÍAS EMPEDRADAS (1) SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VÍAS EMPEDRADAS (1) SEGÚN MACRODISTRITO,
+  2010 - 2020 (p). Unidad: (En número de vías). Fuente: Subalcaldías.'
+resources:
+- name: c568-vias-empedradas-1-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

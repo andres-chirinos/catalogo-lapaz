@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c607-cantidad-de-policias-destinados-segun-grado",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 535,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 24
+      },
+      "target_ref": "nodes/c607-cantidad-de-policias-destinados-segun-grado/data.csv",
+      "target_sha256": "f03b6cf008a911f6ef346f0b932bff309277aa14c79f3bd61600080ad73421a2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c62-personal-de-planta-por-sexo-segun-grupo-de-edad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6272,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 224
+      },
+      "target_ref": "nodes/c62-personal-de-planta-por-sexo-segun-grupo-de-edad/data.csv",
+      "target_sha256": "f68be2cb3866e7eb123e8f1076e9b81ab34fe0a91eb1de34e965347c790883b0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

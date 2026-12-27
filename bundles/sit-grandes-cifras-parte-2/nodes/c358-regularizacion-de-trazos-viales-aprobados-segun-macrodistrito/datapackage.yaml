@@ -1,0 +1,21 @@
+name: c358-regularizacion-de-trazos-viales-aprobados-segun-macrodistrito
+title: REGULARIZACIÓN DE TRAZOS VIALES APROBADOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REGULARIZACIÓN DE TRAZOS VIALES
+  APROBADOS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de trámites).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Desarrollo y Administración
+  Territorial.'
+resources:
+- name: c358-regularizacion-de-trazos-viales-aprobados-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

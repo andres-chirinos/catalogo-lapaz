@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c99-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-1-s",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 603,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c99-jovenes-profesionales-beneficiados-por-el-programa-mi-primer-empleo-1-s/data.csv",
+      "target_sha256": "7283bb192c822d66ca27675e2181354b74438b26a2cdd94ea917f30c173c6a8e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

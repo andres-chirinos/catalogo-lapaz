@@ -1,0 +1,20 @@
+name: c195-casos-de-emergencia-reportados-red-114-1-segun-tipologia
+title: CASOS DE EMERGENCIA REPORTADOS RED 114 (1) SEGÚN TIPOLOGÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS DE EMERGENCIA REPORTADOS
+  RED - 114 SEGÚN TIPOLOGÍA, 2010 - 2021 (p). Unidad: (En número de casos). Fuente:
+  Secretaría Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c195-casos-de-emergencia-reportados-red-114-1-segun-tipologia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPOLOGÍA
+      type: string
+    - name: valor
+      type: string

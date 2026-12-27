@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c206-senalizacion-de-vias-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2140,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 98
+      },
+      "target_ref": "nodes/c206-senalizacion-de-vias-segun-macrodistrito/data.csv",
+      "target_sha256": "99ec28f0264bebd0b8a15a2e3e4f5d4a7ec3310a3ccd962cb14fe6aa9923a140"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,20 @@
+name: c563-recapeos-ejecutados-por-macrodistrito
+title: RECAPEOS EJECUTADOS POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAPEOS EJECUTADOS POR MACRODISTRITO,
+  2012 - 2021 (p). Unidad: (En metros cuadrados). Fuente: Empresa Municipal de Asfaltos
+  y Vías.'
+resources:
+- name: c563-recapeos-ejecutados-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

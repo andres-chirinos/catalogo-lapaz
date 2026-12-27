@@ -1,0 +1,22 @@
+name: c84-seguimiento-al-estado-nutricional-de-ninos-ninas-y-adolescentes-que-act
+title: SEGUIMIENTO AL ESTADO NUTRICIONAL DE NIÑOS, NIÑAS Y ADOLESCENTES QUE ACTUALMENTE
+  TIENEN SU CARNET DE SALUD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SEGUIMIENTO AL ESTADO NUTRICIONAL
+  DE NIÑOS, NIÑAS Y ADOLESCENTES QUE ACTUALMENTE TIENEN SU CARNET DE SALUD (1), 2010
+  - 2021 (p). Unidad: (En porcentaje). Fuente: Secretaría Municipal de Desarrollo
+  Humano - Dirección de Educación.'
+resources:
+- name: c84-seguimiento-al-estado-nutricional-de-ninos-ninas-y-adolescentes-que-act
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,23 @@
+name: c383-gremiales-en-via-publica-por-genero-segun-macrodistrito-y-distrito
+title: GREMIALES EN VÍA PÚBLICA POR GÉNERO SEGÚN MACRODISTRITO Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GREMIALES EN VÍA PÚBLICA POR
+  GÉNERO SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2022 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Desarrollo Económico - Dirección de Actividades Económicas
+  y Mercados.'
+resources:
+- name: c383-gremiales-en-via-publica-por-genero-segun-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

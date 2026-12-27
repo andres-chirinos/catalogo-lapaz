@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c425-poblacion-escolar-sensibilizada-sobre-la-tematica-de-patrimonio-cultur",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 512,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 14
+      },
+      "target_ref": "nodes/c425-poblacion-escolar-sensibilizada-sobre-la-tematica-de-patrimonio-cultur/data.csv",
+      "target_sha256": "1fde87e29b742dc3880cb943d44a9d159e845e271ee521dd74e6aaab50685eaf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

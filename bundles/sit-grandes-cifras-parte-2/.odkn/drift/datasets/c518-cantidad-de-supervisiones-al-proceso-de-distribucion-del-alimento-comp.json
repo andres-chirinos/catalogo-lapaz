@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c518-cantidad-de-supervisiones-al-proceso-de-distribucion-del-alimento-comp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3265,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 176
+      },
+      "target_ref": "nodes/c518-cantidad-de-supervisiones-al-proceso-de-distribucion-del-alimento-comp/data.csv",
+      "target_sha256": "04a4500e7f3ee941f98720a19362fb8d4d13ced2992ed96a42e24cee4a067f41"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

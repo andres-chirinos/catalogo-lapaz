@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c78-boletas-de-garantia-garantias-a-primer-requerimiento-y-polizas-de-segur",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1300,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c78-boletas-de-garantia-garantias-a-primer-requerimiento-y-polizas-de-segur/data.csv",
+      "target_sha256": "6f5c33e00cc461d73e1bed37c0055dc67ffe47b70c366b59cb081e90b6989f77"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

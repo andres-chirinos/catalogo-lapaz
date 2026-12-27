@@ -1,0 +1,22 @@
+name: c167-casos-atendidos-por-el-sema-165-1-segun-red-de-salud
+title: CASOS ATENDIDOS POR EL SEMA 165 (1), SEGÚN RED DE SALUD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS ATENDIDOS POR EL SEMA 165
+  (1), SEGÚN RED DE SALUD, 2010 - 2021 (p). Unidad: (En número y porcentaje). Fuente:
+  Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c167-casos-atendidos-por-el-sema-165-1-segun-red-de-salud
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: REDES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

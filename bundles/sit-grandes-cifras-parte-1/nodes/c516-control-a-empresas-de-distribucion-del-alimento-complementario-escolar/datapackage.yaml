@@ -1,0 +1,21 @@
+name: c516-control-a-empresas-de-distribucion-del-alimento-complementario-escolar
+title: CONTROL A EMPRESAS DE DISTRIBUCIÓN DEL ALIMENTO COMPLEMENTARIO ESCOLAR A LAS
+  UNIDADES EDUCATIVAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONTROL A EMPRESAS DE DISTRIBUCIÓN
+  DEL ALIMENTO COMPLEMENTARIO ESCOLAR A LAS UNIDADES EDUCATIVAS, 2010 - 2021 (p).
+  Unidad: (En número de veces). Fuente: Sistema de Regulación y Supervisión Municipal.'
+resources:
+- name: c516-control-a-empresas-de-distribucion-del-alimento-complementario-escolar
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EMPRESAS DISTRIBUIDORAS
+      type: string
+    - name: valor
+      type: string

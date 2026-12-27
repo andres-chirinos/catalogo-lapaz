@@ -1,0 +1,20 @@
+name: c352-planimetrias-con-ajuste-cartografico-validado-segun-macrodistrito
+title: PLANIMETRÍAS CON AJUSTE CARTOGRÁFICO VALIDADO SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PLANIMETRÍAS CON AJUSTE CARTOGRÁFICO
+  VALIDADO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de
+  Planificación - Dirección de Desarrollo y Administración Territorial.'
+resources:
+- name: c352-planimetrias-con-ajuste-cartografico-validado-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c508-pagos-realizados-por-aseo-urbano-segun-empresa-operadora
+title: PAGOS REALIZADOS POR ASEO URBANO SEGÚN EMPRESA OPERADORA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PAGOS REALIZADOS POR ASEO URBANO
+  SEGÚN EMPRESA OPERADORA, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Sistema
+  de Regulación y Supervisión Municipal.'
+resources:
+- name: c508-pagos-realizados-por-aseo-urbano-segun-empresa-operadora
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EMPRESAS OPERADORAS
+      type: string
+    - name: valor
+      type: string

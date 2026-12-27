@@ -1,0 +1,23 @@
+name: c589-cabinas-y-torres-construidas-para-el-transporte-por-cable-mi-teleferic
+title: CABINAS Y TORRES CONSTRUIDAS PARA EL TRANSPORTE POR CABLE "MI TELEFÉRICO" SEGÚN
+  LINEA
+description: 'DEPARTAMENTO DE LA PAZ: NÚMERO DE CABINAS Y TORRES CONSTRUIDAS PARA
+  EL TRANSPORTE DE PASAJEROS POR CABLE, POR DEPARTAMENTO Y LINEA, 2021 (p). Unidad:
+  (En número). Fuente: Empresa Estatal de Transporte por Cable "Mi Teleferico".'
+resources:
+- name: c589-cabinas-y-torres-construidas-para-el-transporte-por-cable-mi-teleferic
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DEPARTAMENTO LA PAZ
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

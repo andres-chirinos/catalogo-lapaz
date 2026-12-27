@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c510-recoleccion-y-transporte-de-residuos-patogenos-1-a-los-rellenos-sanita",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3295,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 180
+      },
+      "target_ref": "nodes/c510-recoleccion-y-transporte-de-residuos-patogenos-1-a-los-rellenos-sanita/data.csv",
+      "target_sha256": "020189df1233b68d2a4a28054c3941d5447689125d9be3d84e5423c8ff4ea653"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

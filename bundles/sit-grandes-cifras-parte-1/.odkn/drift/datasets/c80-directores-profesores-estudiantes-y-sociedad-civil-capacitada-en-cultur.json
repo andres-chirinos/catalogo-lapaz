@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c80-directores-profesores-estudiantes-y-sociedad-civil-capacitada-en-cultur",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13855,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 320
+      },
+      "target_ref": "nodes/c80-directores-profesores-estudiantes-y-sociedad-civil-capacitada-en-cultur/data.csv",
+      "target_sha256": "1b1ee8ff0988d436e42c127d33031c1f85f90ce9386e23c50fd051a402f737e0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

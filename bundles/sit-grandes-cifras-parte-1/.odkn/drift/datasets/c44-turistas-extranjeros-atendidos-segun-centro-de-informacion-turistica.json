@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c44-turistas-extranjeros-atendidos-segun-centro-de-informacion-turistica",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3979,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c44-turistas-extranjeros-atendidos-segun-centro-de-informacion-turistica/data.csv",
+      "target_sha256": "56bce566d6fb128347d2220c0a3926cde40fa4ea18e250f55ce382c4c806f275"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

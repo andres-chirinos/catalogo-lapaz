@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr/data.csv",
+      "contract_ref": "nodes/c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-166",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/166",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/166",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+gestion,categoria,subcategoria,valor
+2018,Municipio de La Paz,No sale,7.4049046565311
+2018,Municipio de La Paz,A pie,15.850427331516
+2018,Municipio de La Paz,Minibus,59.290471384302
+2018,Municipio de La Paz,Trufi,1.97490763635
+2018,Municipio de La Paz,Micro,4.103732573088
+2018,Municipio de La Paz,Teleférico,1.4341614920487
+2018,Municipio de La Paz,PumaKatari,1.1953193405919
+2018,Municipio de La Paz,Radio taxi / Taxi,0.83019937353727
+2018,Municipio de La Paz,Privado,6.5143550041763
+2018,Municipio de La Paz,Bicicleta,0.11153037464964
+2018,Municipio de La Paz,Motocicleta,0.13034763164033
+2018,Municipio de La Paz,Gondola,0.98003810570762
+2018,Municipio de La Paz,Otros,0.1796050958628
+2018,Cotahuma,No sale,6.2185823449127
+2018,Cotahuma,A pie,19.712402522913
+2018,Cotahuma,Minibus,53.424761117883
+2018,Cotahuma,Trufi,2.8655366989452
+2018,Cotahuma,Micro,8.0574832910189
+2018,Cotahuma,Teleférico,1.8162637932454
+2018,Cotahuma,PumaKatari,0.50299850703133
+2018,Cotahuma,Radio taxi / Taxi,1.203195963297
+2018,Cotahuma,Privado,4.8730281809358
+2018,Cotahuma,Bicicleta,0.063122157128005
+2018,Cotahuma,Motocicleta,0.11151988221722
+2018,Cotahuma,Gondola,0.654477854597
+2018,Cotahuma,Otros,0.49662768587499
+2018,Max Paredes,No sale,7.5690616414385
+2018,Max Paredes,A pie,19.211937716653
+2018,Max Paredes,Minibus,59.588287861365
+2018,Max Paredes,Trufi,0.58575925704513
+2018,Max Paredes,Micro,6.3826612274775
+2018,Max Paredes,Teleférico,0.70092431427589
+2018,Max Paredes,PumaKatari,0.023073655131767
+2018,Max Paredes,Radio taxi / Taxi,0.74540695372784
+2018,Max Paredes,Privado,3.7942079873012
+2018,Max Paredes,Bicicleta,0.046599016739658
+2018,Max Paredes,Motocicleta,0.21086766618596
+2018,Max Paredes,Gondola,1.0145211855714
+2018,Max Paredes,Otros,0.12669151708641
+2018,Periférica,No sale,6.081054510331
+2018,Periférica,A pie,14.42980812554
+2018,Periférica,Minibus,67.158862821988
+2018,Periférica,Trufi,0.96185275650245
+2018,Periférica,Micro,1.8868228164645
+2018,Periférica,Teleférico,1.5276037412129
+2018,Periférica,PumaKatari,1.3899166901698
+2018,Periférica,Radio taxi / Taxi,0.62229324750488
+2018,Periférica,Privado,4.9646130528692
+2018,Periférica,Bicicleta,0.22581073446698
+2018,Periférica,Motocicleta,0.057510283337622
+2018,Periférica,Gondola,0.64272242309812
+2018,Periférica,Otros,0.051128796514395
+2018,San Antonio,No sale,6.5177869076883
+2018,San Antonio,A pie,10.557937536649
+2018,San Antonio,Minibus,71.771899160391
+2018,San Antonio,Trufi,1.8153564103484
+2018,San Antonio,Micro,0.91271928571679
+2018,San Antonio,Teleférico,0.2970363375039
+2018,San Antonio,PumaKatari,0.90040557424313
+2018,San Antonio,Radio taxi / Taxi,0.61754940275936
+2018,San Antonio,Privado,6.1920855243356
+2018,San Antonio,Bicicleta,0.097569880518047
+2018,San Antonio,Motocicleta,0.090450454301874
+2018,San Antonio,Gondola,0.13873822504584
+2018,San Antonio,Otros,0.090465300498723
+2018,Sur,No sale,10.15228488247
+2018,Sur,A pie,8.4811718048566
+2018,Sur,Minibus,48.828849835538
+2018,Sur,Trufi,4.5150114524728
+2018,Sur,Micro,3.6146327821583
+2018,Sur,Teleférico,1.8911410205344
+2018,Sur,PumaKatari,3.8643071648201
+2018,Sur,Radio taxi / Taxi,0.97860818315353
+2018,Sur,Privado,14.649471265972
+2018,Sur,Bicicleta,0.15317313578758
+2018,Sur,Motocicleta,0.24206647047497
+2018,Sur,Gondola,2.6292820017615
+2018,Sur,Otros,0
+2018,Mallasa,No sale,7.8054710858448
+2018,Mallasa,A pie,18.659694129878
+2018,Mallasa,Minibus,49.500963683904
+2018,Mallasa,Trufi,0.20085411553613
+2018,Mallasa,Micro,0
+2018,Mallasa,Teleférico,1.5787587882196
+2018,Mallasa,PumaKatari,0.60701462908532
+2018,Mallasa,Radio taxi / Taxi,1.8451100363481
+2018,Mallasa,Privado,16.634041385945
+2018,Mallasa,Bicicleta,0.12892802875487
+2018,Mallasa,Motocicleta,0
+2018,Mallasa,Gondola,3.0391641164832
+2018,Mallasa,Otros,0
+2018,Centro,No sale,9.0469411098734
+2018,Centro,A pie,22.225941651028
+2018,Centro,Minibus,55.408651306481
+2018,Centro,Trufi,1.2980137570399
+2018,Centro,Micro,1.5414190907488
+2018,Centro,Teleférico,3.4274172862047
+2018,Centro,PumaKatari,0.81215355007719
+2018,Centro,Radio taxi / Taxi,0.71977615158574
+2018,Centro,Privado,4.5106994208292
+2018,Centro,Bicicleta,0.06597157811599
+2018,Centro,Motocicleta,0
+2018,Centro,Gondola,0.54938473678204
+2018,Centro,Otros,0.39363036123419
+2018,Hampaturi,No sale,9.9563526096668
+2018,Hampaturi,A pie,30.607866136939
+2018,Hampaturi,Minibus,46.284022671388
+2018,Hampaturi,Trufi,0.90442758898767
+2018,Hampaturi,Micro,2.5377026028479
+2018,Hampaturi,Teleférico,0
+2018,Hampaturi,PumaKatari,0
+2018,Hampaturi,Radio taxi / Taxi,0.12029692299284
+2018,Hampaturi,Privado,7.9944051684091
+2018,Hampaturi,Bicicleta,0
+2018,Hampaturi,Motocicleta,0.14402896902544
+2018,Hampaturi,Gondola,1.3091718543302
+2018,Hampaturi,Otros,0.14172547541308
+2018,Zongo,No sale,7.6376023741575
+2018,Zongo,A pie,66.752900756878
+2018,Zongo,Minibus,10.267849344333
+2018,Zongo,Trufi,3.6652727878654
+2018,Zongo,Micro,1.2322296444143
+2018,Zongo,Teleférico,0
+2018,Zongo,PumaKatari,0
+2018,Zongo,Radio taxi / Taxi,0.12262671776955
+2018,Zongo,Privado,8.9632164056708
+2018,Zongo,Bicicleta,0
+2018,Zongo,Motocicleta,0.42171357718524
+2018,Zongo,Gondola,0.56470196780864
+2018,Zongo,Otros,0.3718864239176
+2023,Municipio de La Paz,No sale,5.65651258058655
+2023,Municipio de La Paz,A pie,17.6324639421859
+2023,Municipio de La Paz,Minibus,57.1033042976175
+2023,Municipio de La Paz,Trufi,2.27261240262642
+2023,Municipio de La Paz,Micro,3.0104474549347
+2023,Municipio de La Paz,Teleférico,1.1424216805203
+2023,Municipio de La Paz,PumaKatari,1.61407588173891
+2023,Municipio de La Paz,Radio taxi / Taxi,1.04948172165233
+2023,Municipio de La Paz,Privado,8.10014055017165
+2023,Municipio de La Paz,Bicicleta,0.0503632663841289
+2023,Municipio de La Paz,Motocicleta,0.441073665494664
+2023,Municipio de La Paz,Gondola,1.19535762933632
+2023,Municipio de La Paz,Otros,0.731744926749548
+2023,Cotahuma,No sale,6.18776476769497
+2023,Cotahuma,A pie,22.3845474895394
+2023,Cotahuma,Minibus,48.2616480709006
+2023,Cotahuma,Trufi,2.20123596373285
+2023,Cotahuma,Micro,8.2146538487385
+2023,Cotahuma,Teleférico,2.03082587829857
+2023,Cotahuma,PumaKatari,0.574136434197142
+2023,Cotahuma,Radio taxi / Taxi,1.45593283056675
+2023,Cotahuma,Privado,5.79756772095309
+2023,Cotahuma,Bicicleta,0.0447938857824536
+2023,Cotahuma,Motocicleta,0.601535116986616
+2023,Cotahuma,Gondola,1.19587804589924
+2023,Cotahuma,Otros,1.04947994671002
+2023,Max Paredes,No sale,6.64775740886677
+2023,Max Paredes,A pie,18.539161683892
+2023,Max Paredes,Minibus,65.0800956632257
+2023,Max Paredes,Trufi,0.347025388438895
+2023,Max Paredes,Micro,3.38066004491861
+2023,Max Paredes,Teleférico,0.678667575618873
+2023,Max Paredes,PumaKatari,0.552655930494383
+2023,Max Paredes,Radio taxi / Taxi,0.392706814942941
+2023,Max Paredes,Privado,3.27439810086043
+2023,Max Paredes,Bicicleta,0.0338642561773267
+2023,Max Paredes,Motocicleta,0.88535077293828
+2023,Max Paredes,Gondola,0.138942022351218
+2023,Max Paredes,Otros,0.74553003291865
+2023,Periférica,No sale,5.27249394683535
+2023,Periférica,A pie,16.6427454566432
+2023,Periférica,Minibus,63.6002790894295
+2023,Periférica,Trufi,2.00885039337815
+2023,Periférica,Micro,2.8420523867526
+2023,Periférica,Teleférico,0.719140642947751
+2023,Periférica,PumaKatari,0.409254711388101
+2023,Periférica,Radio taxi / Taxi,1.02537353619803
+2023,Periférica,Privado,5.64061283609026
+2023,Periférica,Bicicleta,0.115517149862564
+2023,Periférica,Motocicleta,0.364572663225572
+2023,Periférica,Gondola,0.882595360671131
+2023,Periférica,Otros,0.47651182657783
+2023,San Antonio,No sale,4.02615486902978
+2023,San Antonio,A pie,15.9731373693411
+2023,San Antonio,Minibus,67.0944612613614
+2023,San Antonio,Trufi,0.322510303742687
+2023,San Antonio,Micro,0.111058771594546
+2023,San Antonio,Teleférico,0.504849897742296
+2023,San Antonio,PumaKatari,0.527455963382123
+2023,San Antonio,Radio taxi / Taxi,1.43535350350419
+2023,San Antonio,Privado,7.53657784342568
+2023,San Antonio,Bicicleta,0
+2023,San Antonio,Motocicleta,0.486599201405853
+2023,San Antonio,Gondola,1.66098020896775
+2023,San Antonio,Otros,0.320860806502531
+2023,Sur,No sale,4.77846961151465
+2023,Sur,A pie,9.45028286640991
+2023,Sur,Minibus,43.9072190017133
+2023,Sur,Trufi,7.23418878293326
+2023,Sur,Micro,0.485788912150676
+2023,Sur,Teleférico,0.889526414274022
+2023,Sur,PumaKatari,7.38481481128974
+2023,Sur,Radio taxi / Taxi,0.766664137767505
+2023,Sur,Privado,21.358734058543
+2023,Sur,Bicicleta,0.0278560398490111
+2023,Sur,Motocicleta,0.69445033579048
+2023,Sur,Gondola,2.25740782346492
+2023,Sur,Otros,0.764597204299575
+2023,Mallasa,No sale,2.95430270418893
+2023,Mallasa,A pie,16.5455760695217
+2023,Mallasa,Minibus,64.5622098341623
+2023,Mallasa,Trufi,0.205147734403939
+2023,Mallasa,Micro,0.105246545676039
+2023,Mallasa,Teleférico,0
+2023,Mallasa,PumaKatari,0
+2023,Mallasa,Radio taxi / Taxi,0.161888950086528
+2023,Mallasa,Privado,11.0694849983066
+2023,Mallasa,Bicicleta,0
+2023,Mallasa,Motocicleta,0.625682690172622
+2023,Mallasa,Gondola,2.05197499746602
+2023,Mallasa,Otros,1.71848547601553
+2023,Centro,No sale,7.73260572961158
+2023,Centro,A pie,22.6366578545032
+2023,Centro,Minibus,51.705697674825
+2023,Centro,Trufi,1.92172939209759
+2023,Centro,Micro,0.784486529288446
+2023,Centro,Teleférico,3.0694185627477
+2023,Centro,PumaKatari,0.645353394956721
+2023,Centro,Radio taxi / Taxi,1.79343253111686
+2023,Centro,Privado,6.88844875220162
+2023,Centro,Bicicleta,0.0825550996883177
+2023,Centro,Motocicleta,0.241443535385804
+2023,Centro,Gondola,1.33464492886279
+2023,Centro,Otros,1.16352601471444
+2023,Hampaturi,No sale,3.98536010792373
+2023,Hampaturi,A pie,30.539915445625
+2023,Hampaturi,Minibus,56.3310805971396
+2023,Hampaturi,Trufi,1.20588644334882
+2023,Hampaturi,Micro,0
+2023,Hampaturi,Teleférico,0
+2023,Hampaturi,PumaKatari,0.113193440615993
+2023,Hampaturi,Radio taxi / Taxi,0.302892820742191
+2023,Hampaturi,Privado,3.5556602523601
+2023,Hampaturi,Bicicleta,0.0674392280253591
+2023,Hampaturi,Motocicleta,0.23691944515229
+2023,Hampaturi,Gondola,3.17627673138478
+2023,Hampaturi,Otros,0.485375487682857
+2023,Zongo,No sale,7.8282674836384
+2023,Zongo,A pie,68.1120899248776
+2023,Zongo,Minibus,8.1394845807598
+2023,Zongo,Trufi,3.01424215634709
+2023,Zongo,Micro,0
+2023,Zongo,Teleférico,0.281903519936383
+2023,Zongo,PumaKatari,0
+2023,Zongo,Radio taxi / Taxi,1.03263713284585
+2023,Zongo,Privado,4.32709328640961
+2023,Zongo,Bicicleta,0.0925556393418811
+2023,Zongo,Motocicleta,1.78685425730702
+2023,Zongo,Gondola,5.12349902952699
+2023,Zongo,Otros,0.261372989009613

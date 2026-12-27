@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c610-control-de-vectores-en-desratizacion-desinsectacion-y-desinfeccion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1286,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c610-control-de-vectores-en-desratizacion-desinsectacion-y-desinfeccion/data.csv",
+      "target_sha256": "26a2243c14402bec55aac6a79689fa746f4603d144586d9a1f0c37ca8dfe75d1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

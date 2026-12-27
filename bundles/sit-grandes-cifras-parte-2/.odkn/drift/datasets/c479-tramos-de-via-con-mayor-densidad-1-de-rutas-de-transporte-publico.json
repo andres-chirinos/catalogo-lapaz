@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c479-tramos-de-via-con-mayor-densidad-1-de-rutas-de-transporte-publico",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2383,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 63
+      },
+      "target_ref": "nodes/c479-tramos-de-via-con-mayor-densidad-1-de-rutas-de-transporte-publico/data.csv",
+      "target_sha256": "923d16397d978eb7ab5a51fe948db74a6e60e6b589be5bdb8d202b6ca73c5336"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

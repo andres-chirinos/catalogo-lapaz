@@ -1,0 +1,21 @@
+name: c435-longitud-de-reparacion-en-canalizaciones-segun-macrodistrito
+title: LONGITUD DE REPARACIÓN EN CANALIZACIONES SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LONGITUD DE REPARACIÓN EN CANALIZACIONES
+  SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En metros lineales). Fuente: Secretaría
+  Municipal de Resiliencia y Gestión de Vulnerabilidades - Dirección de Reducción
+  del Riesgo de Desastres.'
+resources:
+- name: c435-longitud-de-reparacion-en-canalizaciones-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

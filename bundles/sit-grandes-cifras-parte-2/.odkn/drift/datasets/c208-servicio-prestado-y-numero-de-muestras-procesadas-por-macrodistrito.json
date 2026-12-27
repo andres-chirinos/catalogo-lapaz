@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c208-servicio-prestado-y-numero-de-muestras-procesadas-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3232,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 99
+      },
+      "target_ref": "nodes/c208-servicio-prestado-y-numero-de-muestras-procesadas-por-macrodistrito/data.csv",
+      "target_sha256": "d21169dacc73ac2497fbbc6593803ce7e05f63e30a324478e9c36231de9d70c3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c486-personas-capacitadas-en-temas-ambientales-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2573,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c486-personas-capacitadas-en-temas-ambientales-segun-macrodistrito/data.csv",
+      "target_sha256": "b8c425a199eba83d3ec82af5f5f4f7134f7cd36c14cabe519fa692a532e56d51"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c376-vendedores-en-mercados-por-rubro-de-venta-segun-macrodistrito-y-distri",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 40007,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 320
+      },
+      "target_ref": "nodes/c376-vendedores-en-mercados-por-rubro-de-venta-segun-macrodistrito-y-distri/data.csv",
+      "target_sha256": "9c34e124e897d63a18cdeb2a0773fe35f32bcc1626080b725fec1beb3ed8545d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

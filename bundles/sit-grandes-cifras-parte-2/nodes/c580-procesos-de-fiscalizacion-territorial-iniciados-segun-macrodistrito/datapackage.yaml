@@ -1,0 +1,20 @@
+name: c580-procesos-de-fiscalizacion-territorial-iniciados-segun-macrodistrito
+title: PROCESOS DE FISCALIZACIÓN TERRITORIAL INICIADOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROCESOS DE FISCALIZACIÓN DE
+  OBRAS REALIZADAS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de procesos).
+  Fuente: Subalcaldías.'
+resources:
+- name: c580-procesos-de-fiscalizacion-territorial-iniciados-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c189-gastos-de-administracion-e-inversion-ejecutados-la-agencia-por-el-bien",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3397,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 63
+      },
+      "target_ref": "nodes/c189-gastos-de-administracion-e-inversion-ejecutados-la-agencia-por-el-bien/data.csv",
+      "target_sha256": "6539880f4241f2164a3de4b2628e805b331bdddd3e90cb5264803fa922ec6143"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

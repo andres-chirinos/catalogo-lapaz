@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c364-ejecucion-presupuestaria-por-tipo-de-gasto",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2820,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c364-ejecucion-presupuestaria-por-tipo-de-gasto/data.csv",
+      "target_sha256": "bb5e97ba9135a965a9c78818439d8e98ff8fe25cc73c91a7ee31181aa9faf9ed"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

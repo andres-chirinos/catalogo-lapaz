@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c410-personas-que-asistieron-a-espectaculos-culturales-segun-espacio-esceni",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2957,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c410-personas-que-asistieron-a-espectaculos-culturales-segun-espacio-esceni/data.csv",
+      "target_sha256": "7ed2756dbbc22f76694b7478260c9f7038e7128660cce327d2fdb428e90be9bb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

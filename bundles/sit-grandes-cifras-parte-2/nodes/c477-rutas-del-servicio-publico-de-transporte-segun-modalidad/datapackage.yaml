@@ -1,0 +1,21 @@
+name: c477-rutas-del-servicio-publico-de-transporte-segun-modalidad
+title: RUTAS DEL SERVICIO PÚBLICO DE TRANSPORTE SEGÚN MODALIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RUTAS DEL SERVICIO PÚBLICO DE
+  TRANSPORTE SEGÚN MODALIDAD, 2021 (p). Unidad: (En número de rutas). Fuente: Secretaría
+  Municipal de Movilidad y Seguridad Ciudadana - Dirección de Planificación y Regulación
+  de la Movilidad.'
+resources:
+- name: c477-rutas-del-servicio-publico-de-transporte-segun-modalidad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MODALIDAD
+      type: string
+    - name: valor
+      type: string

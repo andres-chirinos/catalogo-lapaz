@@ -1,0 +1,20 @@
+name: c162-hospitales-y-centros-de-salud-por-niveles-de-atencion
+title: HOSPITALES Y CENTROS DE SALUD POR NIVELES DE ATENCIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: HOSPITALES Y CENTROS DE SALUD
+  POR NIVELES DE ATENCIÓN, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c162-hospitales-y-centros-de-salud-por-niveles-de-atencion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: NIVEL DE ATENCIÓN (1)
+      type: string
+    - name: valor
+      type: string

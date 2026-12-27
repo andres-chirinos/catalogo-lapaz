@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c137-casos-iniciados-en-defensorias-de-la-ninez-y-adolescencia-segun-macrod",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2578,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c137-casos-iniciados-en-defensorias-de-la-ninez-y-adolescencia-segun-macrod/data.csv",
+      "target_sha256": "66d90bef772c15edc4ee2dde335fbe2ac5ec31372c63fbbb94409b1c83d7ad6e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c473-intervenciones-y-tareas-de-apoyo-a-inspecciones-en-los-operativos-de-c",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1545,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 88
+      },
+      "target_ref": "nodes/c473-intervenciones-y-tareas-de-apoyo-a-inspecciones-en-los-operativos-de-c/data.csv",
+      "target_sha256": "db34c5d824f4c25d71df07ce1fb637e863e6b9d56d650b85fae55216380c1b80"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

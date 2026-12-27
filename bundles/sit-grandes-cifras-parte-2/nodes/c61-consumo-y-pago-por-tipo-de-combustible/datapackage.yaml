@@ -1,0 +1,22 @@
+name: c61-consumo-y-pago-por-tipo-de-combustible
+title: CONSUMO Y PAGO POR TIPO DE COMBUSTIBLE
+description: 'CONSUMO Y PAGO POR TIPO DE COMBUSTIBLE. Unidad: (En litros y bolivianos).
+  Fuente: Secretaría Municipal de Administración y Finanzas - Dirección de Administración
+  General.'
+resources:
+- name: c61-consumo-y-pago-por-tipo-de-combustible
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

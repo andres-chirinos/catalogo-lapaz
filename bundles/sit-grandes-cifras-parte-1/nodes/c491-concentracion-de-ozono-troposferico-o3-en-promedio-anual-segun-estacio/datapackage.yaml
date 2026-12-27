@@ -1,0 +1,21 @@
+name: c491-concentracion-de-ozono-troposferico-o3-en-promedio-anual-segun-estacio
+title: CONCENTRACIÓN DE OZONO TROPOSFÉRICO (O3) EN PROMEDIO ANUAL SEGÚN ESTACIÓN DE
+  MONITOREO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONCENTRACIÓN DE OZONO TROPOSFÉRICO
+  (O3) EN PROMEDIO ANUAL SEGÚN ESTACIÓN DE MONITOREO, 2010 - 2021 (p). Unidad: (En
+  μgO3/m3). Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c491-concentracion-de-ozono-troposferico-o3-en-promedio-anual-segun-estacio
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESTACIÓN DE MONITOREO
+      type: string
+    - name: valor
+      type: string

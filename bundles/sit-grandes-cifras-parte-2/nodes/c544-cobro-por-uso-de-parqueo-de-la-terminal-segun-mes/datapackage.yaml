@@ -1,0 +1,22 @@
+name: c544-cobro-por-uso-de-parqueo-de-la-terminal-segun-mes
+title: COBRO POR USO DE PARQUEO DE LA TERMINAL SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: COBRO POR USO DE PARQUEO DE LA
+  TERMINAL SEGÚN MES, 2015 - 2021 (p). Unidad: (En número de vehículos y en bolivianos).
+  Fuente: Entidad Descentralizada Municipal Terminal de Buses La Paz.'
+resources:
+- name: c544-cobro-por-uso-de-parqueo-de-la-terminal-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

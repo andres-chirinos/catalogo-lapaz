@@ -1,0 +1,23 @@
+name: c171-solicitud-de-atencion-y-traslado-sema-165-segun-origen-de-llamada-gest
+title: SOLICITUD DE ATENCIÓN Y TRASLADO SEMA 165, SEGÚN ORIGEN DE LLAMADA, GESTIONES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SOLICITUD DE ATENCIÓN Y TRASLADO
+  SEMA 165, SEGÚN ORIGEN DE LLAMADA, GESTIONES 2010 - 2021 (p). Unidad: (En número
+  y porcentaje). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de
+  Salud y Deportes.'
+resources:
+- name: c171-solicitud-de-atencion-y-traslado-sema-165-segun-origen-de-llamada-gest
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ORIGEN DE LAS SOLICITUDES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,22 @@
+name: c150-programas-de-deporte-formativo-1-por-actividad
+title: PROGRAMAS DE DEPORTE FORMATIVO (1) POR ACTIVIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: BENEFICIARIOS DE LOS PROGRAMAS
+  DE DEPORTE FORMATIVO (1), 2010 - 2021 (p). Unidad: (En número de actividades y personas).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c150-programas-de-deporte-formativo-1-por-actividad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

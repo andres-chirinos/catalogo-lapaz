@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c305-tipo-de-transporte-que-utilizan-las-personas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10417,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 260
+      },
+      "target_ref": "nodes/c305-tipo-de-transporte-que-utilizan-las-personas-segun-macrodistrito/data.csv",
+      "target_sha256": "3e10598b3157bc4c60a1a4a827cd32939a92e080d1c3afd6d772a19263f8d569"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

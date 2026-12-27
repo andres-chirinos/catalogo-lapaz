@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c115-ninos-y-ninas-atendidos-en-los-centros-de-dia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 14537,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 360
+      },
+      "target_ref": "nodes/c115-ninos-y-ninas-atendidos-en-los-centros-de-dia/data.csv",
+      "target_sha256": "1d1f226515ddeb3a1dbdb9db1c8418598b7e70f4860a559da61fb2f8bdead738"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

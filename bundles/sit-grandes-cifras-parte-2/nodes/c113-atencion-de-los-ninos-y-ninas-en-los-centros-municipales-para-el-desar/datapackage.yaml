@@ -1,0 +1,24 @@
+name: c113-atencion-de-los-ninos-y-ninas-en-los-centros-municipales-para-el-desar
+title: ATENCIÓN DE LOS NIÑOS Y NIÑAS EN LOS CENTROS MUNICIPALES PARA EL DESARROLLO
+  INFANTIL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NIÑAS Y NIÑOS ATENDIDOS EN LOS
+  CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL(1), 2010 - 2021 (p). Unidad: (En
+  número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención
+  Social Integral.'
+resources:
+- name: c113-atencion-de-los-ninos-y-ninas-en-los-centros-municipales-para-el-desar
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

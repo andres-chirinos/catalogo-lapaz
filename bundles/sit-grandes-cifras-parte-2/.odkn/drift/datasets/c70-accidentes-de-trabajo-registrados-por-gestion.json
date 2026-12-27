@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c70-accidentes-de-trabajo-registrados-por-gestion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 251,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c70-accidentes-de-trabajo-registrados-por-gestion/data.csv",
+      "target_sha256": "a723eb18043d4462a7a318adcf0b053d593eb413d9215e91aa5c234929c73e6f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

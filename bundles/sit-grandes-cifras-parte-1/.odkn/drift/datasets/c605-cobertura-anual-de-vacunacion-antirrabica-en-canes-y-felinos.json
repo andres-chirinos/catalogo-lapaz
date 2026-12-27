@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c605-cobertura-anual-de-vacunacion-antirrabica-en-canes-y-felinos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 835,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c605-cobertura-anual-de-vacunacion-antirrabica-en-canes-y-felinos/data.csv",
+      "target_sha256": "bad1a9e3c46bc251f360be89c6968a4e036286ff6c390a753aa054ad892edc13"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,23 @@
+name: c297-recursos-programados-por-el-fondo-de-atencion-ciudadana-segun-macrodis
+title: RECURSOS PROGRAMADOS POR EL FONDO DE ATENCIÓN CIUDADANA SEGÚN MACRODISTRITO
+description: 'RECURSOS PROGRAMADOS POR EL FONDO DE ATENCIÓN CIUDADANA SEGÚN MACRODISTRITO.
+  Unidad: (En miles de bolivianos). Fuente: Secretaría Municipal de Planificación
+  - Dirección de Investigación, Información y Estadísticas Municipales - Línea Base
+  Histórica de Inversión Municipal.'
+resources:
+- name: c297-recursos-programados-por-el-fondo-de-atencion-ciudadana-segun-macrodis
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

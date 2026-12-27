@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c580-procesos-de-fiscalizacion-territorial-iniciados-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2305,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c580-procesos-de-fiscalizacion-territorial-iniciados-segun-macrodistrito/data.csv",
+      "target_sha256": "21c7e9f2e3f7d86eb9f4281ad3aeb8b858bfca230db4a633d0114b26f67a4624"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

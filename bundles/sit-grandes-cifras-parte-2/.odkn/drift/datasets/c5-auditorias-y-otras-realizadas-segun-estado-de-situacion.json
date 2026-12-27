@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c5-auditorias-y-otras-realizadas-segun-estado-de-situacion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 759,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c5-auditorias-y-otras-realizadas-segun-estado-de-situacion/data.csv",
+      "target_sha256": "3bead017a15bf805a90b4ca394a4e52a7ef25a7f88c826a7eed8c9148224865a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

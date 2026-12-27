@@ -1,0 +1,20 @@
+name: c63-aspirantes-a-la-carrera-administrativa-municipal-cam
+title: ASPIRANTES A LA CARRERA ADMINISTRATIVA MUNICIPAL (CAM)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ASPIRANTES A LA CARRERA ADMINISTRATIVA
+  MUNICIPAL (CAM) 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Ejecutiva
+  Municipal - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c63-aspirantes-a-la-carrera-administrativa-municipal-cam
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MODALIDAD
+      type: string
+    - name: valor
+      type: string

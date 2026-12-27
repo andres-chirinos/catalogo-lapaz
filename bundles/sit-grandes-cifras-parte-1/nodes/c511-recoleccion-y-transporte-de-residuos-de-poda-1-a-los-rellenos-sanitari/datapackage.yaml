@@ -1,0 +1,22 @@
+name: c511-recoleccion-y-transporte-de-residuos-de-poda-1-a-los-rellenos-sanitari
+title: RECOLECCIÓN Y TRANSPORTE DE RESIDUOS DE PODA (1), A LOS RELLENOS SANITARIOS
+  DE MALLASA, NUEVO JARDIN ALPACOMA Y SAK´A CHURU
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECOLECCIÓN Y TRANSPORTE DE RESIDUOS
+  DE PODA (1), A LOS RELLENOS SANITARIOS DE MALLASA, NUEVO JARDIN ALPACOMA Y SAK´A
+  CHURU, SEGÚN MES, 2011 - 2021 (p). Unidad: (En toneladas). Fuente: Fuente: Sistema
+  de Regulación y Supervisión Municipal.'
+resources:
+- name: c511-recoleccion-y-transporte-de-residuos-de-poda-1-a-los-rellenos-sanitari
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

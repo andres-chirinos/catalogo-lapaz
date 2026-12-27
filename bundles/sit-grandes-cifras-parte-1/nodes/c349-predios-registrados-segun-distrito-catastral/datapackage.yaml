@@ -1,0 +1,20 @@
+name: c349-predios-registrados-segun-distrito-catastral
+title: PREDIOS REGISTRADOS SEGÚN DISTRITO CATASTRAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PREDIOS REGISTRADOS SEGÚN DISTRITO
+  CATASTRAL, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de
+  Planificación - Autoridad Catastral Municipal.'
+resources:
+- name: c349-predios-registrados-segun-distrito-catastral
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO CATASTRAL
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c283-unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodist",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3612,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c283-unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodist/data.csv",
+      "target_sha256": "53541d2a1e52611abcd0f32f54f7f2aebbdae2763daa4d5b11325918bfd60e12"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c307-inversion-programada-y-ejecutada-en-alquiler-de-maquinaria",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 677,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c307-inversion-programada-y-ejecutada-en-alquiler-de-maquinaria/data.csv",
+      "target_sha256": "57171c2c87438713e0714c38496e772f2d2a375973f545e6a26904301e1ac97f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c542-recaudacion-total-de-la-terminal-de-buses-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4257,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c542-recaudacion-total-de-la-terminal-de-buses-segun-mes/data.csv",
+      "target_sha256": "867f61415335c6fe6475bf33fcdd5b8410c78663776ba36fd879aa072568dbd1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

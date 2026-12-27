@@ -1,0 +1,24 @@
+name: c154-asociaciones-deportivas-beneficiadas-con-medallas-trofeos-material-dep
+title: ASOCIACIONES DEPORTIVAS BENEFICIADAS CON MEDALLAS, TROFEOS, MATERIAL DEPORTIVO
+  Y PRENDAS DEPORTIVAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ASOCIACIONES DEPORTIVAS BENEFICIADAS
+  CON MEDALLAS, TROFEOS, MATERIAL DEPORTIVO Y PRENDAS DEPORTIVAS, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Secretaría Municipal de Desarrollo Humano - Dirección
+  de Salud y Deportes.'
+resources:
+- name: c154-asociaciones-deportivas-beneficiadas-con-medallas-trofeos-material-dep
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ASOCIACIÓN
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

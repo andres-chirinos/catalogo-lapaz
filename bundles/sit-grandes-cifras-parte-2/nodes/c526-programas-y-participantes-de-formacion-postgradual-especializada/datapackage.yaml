@@ -1,0 +1,20 @@
+name: c526-programas-y-participantes-de-formacion-postgradual-especializada
+title: PROGRAMAS Y PARTICIPANTES DE FORMACIÓN POSTGRADUAL ESPECIALIZADA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROGRAMAS Y PARTICIPANTES DE
+  FORMACIÓN POSTGRADUAL ESPECIALIZADA, 2010 - 2018. Unidad: (En número). Fuente: Secretaría
+  Ejecutiva Municipal - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c526-programas-y-participantes-de-formacion-postgradual-especializada
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: INSTITUCIÓN EJECUTORA
+      type: string
+    - name: Nº DE PROGRAMAS/EVENTOS
+      type: string
+    - name: Nº DE PARTICIPANTES
+      type: string

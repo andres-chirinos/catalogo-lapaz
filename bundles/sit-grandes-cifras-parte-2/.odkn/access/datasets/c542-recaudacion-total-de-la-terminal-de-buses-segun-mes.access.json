@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c542-recaudacion-total-de-la-terminal-de-buses-segun-mes",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c542-recaudacion-total-de-la-terminal-de-buses-segun-mes/data.csv",
+      "contract_ref": "nodes/c542-recaudacion-total-de-la-terminal-de-buses-segun-mes/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-542",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/542",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/542",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c542-recaudacion-total-de-la-terminal-de-buses-segun-mes/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

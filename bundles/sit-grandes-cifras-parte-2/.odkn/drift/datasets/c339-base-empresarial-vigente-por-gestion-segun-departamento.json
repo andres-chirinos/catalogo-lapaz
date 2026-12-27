@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c339-base-empresarial-vigente-por-gestion-segun-departamento",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5663,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c339-base-empresarial-vigente-por-gestion-segun-departamento/data.csv",
+      "target_sha256": "96278e903e3f49b7f8aeb928411b327858692c45068e8d128bc9f74c3a6ac5a5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

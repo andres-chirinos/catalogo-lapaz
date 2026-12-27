@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c621-instrumentos-de-administracion-territorial-aprobadas-segun-macrodistri",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2048,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c621-instrumentos-de-administracion-territorial-aprobadas-segun-macrodistri/data.csv",
+      "target_sha256": "6fe4b62057c2264307ddfd0aa8fcf646bced129383b4f757260ae90f60e0dcd2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

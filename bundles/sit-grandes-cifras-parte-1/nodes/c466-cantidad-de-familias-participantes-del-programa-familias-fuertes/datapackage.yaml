@@ -1,0 +1,21 @@
+name: c466-cantidad-de-familias-participantes-del-programa-familias-fuertes
+title: CANTIDAD DE FAMILIAS PARTICIPANTES DEL PROGRAMA FAMILIAS FUERTES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE FAMILIAS PARTICIPANTES
+  DEL PROGRAMA FAMILIAS FUERTES, 2016 - 2021 (p). Unidad: (En cantidad de familias).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana.'
+resources:
+- name: c466-cantidad-de-familias-participantes-del-programa-familias-fuertes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

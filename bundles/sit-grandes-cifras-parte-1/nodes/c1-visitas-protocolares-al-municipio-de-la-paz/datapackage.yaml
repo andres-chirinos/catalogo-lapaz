@@ -1,0 +1,20 @@
+name: c1-visitas-protocolares-al-municipio-de-la-paz
+title: VISITAS PROTOCOLARES AL MUNICIPIO DE LA PAZ
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VISITAS PROTOCOLARES AL MUNICIPIO
+  DE LA PAZ, 2010 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde Municipal
+  - Unidad de Gabinete.'
+resources:
+- name: c1-visitas-protocolares-al-municipio-de-la-paz
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

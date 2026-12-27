@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c43-asociaciones-estrategicas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1525,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c43-asociaciones-estrategicas/data.csv",
+      "target_sha256": "1da875179b640c102e885349586a679541e5a085b7dd5af36f824d568aec293a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

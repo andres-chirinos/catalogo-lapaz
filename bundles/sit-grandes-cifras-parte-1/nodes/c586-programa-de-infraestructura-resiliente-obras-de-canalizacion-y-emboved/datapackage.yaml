@@ -1,0 +1,22 @@
+name: c586-programa-de-infraestructura-resiliente-obras-de-canalizacion-y-emboved
+title: PROGRAMA DE INFRAESTRUCTURA RESILIENTE OBRAS DE CANALIZACIÓN Y EMBOVEDADOS
+  SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROGRAMA DE DRENAJE PLUVIAL OBRAS
+  DE CANALIZACIÓN Y EMBOVEDADOS SEGÚN MACRODISTRITO, 2011 - 2021 (p). Unidad: (En
+  metros lineales). Fuente: Secretaría Municipal de Resiliencia y Gestión de Vulnerabilidades
+  - Programa de Infraestructura Resiliente.'
+resources:
+- name: c586-programa-de-infraestructura-resiliente-obras-de-canalizacion-y-emboved
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

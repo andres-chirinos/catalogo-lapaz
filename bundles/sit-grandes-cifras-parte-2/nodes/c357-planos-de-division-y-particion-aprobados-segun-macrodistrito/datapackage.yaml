@@ -1,0 +1,20 @@
+name: c357-planos-de-division-y-particion-aprobados-segun-macrodistrito
+title: PLANOS DE DIVISIÓN Y PARTICIÓN APROBADOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PLANOS DE DIVISIÓN Y PARTICIÓN
+  APROBADOS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Desarrollo y Administración Territorial.'
+resources:
+- name: c357-planos-de-division-y-particion-aprobados-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

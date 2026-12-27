@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c343-inversion-programada-y-ejecutada-en-cultura-ciudadana",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 657,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c343-inversion-programada-y-ejecutada-en-cultura-ciudadana/data.csv",
+      "target_sha256": "be79f2fc170912beac481f5520d105d9ae5e760e15926e3713c5ebb85c6596cf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

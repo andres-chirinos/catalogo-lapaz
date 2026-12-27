@@ -1,0 +1,20 @@
+name: c200-luminarias-reacondicionadas-1-e-instaladas-segun-macrodistrito
+title: LUMINARIAS REACONDICIONADAS (1) E INSTALADAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LUMINARIAS REACONDICIAONADAS
+  E INSTALADAS (1) SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de luminarias).
+  Fuente: Secretaría Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c200-luminarias-reacondicionadas-1-e-instaladas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

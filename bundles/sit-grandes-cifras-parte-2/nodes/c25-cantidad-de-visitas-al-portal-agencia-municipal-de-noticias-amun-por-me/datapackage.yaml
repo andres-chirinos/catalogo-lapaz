@@ -1,0 +1,20 @@
+name: c25-cantidad-de-visitas-al-portal-agencia-municipal-de-noticias-amun-por-me
+title: CANTIDAD DE VISITAS AL PORTAL AGENCIA MUNICIPAL DE NOTICIAS (AMUN) POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE VISITAS EN PORTAL AGENCIA
+  MUNICIPAL DE NOTICIAS (AMN) POR MES, 2019 - 2021 (p). Unidad: (En número). Fuente:
+  Despacho Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c25-cantidad-de-visitas-al-portal-agencia-municipal-de-noticias-amun-por-me
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c301-inversion-programada-y-ejecutada-en-asfaltos
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN ASFALTOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN ASFALTOS, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c301-inversion-programada-y-ejecutada-en-asfaltos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INVERSIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c373-licencias-de-funcionamiento-emitidas-segun-macrodistrito
+title: LICENCIAS DE FUNCIONAMIENTO EMITIDAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LICENCIAS DE FUNCIONAMIENTO EMITIDAS
+  SEGÚN MACRODISTRITOS, 2010 - 2021 (p). Unidad: (En número de licencias). Fuente:
+  Secretaría Ejecutiva Municipal - Dirección de Actividades Económicas, Promoción
+  de Inversión y Turismo.'
+resources:
+- name: c373-licencias-de-funcionamiento-emitidas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

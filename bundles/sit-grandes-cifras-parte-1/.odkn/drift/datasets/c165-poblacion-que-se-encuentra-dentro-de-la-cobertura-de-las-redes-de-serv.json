@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c165-poblacion-que-se-encuentra-dentro-de-la-cobertura-de-las-redes-de-serv",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2418,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c165-poblacion-que-se-encuentra-dentro-de-la-cobertura-de-las-redes-de-serv/data.csv",
+      "target_sha256": "09b310c3b1c5bb026528e1e256b653418bfca4c4c550b3e2f142c6f5784de81b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

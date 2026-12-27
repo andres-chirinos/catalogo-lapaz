@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c286-inversion-programada-y-ejecutada-en-seguridad-ciudadana",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 653,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 30
+      },
+      "target_ref": "nodes/c286-inversion-programada-y-ejecutada-en-seguridad-ciudadana/data.csv",
+      "target_sha256": "37ae5696e7de3030a5ce3e8c4d8006006165ee16d9967b04062cfef27e05ce2b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

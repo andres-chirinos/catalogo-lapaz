@@ -1,0 +1,20 @@
+name: c33-gastos-de-mantenimiento-del-cementerio-segun-mes
+title: GASTOS DE MANTENIMIENTO DEL CEMENTERIO SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GASTOS DE MANTENIMIENTO DEL CEMENTERIO
+  SEGÚN MES, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Entidad Descentralizada
+  Municipal de Cementerios de La Paz.'
+resources:
+- name: c33-gastos-de-mantenimiento-del-cementerio-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

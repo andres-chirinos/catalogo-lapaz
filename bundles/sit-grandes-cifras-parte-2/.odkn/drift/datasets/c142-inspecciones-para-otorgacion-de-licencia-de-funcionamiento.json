@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c142-inspecciones-para-otorgacion-de-licencia-de-funcionamiento",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2838,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c142-inspecciones-para-otorgacion-de-licencia-de-funcionamiento/data.csv",
+      "target_sha256": "875b0e392af34a5d884e8b71d3499a31d9bc57d16e286141ea39078790ecde41"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

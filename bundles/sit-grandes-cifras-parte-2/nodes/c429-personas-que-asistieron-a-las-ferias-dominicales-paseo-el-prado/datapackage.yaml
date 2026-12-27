@@ -1,0 +1,20 @@
+name: c429-personas-que-asistieron-a-las-ferias-dominicales-paseo-el-prado
+title: PERSONAS QUE ASISTIERON A LAS FERIAS DOMINICALES, PASEO EL PRADO
+description: 'MUNICIPIO DE LA PAZ: PERSONAS QUE ASISTIERON A LAS FERIAS DOMINICALES,
+  PASEO EL PRADO 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Culturas - Dirección de Producción de la Diversidad Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c429-personas-que-asistieron-a-las-ferias-dominicales-paseo-el-prado
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: FERIAS DOMINICALES
+      type: string
+    - name: valor
+      type: string

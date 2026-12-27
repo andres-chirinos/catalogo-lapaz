@@ -1,0 +1,20 @@
+name: c22-transmisiones-institucionales-realizadas-mediante-redes-sociales-por-me
+title: TRANSMISIONES INSTITUCIONALES REALIZADAS MEDIANTE REDES SOCIALES POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TRANSMISIONES INSTITUCIONALES
+  REALIZADAS POR REDES SOCIALES 2017 - 2021 (p). Unidad: (En número). Fuente: Despacho
+  Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c22-transmisiones-institucionales-realizadas-mediante-redes-sociales-por-me
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

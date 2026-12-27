@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c559-ingresos-percibidos-por-concepto-de-la-administracion-de-parques",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 352,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c559-ingresos-percibidos-por-concepto-de-la-administracion-de-parques/data.csv",
+      "target_sha256": "154967c6772191ee332a07e73d6070271cb056422a8cf29587b08d63bcff7862"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,20 @@
+name: c498-cumplimiento-de-las-metas-de-recaudacion-por-impuestos
+title: CUMPLIMIENTO DE LAS METAS DE RECAUDACIÓN POR IMPUESTOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CUMPLIMIENTO DE LAS METAS DE
+  RECAUDACIÓN POR IMPUESTOS, 2010 - 2021 (p). Unidad: (En bolivianos y porcentaje).
+  Fuente: Administración Tributaria Municipal.'
+resources:
+- name: c498-cumplimiento-de-las-metas-de-recaudacion-por-impuestos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

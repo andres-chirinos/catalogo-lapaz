@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c517-importe-correspondiente-a-penalidades-ejecutadas-por-empresa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13378,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 304
+      },
+      "target_ref": "nodes/c517-importe-correspondiente-a-penalidades-ejecutadas-por-empresa/data.csv",
+      "target_sha256": "5997aa7d35a201fb72bb31a48cc7cae33f4f848836a40965aae5fd75e846b07b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

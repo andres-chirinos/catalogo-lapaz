@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c55-activos-fijos-segun-tipo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 14748,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 288
+      },
+      "target_ref": "nodes/c55-activos-fijos-segun-tipo/data.csv",
+      "target_sha256": "019707b7941a74854a751722255c2fe17fc2acf73cbdd5e2efc5184fa5ed71f9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

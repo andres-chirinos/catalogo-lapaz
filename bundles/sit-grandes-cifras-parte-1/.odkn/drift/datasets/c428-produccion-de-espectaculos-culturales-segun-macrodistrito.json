@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c428-produccion-de-espectaculos-culturales-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9645,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 288
+      },
+      "target_ref": "nodes/c428-produccion-de-espectaculos-culturales-segun-macrodistrito/data.csv",
+      "target_sha256": "a2a8d542fe5a3508709b54b871bed1d8b09246aed321b74885b344e55f641b24"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

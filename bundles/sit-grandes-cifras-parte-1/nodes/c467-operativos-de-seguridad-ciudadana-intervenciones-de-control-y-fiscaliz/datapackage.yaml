@@ -1,0 +1,23 @@
+name: c467-operativos-de-seguridad-ciudadana-intervenciones-de-control-y-fiscaliz
+title: OPERATIVOS DE SEGURIDAD CIUDADANA - INTERVENCIONES DE CONTROL Y FISCALIZACIÓN
+  A ACTIVIDADES ECONÓMICAS DE EXPENDIO Y CONSUMO DE BEBIDAS ALCOHÓLICAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: OPERATIVOS DE SEGURIDAD CIUDADANA
+  - INTERVENCIONES DE CONTROL Y FISCALIZACIÓN A ACTIVIDADES ECONÓMICAS DE EXPENDIO
+  Y CONSUMO DE BEBIDAS ALCOHÓLICAS, 2010 - 2020. Unidad: (En número de intervenciones).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana - Unidad de Prevención Situacional.'
+resources:
+- name: c467-operativos-de-seguridad-ciudadana-intervenciones-de-control-y-fiscaliz
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

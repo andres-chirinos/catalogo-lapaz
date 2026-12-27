@@ -1,0 +1,22 @@
+name: c189-gastos-de-administracion-e-inversion-ejecutados-la-agencia-por-el-bien
+title: GASTOS DE ADMINISTRACIÓN E INVERSIÓN EJECUTADOS LA AGENCIA POR EL BIEN COMÚN,
+  SEGÚN FUENTE DE FINANCIAMIENTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GASTOS DE ADMINISTRACIÓN E INVERSIÓN
+  EJECUTADOS POR EL PROGRAMA BARRIOS DE VERDAD Y DE MIL COLORES SEGÚN FUENTE DE FINANCIAMIENTO,
+  2005 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Municipal de Infraestructura
+  Pública.'
+resources:
+- name: c189-gastos-de-administracion-e-inversion-ejecutados-la-agencia-por-el-bien
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: FUENTE DE FINANCIAMIENTO
+      type: string
+    - name: valor
+      type: string

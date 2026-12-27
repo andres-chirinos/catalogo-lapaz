@@ -1,0 +1,22 @@
+name: c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist
+title: VENDEDORES DE MERCADOS REGISTRADOS POR SEXO, SEGÚN MACRODISTRITO Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VENDEDORES DE MERCADOS REGISTRADOS
+  POR SEXO, SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Despacho Alcalde Municipal - Dirección Municipal de Gobernabilidad.'
+resources:
+- name: c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

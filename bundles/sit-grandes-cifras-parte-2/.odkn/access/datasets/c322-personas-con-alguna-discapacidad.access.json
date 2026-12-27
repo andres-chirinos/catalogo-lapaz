@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c322-personas-con-alguna-discapacidad",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c322-personas-con-alguna-discapacidad/data.csv",
+      "contract_ref": "nodes/c322-personas-con-alguna-discapacidad/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-322",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/322",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/322",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c322-personas-con-alguna-discapacidad/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

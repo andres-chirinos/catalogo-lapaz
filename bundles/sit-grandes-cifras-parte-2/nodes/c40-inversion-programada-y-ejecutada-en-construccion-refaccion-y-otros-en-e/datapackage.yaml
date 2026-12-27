@@ -1,0 +1,21 @@
+name: c40-inversion-programada-y-ejecutada-en-construccion-refaccion-y-otros-en-e
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN CONSTRUCCIÓN, REFACCIÓN Y OTROS EN EL ZOOLÓGICO
+  MUNICIPAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN CONSTRUCCIÓN, REFACCIÓN Y OTROS EN EL ZOOLÓGICO MUNICIPAL, 2010 - 2021 (p). Unidad:
+  (En bolivianos). Fuente: Bioparque Municipal Vesty Pakos.'
+resources:
+- name: c40-inversion-programada-y-ejecutada-en-construccion-refaccion-y-otros-en-e
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

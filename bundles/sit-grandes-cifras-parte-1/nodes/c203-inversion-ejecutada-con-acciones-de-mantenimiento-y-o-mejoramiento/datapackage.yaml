@@ -1,0 +1,20 @@
+name: c203-inversion-ejecutada-con-acciones-de-mantenimiento-y-o-mejoramiento
+title: INVERSIÓN EJECUTADA CON ACCIONES DE MANTENIMIENTO Y/O MEJORAMIENTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN EJECUTADA EN MEJORAMIENTO
+  INTEGRAL DE BARRIOS, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c203-inversion-ejecutada-con-acciones-de-mantenimiento-y-o-mejoramiento
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

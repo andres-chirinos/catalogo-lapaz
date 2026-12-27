@@ -1,0 +1,22 @@
+name: c27-recaudacion-por-autorizaciones-de-casetas-depositos-kioscos-y-espacios
+title: RECAUDACIÓN POR AUTORIZACIONES DE CASETAS, DEPÓSITOS, KIOSCOS Y ESPACIOS EN
+  LA TERMINAL DE BUSES LA PAZ SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIÓN POR AUTORIZACIONES
+  DE CASETAS, DEPÓSITOS, KIOSCOS Y ESPACIOS EN LA TERMINAL DE BUSES LA PAZ SEGÚN MES,
+  2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Entidad Descentralizada Municipal
+  Terminal de Buses La Paz.'
+resources:
+- name: c27-recaudacion-por-autorizaciones-de-casetas-depositos-kioscos-y-espacios
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

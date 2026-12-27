@@ -1,0 +1,20 @@
+name: c550-inversion-programada-y-ejecutada-en-la-terminal-de-buses-minasa
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN LA TERMINAL DE BUSES MINASA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN LA TERMINAL DE BUSES MINASA, 2016 - 2021 (p). Unidad: (En bolivianos). Fuente:
+  Entidad Descentralizada Municipal Terminal de Buses La Paz - Terminal Minasa.'
+resources:
+- name: c550-inversion-programada-y-ejecutada-en-la-terminal-de-buses-minasa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

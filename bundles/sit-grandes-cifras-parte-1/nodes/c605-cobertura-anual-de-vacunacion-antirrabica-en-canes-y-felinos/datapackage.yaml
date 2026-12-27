@@ -1,0 +1,21 @@
+name: c605-cobertura-anual-de-vacunacion-antirrabica-en-canes-y-felinos
+title: COBERTURA ANUAL DE VACUNACION ANTIRRABICA EN CANES Y FELINOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: COBERTURA DE LA VACUNACION ANTIRRABICA
+  ANUAL, 2010-2022 (p). Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo
+  Humano -Dirección de Atención Social Integral -Unidad de Atención Integral de Animales
+  y Zoonosis.'
+resources:
+- name: c605-cobertura-anual-de-vacunacion-antirrabica-en-canes-y-felinos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

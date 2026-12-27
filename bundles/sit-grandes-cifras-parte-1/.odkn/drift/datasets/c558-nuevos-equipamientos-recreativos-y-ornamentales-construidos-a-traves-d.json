@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c558-nuevos-equipamientos-recreativos-y-ornamentales-construidos-a-traves-d",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1892,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c558-nuevos-equipamientos-recreativos-y-ornamentales-construidos-a-traves-d/data.csv",
+      "target_sha256": "4ef9d27548cacf2487d3de03519aa49c797ef9b24ddc2e50cebdcd68bc0d4137"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+name: c388-inversion-programada-y-ejecutada-en-reordenamiento-del-comercio-en-via
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN REORDENAMIENTO DEL COMERCIO EN VÍAS PÚBLICAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN REORDENAMIENTO DEL COMERCIO EN VÍAS PÚBLICAS, 2010 - 2021 (p). Unidad: (En bolivianos).
+  Fuente: Secretaría Municipal de Desarrollo Económico - Dirección de Actividades
+  Económicas y Mercados.'
+resources:
+- name: c388-inversion-programada-y-ejecutada-en-reordenamiento-del-comercio-en-via
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

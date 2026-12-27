@@ -1,0 +1,24 @@
+name: c187-equipamientos-socio-comunitarios-construidos-en-barrios-de-mil-colores
+title: EQUIPAMIENTOS SOCIO-COMUNITARIOS CONSTRUIDOS EN BARRIOS DE MIL COLORES, SEGÚN
+  NÚMERO DE PLANTAS (1)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASAS COMUNALES CONSTRUIDAS POR
+  EL PROGRAMA BARRIOS DE VERDAD Y DE MIL COLORES (1), SEGÚN NÚMERO DE PLANTAS, 2006
+  - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Infraestructura
+  Pública.'
+resources:
+- name: c187-equipamientos-socio-comunitarios-construidos-en-barrios-de-mil-colores
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: BARRIO
+      type: string
+    - name: NÚMERO DE PLANTAS
+      type: string
+    - name: GESTIÓN
+      type: string

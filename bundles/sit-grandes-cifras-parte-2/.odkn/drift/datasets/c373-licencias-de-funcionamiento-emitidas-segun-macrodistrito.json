@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c373-licencias-de-funcionamiento-emitidas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3725,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 176
+      },
+      "target_ref": "nodes/c373-licencias-de-funcionamiento-emitidas-segun-macrodistrito/data.csv",
+      "target_sha256": "16a06160385ea92300cb325ca47dc824317c8030db2ab7b106212e9e3db329c2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

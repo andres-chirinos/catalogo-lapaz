@@ -1,0 +1,65 @@
+gestion,ESTACIÓN DE MONITOREO,valor
+2010,"['Tránsito', 'TR']",55
+2010,"['Cotahuma', 'CH']",60
+2010,"['Cota Cota', 'CC']",40
+2010,"['Villa Fátima', 'VF']",49
+2011,"['Tránsito', 'TR']",36
+2011,"['Cotahuma', 'CH']",57
+2011,"['Cota Cota', 'CC']",34
+2011,"['Villa Fátima', 'VF']",39
+2012,"['Tránsito', 'TR']",71
+2012,"['Cotahuma', 'CH']",55
+2012,"['Cota Cota', 'CC']",35
+2012,"['Villa Fátima', 'VF']",36
+2013,"['Tránsito', 'TR']",66.733467556234
+2013,"['Cotahuma', 'CH']",n.d.
+2013,"['Cota Cota', 'CC']",31.117425067428
+2013,"['Villa Fátima', 'VF']",42.821196590588
+2014,"['Tránsito', 'TR']",44.28221986454
+2014,"['Cotahuma', 'CH']",n.d.
+2014,"['Cota Cota', 'CC']",23.696797097118
+2014,"['Villa Fátima', 'VF']",33.391546864255
+2015,"['Tránsito', 'TR']",33
+2015,"['Cotahuma', 'CH']",n.d.
+2015,"['Cota Cota', 'CC']",40
+2015,"['Villa Fátima', 'VF']",36
+2016,"['Tránsito', 'TR']",34.843543320106
+2016,"['Cotahuma', 'CH']",n.d.
+2016,"['Cota Cota', 'CC']",24.725673814943
+2016,"['Villa Fátima', 'VF']",28.19120989506
+2017,"['Tránsito', 'TR']",44
+2017,"['Cotahuma', 'CH']",n.d.
+2017,"['Cota Cota', 'CC']",19
+2017,"['Villa Fátima', 'VF']",16
+2018,"['Tránsito', 'TR']",40
+2018,"['Cotahuma', 'CH']",41
+2018,"['Cota Cota', 'CC']",32
+2018,"['Villa Fátima', 'VF']",37
+2019,"['Tránsito', 'TR']",58.94
+2019,"['Cotahuma', 'CH']",36.67
+2019,"['Cota Cota', 'CC']",28.64
+2019,"['Villa Fátima', 'VF']",47.45
+2020,"['Tránsito', 'TR']",35.929747927568
+2020,"['Cotahuma', 'CH']",30.130414975284
+2020,"['Cota Cota', 'CC']",19.915458937196
+2020,"['Villa Fátima', 'VF']",30.551971349713
+2021,"['Tránsito', 'TR']",40.108191956428
+2021,"['Cotahuma', 'CH']",28.756343394371
+2021,"['Cota Cota', 'CC']",19.578540548059
+2021,"['Villa Fátima', 'VF']",47.595258617279
+2022,"['Tránsito', 'TR']",38
+2022,"['Cotahuma', 'CH']",29
+2022,"['Cota Cota', 'CC']",49
+2022,"['Villa Fátima', 'VF']",17
+2023,"['Tránsito', 'TR']",13.75
+2023,"['Cotahuma', 'CH']",23.07
+2023,"['Cota Cota', 'CC']",12.66
+2023,"['Villa Fátima', 'VF']",29.89
+2024,"['Tránsito', 'TR']",62
+2024,"['Cotahuma', 'CH']",37
+2024,"['Cota Cota', 'CC']",21
+2024,"['Villa Fátima', 'VF']",70
+2025,"['Tránsito', 'TR']",42
+2025,"['Cotahuma', 'CH']",41
+2025,"['Cota Cota', 'CC']",33
+2025,"['Villa Fátima', 'VF']",45

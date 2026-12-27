@@ -1,0 +1,21 @@
+name: c462-parque-automotor-dotado-por-el-gamlp-a-la-policia-boliviana
+title: PARQUE AUTOMOTOR DOTADO POR EL GAMLP A LA POLICÍA BOLIVIANA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PARQUE AUTOMOTOR DOTADO POR EL
+  GAMLP A LA POLICÍA BOLIVIANA, 2010 - 2020. Unidad: (En número de vehículos). Fuente:
+  Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Seguridad
+  Ciudadana.'
+resources:
+- name: c462-parque-automotor-dotado-por-el-gamlp-a-la-policia-boliviana
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

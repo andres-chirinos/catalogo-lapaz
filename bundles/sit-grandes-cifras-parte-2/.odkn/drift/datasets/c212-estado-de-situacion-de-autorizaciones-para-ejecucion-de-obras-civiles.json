@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c212-estado-de-situacion-de-autorizaciones-para-ejecucion-de-obras-civiles",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6395,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 330
+      },
+      "target_ref": "nodes/c212-estado-de-situacion-de-autorizaciones-para-ejecucion-de-obras-civiles/data.csv",
+      "target_sha256": "7bfd34267c7c03f091b0da569dbc3eefeef4db1dfe74b04210e86e1110f93d85"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

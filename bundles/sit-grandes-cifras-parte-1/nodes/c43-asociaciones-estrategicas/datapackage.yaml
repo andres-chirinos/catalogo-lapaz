@@ -1,0 +1,20 @@
+name: c43-asociaciones-estrategicas
+title: ASOCIACIONES ESTRATÉGICAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ASOCIACIONES ESTRATÉGICAS, 2010
+  - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Administración
+  y Finanzas - Agencia Municipal de Cooperación.'
+resources:
+- name: c43-asociaciones-estrategicas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

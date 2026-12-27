@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c100-inversion-programada-y-ejecutada-en-el-programa-mi-primer-empleo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 493,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 22
+      },
+      "target_ref": "nodes/c100-inversion-programada-y-ejecutada-en-el-programa-mi-primer-empleo/data.csv",
+      "target_sha256": "175bc405ea2cd0c1dd76f9a5fa442b548c1c0ac07902c32fc9f22f1387f606d3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

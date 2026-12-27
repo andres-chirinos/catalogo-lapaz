@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c173-tiempo-de-contacto-o-llegada-al-lugar-de-la-solicitud-1-sema-165",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5824,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c173-tiempo-de-contacto-o-llegada-al-lugar-de-la-solicitud-1-sema-165/data.csv",
+      "target_sha256": "1c91c5ca87d913a0f08135716115d5ad4d717162737c49d7c36ba6581480cafc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

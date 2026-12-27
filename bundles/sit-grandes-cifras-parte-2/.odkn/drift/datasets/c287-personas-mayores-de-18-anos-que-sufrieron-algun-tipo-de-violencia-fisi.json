@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c287-personas-mayores-de-18-anos-que-sufrieron-algun-tipo-de-violencia-fisi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 323,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 20
+      },
+      "target_ref": "nodes/c287-personas-mayores-de-18-anos-que-sufrieron-algun-tipo-de-violencia-fisi/data.csv",
+      "target_sha256": "1e878380ae4c61f335e0457de70c38edd5fa4aa83a2efcaa5c191619ec8345e1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

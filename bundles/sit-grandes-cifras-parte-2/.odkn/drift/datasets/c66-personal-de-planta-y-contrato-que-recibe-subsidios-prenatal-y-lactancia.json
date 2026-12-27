@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c66-personal-de-planta-y-contrato-que-recibe-subsidios-prenatal-y-lactancia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2095,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c66-personal-de-planta-y-contrato-que-recibe-subsidios-prenatal-y-lactancia/data.csv",
+      "target_sha256": "652cea68180319e1b313e0257d40e8a10bab84ad95b0b1a428f09a525190a5dd"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

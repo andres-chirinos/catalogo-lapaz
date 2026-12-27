@@ -1,0 +1,22 @@
+name: c627-residuos-inorganicos-recuperados-1-en-la-planta-de-clasificacion-segun
+title: RESIDUOS INORGÁNICOS RECUPERADOS (1) EN LA PLANTA DE CLASIFICACIÓN SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESIDUOS INORGÁNICOS RECUPERADOS
+  EN LA PLANTA DE CLASIFICACIÓN SEGÚN MES, 2021 - 2023 (p). Unidad: (En toneladas).
+  Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c627-residuos-inorganicos-recuperados-1-en-la-planta-de-clasificacion-segun
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

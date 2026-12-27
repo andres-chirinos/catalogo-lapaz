@@ -1,0 +1,21 @@
+name: c120-actividades-de-terapias-1-de-autoayuda-para-vivir-mejor
+title: ACTIVIDADES DE TERAPIAS (1) DE AUTOAYUDA "PARA VIVIR MEJOR"
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACTIVIDADES DE TERAPIAS DE AUTOAYUDA
+  ''PARA VIVIR MEJOR'', 2011 - 2021 (p) (1). Unidad: (En número de personas). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  -Unidad del Adulto Mayor.'
+resources:
+- name: c120-actividades-de-terapias-1-de-autoayuda-para-vivir-mejor
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE TERAPIA
+      type: string
+    - name: valor
+      type: string

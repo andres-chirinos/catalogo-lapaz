@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c326-personas-que-tienen-algun-seguro-de-salud-segun-macrodistrito-y-distri",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3184,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 66
+      },
+      "target_ref": "nodes/c326-personas-que-tienen-algun-seguro-de-salud-segun-macrodistrito-y-distri/data.csv",
+      "target_sha256": "1bcaf977e943bd8dc8e837117cbc3ace94e98d54228c44aff02ff8b53d5e55b9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

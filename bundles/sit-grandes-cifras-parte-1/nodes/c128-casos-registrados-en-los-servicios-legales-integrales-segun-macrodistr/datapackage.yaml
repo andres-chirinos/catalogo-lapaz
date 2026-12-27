@@ -1,0 +1,21 @@
+name: c128-casos-registrados-en-los-servicios-legales-integrales-segun-macrodistr
+title: CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS REGISTRADOS EN LOS SERVICIOS
+  LEGALES INTEGRALES SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  -Unidad de Defensoría Municipal.'
+resources:
+- name: c128-casos-registrados-en-los-servicios-legales-integrales-segun-macrodistr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c299-cantidad-de-conexiones-disponibles-por-tipo-de-usuario-por-la-empresa
+title: CANTIDAD DE CONEXIONES DISPONIBLES POR TIPO DE USUARIO, POR LA EMPRESA "DELAPAZ"
+description: 'DEPARTAMENTO DE LA PAZ: CANTIDAD DE CONEXIONES DISPONIBLES POR TIPO
+  DE USUARIO, POR LA EMPRESA "DELAPAZ", 2010 - 2021 (p). Unidad: (En número de conexiones).
+  Fuente: Distribuidora de Electricidad La Paz S.A..'
+resources:
+- name: c299-cantidad-de-conexiones-disponibles-por-tipo-de-usuario-por-la-empresa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AÑO
+      type: string
+    - name: valor
+      type: string

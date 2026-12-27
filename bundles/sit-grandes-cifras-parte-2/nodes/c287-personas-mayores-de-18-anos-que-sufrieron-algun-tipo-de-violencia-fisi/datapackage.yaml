@@ -1,0 +1,22 @@
+name: c287-personas-mayores-de-18-anos-que-sufrieron-algun-tipo-de-violencia-fisi
+title: PERSONAS MAYORES DE 18 AÑOS QUE SUFRIERON ALGÚN TIPO DE VIOLENCIA FÍSICA, PSICOLÓGICA
+  O ECONÓMICA EN LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO
+description: 'PERSONAS MAYORES DE 18 AÑOS QUE SUFRIERON ALGÚN TIPO DE VIOLENCIA FÍSICA,
+  PSICOLÓGICA O ECONÓMICA EN LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO. Unidad:
+  (En porcentaje). Fuente: Secretaría Municipal de Planificación - Dirección de Investigación,
+  Información y Estadísticas Municipales - Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c287-personas-mayores-de-18-anos-que-sufrieron-algun-tipo-de-violencia-fisi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: HOMBRE
+      type: string
+    - name: valor
+      type: string

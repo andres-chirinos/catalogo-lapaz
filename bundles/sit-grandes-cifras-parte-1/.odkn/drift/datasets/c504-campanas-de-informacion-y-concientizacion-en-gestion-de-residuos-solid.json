@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c504-campanas-de-informacion-y-concientizacion-en-gestion-de-residuos-solid",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2768,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c504-campanas-de-informacion-y-concientizacion-en-gestion-de-residuos-solid/data.csv",
+      "target_sha256": "ea6bfd8b31be14c963d82e87cf098f42ddd3004560a45aae16389fa22a931c90"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

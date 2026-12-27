@@ -1,0 +1,21 @@
+name: c123-personas-con-discapacidad-atendidas-por-macrodistrito
+title: PERSONAS CON DISCAPACIDAD ATENDIDAS POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS CON DISCAPACIDAD ATENDIDAS
+  POR MACRODISTRITO, 2021 (p). Unidad: (En número de personas). Fuente: Secretaria
+  Municipal de Desarrollo Humano -Dirección de Atención Social Integral -Unidad de
+  Personas con Discapacidad.'
+resources:
+- name: c123-personas-con-discapacidad-atendidas-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: CANTIDAD DE PERSONAS CON DISCAPACIDAD
+      type: string
+    - name: col_3
+      type: string

@@ -1,0 +1,20 @@
+name: c81-personas-capacitadas-en-programas-de-impacto-sobre-alimentacion-complem
+title: PERSONAS CAPACITADAS EN PROGRAMAS DE IMPACTO SOBRE ALIMENTACIÓN COMPLEMENTARIA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAS CAPACITADAS EN PROGRAMAS
+  DE IMPACTO SOBRE ALIMENTACIÓN COMPLEMENTARIA, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Educación.'
+resources:
+- name: c81-personas-capacitadas-en-programas-de-impacto-sobre-alimentacion-complem
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: NIVEL
+      type: string
+    - name: valor
+      type: string

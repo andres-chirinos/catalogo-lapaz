@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c384-gremiales-en-via-publica-por-ubicacion-del-puesto-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4892,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/c384-gremiales-en-via-publica-por-ubicacion-del-puesto-segun-macrodistrito/data.csv",
+      "target_sha256": "b931003ac105d68cb86064def3ec9ac187c27477d2e921595c5789ad510a8ad1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,24 @@
+name: c205-intervenciones-bacheo-y-recapeo-realizados-por-la-unidad-de-mantenimie
+title: INTERVENCIONES BACHEO Y RECAPEO REALIZADOS POR LA UNIDAD DE MANTENIMIENTO VIAL
+  SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INTERVENCIONES BACHEO Y RECAPEO
+  REALIZADOS POR LA UNIDAD DE MANTENIMIENTO VIAL SEGÚN MACRODISTRITOS, 2014 - 2021
+  (p). Unidad: (Por metros cuadrados). Fuente: Secretaría Municipal de Infraestructura
+  Pública - Dirección de Mantenimiento.'
+resources:
+- name: c205-intervenciones-bacheo-y-recapeo-realizados-por-la-unidad-de-mantenimie
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

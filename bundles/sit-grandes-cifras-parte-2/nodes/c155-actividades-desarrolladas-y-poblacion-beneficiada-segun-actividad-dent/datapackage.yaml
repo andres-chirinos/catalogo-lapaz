@@ -1,0 +1,24 @@
+name: c155-actividades-desarrolladas-y-poblacion-beneficiada-segun-actividad-dent
+title: ACTIVIDADES DESARROLLADAS Y POBLACIÓN BENEFICIADA SEGÚN ACTIVIDAD, DENTRO EL
+  PROGRAMA ACTIVIDAD FÍSICA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE ACTIVIDADES DESARROLLADAS
+  Y POBLACIÓN BENEFICIADA SEGÚN ACTIVIDAD, DENTRO EL PROGRAMA ACTIVIDAD FÍSICA, 2016
+  - 2021 (p). Unidad: (En número de actividades y personas). Fuente: Secretaría Municipal
+  de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c155-actividades-desarrolladas-y-poblacion-beneficiada-segun-actividad-dent
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDAD
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

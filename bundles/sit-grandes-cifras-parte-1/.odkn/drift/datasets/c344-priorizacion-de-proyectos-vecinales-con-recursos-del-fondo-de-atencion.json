@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c344-priorizacion-de-proyectos-vecinales-con-recursos-del-fondo-de-atencion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 18070,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 420
+      },
+      "target_ref": "nodes/c344-priorizacion-de-proyectos-vecinales-con-recursos-del-fondo-de-atencion/data.csv",
+      "target_sha256": "0a577e6985164dca69fd261938bdcf1b8176022080882fd6484c896256bcd964"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

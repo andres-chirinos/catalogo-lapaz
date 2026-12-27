@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c210-fiscalizacion-de-carpetas-de-obras-segun-estado-y-unidad-ejecutora",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 20977,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 432
+      },
+      "target_ref": "nodes/c210-fiscalizacion-de-carpetas-de-obras-segun-estado-y-unidad-ejecutora/data.csv",
+      "target_sha256": "ece5fbc62c4b09875e75c371c67742b31fb32f2ca171c04ee51a38cb8ada108d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

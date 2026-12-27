@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c134-poblacion-de-ingreso-del-albergue-del-bicentenario-bolivia-solidaria-p",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22034,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 715
+      },
+      "target_ref": "nodes/c134-poblacion-de-ingreso-del-albergue-del-bicentenario-bolivia-solidaria-p/data.csv",
+      "target_sha256": "0205a1c15bb77a8d6f2dbc954c66c7d534d1fd2bbc98df947a58a887bad49bee"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

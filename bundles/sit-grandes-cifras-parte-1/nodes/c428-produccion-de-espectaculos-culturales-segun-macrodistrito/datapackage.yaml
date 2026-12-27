@@ -1,0 +1,22 @@
+name: c428-produccion-de-espectaculos-culturales-segun-macrodistrito
+title: PRODUCCIÓN DE ESPECTÁCULOS CULTURALES SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRODUCCIÓN DE ESPECTÁCULOS CULTURALES
+  SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Culturas - Dirección de Promoción de la Diversidad Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c428-produccion-de-espectaculos-culturales-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

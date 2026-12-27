@@ -1,0 +1,23 @@
+name: c292-personas-que-han-fumado-cigarrillos-durante-los-ultimos-12-meses
+title: PERSONAS QUE HAN FUMADO CIGARRILLOS DURANTE LOS ÚLTIMOS 12 MESES
+description: 'MUNICIPIO DE LA PAZ: PERSONAS QUE HAN FUMADO CIGARRILLOS DURANTE LOS
+  ÚLTIMOS 12 MESES, 2018. Unidad: (En porcentaje). Fuente: Secretaría Municipal de
+  Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c292-personas-que-han-fumado-cigarrillos-durante-los-ultimos-12-meses
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

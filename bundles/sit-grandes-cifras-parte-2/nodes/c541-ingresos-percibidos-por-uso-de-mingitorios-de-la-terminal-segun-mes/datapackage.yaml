@@ -1,0 +1,23 @@
+name: c541-ingresos-percibidos-por-uso-de-mingitorios-de-la-terminal-segun-mes
+title: INGRESOS PERCIBIDOS POR USO DE MINGITORIOS DE LA TERMINAL SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INGRESOS PERCIBIDOS POR USO DE
+  MINGITORIOS DE LA TERMINAL SEGÚN MES, 2010 - 2021 (p). Unidad: (En número de personas
+  y en bolivianos). Fuente: Entidad Descentralizada Municipal Terminal de Buses La
+  Paz.'
+resources:
+- name: c541-ingresos-percibidos-por-uso-de-mingitorios-de-la-terminal-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

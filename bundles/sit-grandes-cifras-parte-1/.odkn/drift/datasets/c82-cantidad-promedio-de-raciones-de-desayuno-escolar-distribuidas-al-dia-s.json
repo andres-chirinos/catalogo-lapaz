@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c82-cantidad-promedio-de-raciones-de-desayuno-escolar-distribuidas-al-dia-s",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2623,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 112
+      },
+      "target_ref": "nodes/c82-cantidad-promedio-de-raciones-de-desayuno-escolar-distribuidas-al-dia-s/data.csv",
+      "target_sha256": "96d376bbc82e109a6cc6a34e7c277c34cf8e3c8ddc4148114ccfcae465f6ae7e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

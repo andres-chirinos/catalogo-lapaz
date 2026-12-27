@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c528-educadores-urbanos-cebras",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1233,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c528-educadores-urbanos-cebras/data.csv",
+      "target_sha256": "4a0678b6f53075c47eab9088b8eaea0fc88fc4c591f14a23cd4e8bcddf97cbd1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

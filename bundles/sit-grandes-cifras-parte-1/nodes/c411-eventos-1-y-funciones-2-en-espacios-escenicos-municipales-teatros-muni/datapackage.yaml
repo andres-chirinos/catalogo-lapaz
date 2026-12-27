@@ -1,0 +1,43 @@
+name: c411-eventos-1-y-funciones-2-en-espacios-escenicos-municipales-teatros-muni
+title: EVENTOS (1) Y FUNCIONES (2) EN ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS MUNICIPALES
+  Y SALAS DE EXHIBICION AUDIOVISUAL Y ESCENICA) POR TIPO DE EVENTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EVENTOS (1) Y FUNCIONES (2) EN
+  TEATROS MUNICIPALES POR TIPO DE EVENTO, 2010 - 2022 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Culturas - Dirección de Espacios Culturales y Formación
+  Cultural.'
+resources:
+- name: c411-eventos-1-y-funciones-2-en-espacios-escenicos-municipales-teatros-muni
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: ESPACIOS ESCÉNICOS MUNICIPALES (TEATROS MUNICIPALES Y SALAS DE EXHIBICION
+        AUDIOVISUAL Y ESCENICA)
+      type: string
+    - name: Alberto Saavedra Pérez
+      type: string
+    - name: Modesta Sanjinés
+      type: string
+    - name: De Cámara Norma Merlo
+      type: string
+    - name: Jaime Laredo Unzueta
+      type: string
+    - name: Cine Teatro Municipal "6 de Agosto"
+      type: string
+    - name: TOTAL
+      type: string
+    - name: col_8
+      type: string
+    - name: col_9
+      type: string
+    - name: col_10
+      type: string
+    - name: col_11
+      type: string
+    - name: col_12
+      type: string
+    - name: col_13
+      type: string

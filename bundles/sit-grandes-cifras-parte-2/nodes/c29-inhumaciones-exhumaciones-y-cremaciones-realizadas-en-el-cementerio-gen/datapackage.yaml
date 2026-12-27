@@ -1,0 +1,21 @@
+name: c29-inhumaciones-exhumaciones-y-cremaciones-realizadas-en-el-cementerio-gen
+title: INHUMACIONES, EXHUMACIONES Y CREMACIONES REALIZADAS EN EL CEMENTERIO GENERAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INHUMACIONES, EXHUMACIONES Y
+  CREMACIONES REALIZADAS EN EL CEMENTERIO GENERAL SEGÚN GESTIÓN, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Entidad Descentralizada Municipal de Cementerios de
+  La Paz.'
+resources:
+- name: c29-inhumaciones-exhumaciones-y-cremaciones-realizadas-en-el-cementerio-gen
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

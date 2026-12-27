@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c612-atencion-legal-talleres-de-difusion-y-promocion-sobre-la-tenencia-de-l",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 752,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 55
+      },
+      "target_ref": "nodes/c612-atencion-legal-talleres-de-difusion-y-promocion-sobre-la-tenencia-de-l/data.csv",
+      "target_sha256": "f9540c2edbc54e42744d5851353feefaa2f55bd939653b0dac3030771bd30360"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

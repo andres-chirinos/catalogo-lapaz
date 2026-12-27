@@ -1,0 +1,20 @@
+name: c7-procesos-penales-segun-estado-de-situacion
+title: PROCESOS PENALES SEGÚN ESTADO DE SITUACIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROCESOS PENALES SEGÚN ESTADO
+  DE SITUACIÓN, 2010 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde Municipal
+  - Dirección General de Asuntos Jurídicos.'
+resources:
+- name: c7-procesos-penales-segun-estado-de-situacion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESTADO DE SITUACIÓN
+      type: string
+    - name: valor
+      type: string

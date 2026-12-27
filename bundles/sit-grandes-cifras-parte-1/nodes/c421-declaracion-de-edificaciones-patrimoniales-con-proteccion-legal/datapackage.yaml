@@ -1,0 +1,21 @@
+name: c421-declaracion-de-edificaciones-patrimoniales-con-proteccion-legal
+title: DECLARACIÓN DE EDIFICACIONES PATRIMONIALES CON PROTECCIÓN LEGAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: DECLARACIÓN DE EDIFICACIONES
+  PATRIMONIALES CON PROTECCIÓN LEGAL, 2010 - 2021 (p). Unidad: (En número de inmuebles).
+  Fuente: Secretaria Municipal de Planificación-Direccion de Desarrollo y Administración
+  Territorial-Unidad de Patrimonio Cultural y Material.'
+resources:
+- name: c421-declaracion-de-edificaciones-patrimoniales-con-proteccion-legal
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INMUEBLES
+      type: string
+    - name: valor
+      type: string

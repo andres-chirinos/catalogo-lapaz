@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c178-consultas-externas-repetidas-1-segun-redes-municipales-de-salud",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2849,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c178-consultas-externas-repetidas-1-segun-redes-municipales-de-salud/data.csv",
+      "target_sha256": "d80557d8e43e7748cc8cf2ef9adcbe3828475ff88db24e72045010a13fbf014f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

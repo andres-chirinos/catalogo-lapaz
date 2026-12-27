@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c75-contratos-ordenes-de-compra-y-ordenes-de-servicio-del-gamlp-por-tipo-de",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2853,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c75-contratos-ordenes-de-compra-y-ordenes-de-servicio-del-gamlp-por-tipo-de/data.csv",
+      "target_sha256": "6217550774dada5e069c5c021ae49abbb1c272218cce237fa0a0fe052e189dea"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

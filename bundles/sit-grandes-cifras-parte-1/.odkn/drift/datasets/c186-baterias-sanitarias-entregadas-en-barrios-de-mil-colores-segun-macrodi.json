@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c186-baterias-sanitarias-entregadas-en-barrios-de-mil-colores-segun-macrodi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 27847,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 1000
+      },
+      "target_ref": "nodes/c186-baterias-sanitarias-entregadas-en-barrios-de-mil-colores-segun-macrodi/data.csv",
+      "target_sha256": "b04613d852f2db82175770e656720cfd557f18ec4e18af053595a2d6f4ec1af5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

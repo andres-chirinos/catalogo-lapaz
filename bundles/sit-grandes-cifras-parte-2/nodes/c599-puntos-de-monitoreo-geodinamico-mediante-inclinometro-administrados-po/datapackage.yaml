@@ -1,0 +1,23 @@
+name: c599-puntos-de-monitoreo-geodinamico-mediante-inclinometro-administrados-po
+title: PUNTOS DE MONITOREO GEODINÁMICO MEDIANTE INCLINÓMETRO ADMINISTRADOS POR EL
+  GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN MACRODISTRITO
+description: 'MUNICIPIO DE LA PAZ: PUNTOS DE MONITOREO GEODINÁMICO MEDIANTE INCLINÓMETRO
+  ADMINISTRADOS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN MACRODISTRITO,
+  2022 (p). Unidad: (En número). Fuente: Secretaría Municipal de Resiliencia y Gestión
+  de Vulnerabilidades - Dirección de Análisis del Riesgo y Proyectos Estratégicos
+  - Unidad de Sistema de Alerta Temprana.'
+resources:
+- name: c599-puntos-de-monitoreo-geodinamico-mediante-inclinometro-administrados-po
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

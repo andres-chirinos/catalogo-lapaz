@@ -1,0 +1,25 @@
+name: c479-tramos-de-via-con-mayor-densidad-1-de-rutas-de-transporte-publico
+title: TRAMOS DE VÍA CON MAYOR DENSIDAD (1) DE RUTAS DE TRANSPORTE PÚBLICO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TRAMOS DE VÍA CON MAYOR DENSIDAD
+  (1) DE RUTAS DE TRANSPORTE PÚBLICO, 2021 (p). Unidad: Tramos de vía. Fuente: Secretaría
+  Municipal de Movilidad y Seguridad Ciudadana - Dirección de Planificación y Regulación
+  de la Movilidad.'
+resources:
+- name: c479-tramos-de-via-con-mayor-densidad-1-de-rutas-de-transporte-publico
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: NOMBRE DE LA VÍA
+      type: string
+    - name: TIPO DE VÍA
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: TOTAL RUTAS
+      type: string

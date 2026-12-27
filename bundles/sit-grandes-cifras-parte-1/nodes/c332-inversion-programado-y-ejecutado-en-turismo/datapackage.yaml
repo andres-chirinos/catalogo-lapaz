@@ -1,0 +1,21 @@
+name: c332-inversion-programado-y-ejecutado-en-turismo
+title: INVERSIÓN PROGRAMADO Y EJECUTADO EN TURISMO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADO Y EJECUTADO
+  EN TURISMO, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaria Municipal
+  de Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Base Físico Financiera.'
+resources:
+- name: c332-inversion-programado-y-ejecutado-en-turismo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INVERSIÓN
+      type: string
+    - name: valor
+      type: string

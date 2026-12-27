@@ -1,0 +1,20 @@
+name: c20-campanas-y-anuncios-difundidos-segun-tipo-de-medio-de-comunicacion-y-me
+title: CAMPAÑAS Y ANUNCIOS DIFUNDIDOS SEGÚN TIPO DE MEDIO DE COMUNICACIÓN Y MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CAMPAÑAS Y ANUNCIOS DIFUNDIDOS
+  POR AÑO, SEGÚN TIPO DE MEDIO DE COMUNICACIÓN, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Despacho Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c20-campanas-y-anuncios-difundidos-segun-tipo-de-medio-de-comunicacion-y-me
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE MEDIO Y MES
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c398-plataforma-de-aceleracion-de-empresas-encuentro-empresarial",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2997,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 56
+      },
+      "target_ref": "nodes/c398-plataforma-de-aceleracion-de-empresas-encuentro-empresarial/data.csv",
+      "target_sha256": "22d54c52638409a9c6efb279e8921720988a0b643120a384cb1fb91afb53e549"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

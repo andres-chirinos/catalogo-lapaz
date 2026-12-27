@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c310-inversion-en-construccion-en-unidades-educativas-intervenidas-con-obra",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22954,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 480
+      },
+      "target_ref": "nodes/c310-inversion-en-construccion-en-unidades-educativas-intervenidas-con-obra/data.csv",
+      "target_sha256": "337377604754590daf2b9167cf3d6f071ff03f9da95e1afeef770206097f1b55"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

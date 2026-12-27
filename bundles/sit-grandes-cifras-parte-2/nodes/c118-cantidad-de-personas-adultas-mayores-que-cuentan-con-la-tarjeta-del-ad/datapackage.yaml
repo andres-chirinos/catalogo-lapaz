@@ -1,0 +1,22 @@
+name: c118-cantidad-de-personas-adultas-mayores-que-cuentan-con-la-tarjeta-del-ad
+title: CANTIDAD DE PERSONAS ADULTAS MAYORES QUE CUENTAN CON LA TARJETA DEL ADULTO
+  MAYOR
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE PERSONAS ADULTAS
+  MAYORES QUE CUENTAN CON LA TARJETA DEL ADULTO MAYOR, 2014 - 2021 (p). Unidad: (En
+  número de personas). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad del Adulto Mayor.'
+resources:
+- name: c118-cantidad-de-personas-adultas-mayores-que-cuentan-con-la-tarjeta-del-ad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: POR MACRODISTRITOS
+      type: string
+    - name: valor
+      type: string

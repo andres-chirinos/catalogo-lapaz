@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c37-refaccion-ampliacion-y-equipamiento-de-ambientes-para-visitantes-en-el",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2334,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c37-refaccion-ampliacion-y-equipamiento-de-ambientes-para-visitantes-en-el/data.csv",
+      "target_sha256": "7329adffe83f9369de2f1c2fab168eb7a5e40a417dada5aaafac63e48d565877"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

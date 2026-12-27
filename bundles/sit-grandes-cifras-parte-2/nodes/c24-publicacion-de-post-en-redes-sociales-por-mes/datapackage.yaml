@@ -1,0 +1,20 @@
+name: c24-publicacion-de-post-en-redes-sociales-por-mes
+title: PUBLICACIÓN DE POST EN REDES SOCIALES POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PUBLICACIÓN DE POST EN REDES
+  SOCIALES POR AÑO, 2015 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde
+  Municipal - Dirección de Comunicación.'
+resources:
+- name: c24-publicacion-de-post-en-redes-sociales-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

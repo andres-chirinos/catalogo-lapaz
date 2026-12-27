@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c536-gastos-de-mantenimiento-de-la-terminal-de-buses-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4841,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c536-gastos-de-mantenimiento-de-la-terminal-de-buses-segun-mes/data.csv",
+      "target_sha256": "51b22891ac55eebc88c47887ed9e4262266b6211bc1f528c2559235d1a44a055"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

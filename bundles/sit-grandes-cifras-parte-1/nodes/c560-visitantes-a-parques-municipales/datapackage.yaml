@@ -1,0 +1,20 @@
+name: c560-visitantes-a-parques-municipales
+title: VISITANTES A PARQUES MUNICIPALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VISITANTES A PARQUES MUNICIPALES,
+  2010 - 2022 (p). Unidad: (En número de personas). Fuente: Empresa Municipal de Áreas
+  Verdes, Parques y Forestación.'
+resources:
+- name: c560-visitantes-a-parques-municipales
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c195-casos-de-emergencia-reportados-red-114-1-segun-tipologia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2223,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c195-casos-de-emergencia-reportados-red-114-1-segun-tipologia/data.csv",
+      "target_sha256": "400eb8ae36093f8af958546175838c947ae6385ce7f0632a7e89a3b08d61e9da"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c51-puntos-de-cableado-de-red-vigentes-segun-infraestructura-municipal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2030,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c51-puntos-de-cableado-de-red-vigentes-segun-infraestructura-municipal/data.csv",
+      "target_sha256": "a8937e414881521efe38146c6fb28411bfa994499eeb5b9a221f93d22651bdf7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

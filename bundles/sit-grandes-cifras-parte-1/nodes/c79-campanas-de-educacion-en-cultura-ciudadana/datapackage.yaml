@@ -1,0 +1,19 @@
+name: c79-campanas-de-educacion-en-cultura-ciudadana
+title: CAMPAÑAS DE EDUCACIÓN EN CULTURA CIUDADANA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CAMPAÑAS DE EDUCACIÓN EN CULTURA
+  CIUDADANA, 2010 - 2021 (p). Unidad: (En número). Fuente: GAMLP - SIT.'
+resources:
+- name: c79-campanas-de-educacion-en-cultura-ciudadana
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CAMPAÑAS
+      type: string
+    - name: valor
+      type: string

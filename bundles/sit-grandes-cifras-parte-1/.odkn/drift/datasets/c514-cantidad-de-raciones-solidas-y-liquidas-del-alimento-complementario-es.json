@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c514-cantidad-de-raciones-solidas-y-liquidas-del-alimento-complementario-es",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6840,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 352
+      },
+      "target_ref": "nodes/c514-cantidad-de-raciones-solidas-y-liquidas-del-alimento-complementario-es/data.csv",
+      "target_sha256": "f7a25a69df9acf19146ed0a5b9c4508593ebf1fd4305b442b7b52286f4e50b0d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

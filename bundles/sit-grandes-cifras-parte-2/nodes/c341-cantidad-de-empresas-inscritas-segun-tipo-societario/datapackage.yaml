@@ -1,0 +1,21 @@
+name: c341-cantidad-de-empresas-inscritas-segun-tipo-societario
+title: CANTIDAD DE EMPRESAS INSCRITAS SEGÚN TIPO SOCIETARIO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE EMPRESAS INSCRITAS
+  SEGÚN TIPO SOCIETARIO, 2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,NaN,2022
+  (p). Unidad: (En cantidad de empresas). Fuente: Servicio Plurinacional de Registro
+  de Comercio.'
+resources:
+- name: c341-cantidad-de-empresas-inscritas-segun-tipo-societario
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO SOCIETARIO
+      type: string
+    - name: valor
+      type: string

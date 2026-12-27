@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c330-internaciones-hospitalarias-segun-ingresos-egresos-fallecidos-y-dias-c",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2415,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c330-internaciones-hospitalarias-segun-ingresos-egresos-fallecidos-y-dias-c/data.csv",
+      "target_sha256": "30909fe0b2108d87e1ee102794e0030f937b17f9315f28ef1151f5aa2d2e71d1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

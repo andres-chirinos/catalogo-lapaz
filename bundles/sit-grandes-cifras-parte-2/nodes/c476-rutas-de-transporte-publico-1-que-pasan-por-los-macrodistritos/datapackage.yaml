@@ -1,0 +1,21 @@
+name: c476-rutas-de-transporte-publico-1-que-pasan-por-los-macrodistritos
+title: RUTAS DE TRANSPORTE PÚBLICO (1) QUE PASAN POR LOS MACRODISTRITOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RUTAS DE TRANSPORTE PÚBLICO (1)
+  QUE PASAN POR LOS MACRODISTRITOS, 2015 - 2021 (p). Unidad: (En número de rutas).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Dirección de Planificación
+  y Regulación de la Movilidad.'
+resources:
+- name: c476-rutas-de-transporte-publico-1-que-pasan-por-los-macrodistritos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

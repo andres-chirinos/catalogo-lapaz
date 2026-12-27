@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c143-inversion-realizada-en-obras-de-infraestructura-deportiva-segun-macrod",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22231,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 480
+      },
+      "target_ref": "nodes/c143-inversion-realizada-en-obras-de-infraestructura-deportiva-segun-macrod/data.csv",
+      "target_sha256": "61b43257a461b6389003a22103c40e4a8d573bb72eef290342d852c9e4f51c6f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

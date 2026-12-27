@@ -1,0 +1,23 @@
+name: c105-jovenes-que-participaron-en-procesos-de-sensibilizacion
+title: JÓVENES QUE PARTICIPARON EN PROCESOS DE SENSIBILIZACIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: JÓVENES QUE PARTICIPARON EN PROCESOS
+  DE SENSIBILIZACIÓN, 2010 - 2021 (p). Unidad: (En número de participantes). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  –Instituto de la Juventud.'
+resources:
+- name: c105-jovenes-que-participaron-en-procesos-de-sensibilizacion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: 'EDUCACIÓN PARA LA SEXUALIDAD: CHARLAS INFORMATIVAS'
+      type: string
+    - name: 'PREVENCIÓN DE VIOLENCIA BASADA EN GÉNERO: TALLER DE 4 SESIONES'
+      type: string
+    - name: PARTICIPACIÓN CIUDADANA (2)
+      type: string

@@ -1,0 +1,24 @@
+name: c110-casos-atendidos-en-el-area-de-psicologia-segun-problematica-en-los-cen
+title: CASOS ATENDIDOS EN EL ÁREA DE PSICOLOGÍA, SEGÚN PROBLEMÁTICA EN LOS CENTROS
+  MUNICIPALES PARA EL DESARROLLO INFANTIL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS ATENDIDOS EN EL ÁREA DE
+  PSICOLOGÍA, SEGÚN PROBLEMÁTICA EN LOS CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL,
+  2011 - 2021 (p). Unidad: (En número de niños/as asistentes). Fuente: Secretaria
+  Municipal de Desarrollo Humano -Dirección de Atención Social Integral.'
+resources:
+- name: c110-casos-atendidos-en-el-area-de-psicologia-segun-problematica-en-los-cen
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: PROBLEMÁTICA
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

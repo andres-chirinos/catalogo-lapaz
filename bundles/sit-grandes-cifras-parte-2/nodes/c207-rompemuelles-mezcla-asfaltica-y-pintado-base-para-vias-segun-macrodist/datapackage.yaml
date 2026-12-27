@@ -1,0 +1,21 @@
+name: c207-rompemuelles-mezcla-asfaltica-y-pintado-base-para-vias-segun-macrodist
+title: ROMPEMUELLES (MEZCLA ASFÁLTICA Y PINTADO BASE) PARA VÍAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ROMPEMUELLES (MEZCLA ASFÁLTICA
+  Y PINTADO BASE) PARA VÍAS SEGÚN MACRODISTRITO, 2012 - 2021 (p). Unidad: (En metros
+  lineales). Fuente: Secretaría Municipal de Infraestructura Pública - Dirección de
+  Mantenimiento.'
+resources:
+- name: c207-rompemuelles-mezcla-asfaltica-y-pintado-base-para-vias-segun-macrodist
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

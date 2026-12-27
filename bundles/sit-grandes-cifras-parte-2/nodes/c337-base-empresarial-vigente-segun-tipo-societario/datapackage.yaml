@@ -1,0 +1,20 @@
+name: c337-base-empresarial-vigente-segun-tipo-societario
+title: BASE EMPRESARIAL VIGENTE SEGÚN TIPO SOCIETARIO
+description: 'DEPARTAMENTO DE LA PAZ: BASE EMPRESARIAL VIGENTE SEGÚN TIPO SOCIETARIO,
+  GESTIÓN 2010 - 2021 (p). Unidad: (En cantidad de empresas). Fuente: Servicio Plurinacional
+  de Registro de Comercio.'
+resources:
+- name: c337-base-empresarial-vigente-segun-tipo-societario
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO SOCIETARIO
+      type: string
+    - name: valor
+      type: string

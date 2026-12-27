@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c417-exposiciones-y-visitantes-segun-sala-cultural",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13000,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 256
+      },
+      "target_ref": "nodes/c417-exposiciones-y-visitantes-segun-sala-cultural/data.csv",
+      "target_sha256": "456a35358186b2d2fe597ab1f14a8127c65beb3305738ff0825a0eb9c749ce82"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,20 @@
+name: c204-puentes-peatonales-construidos-y-refaccionados-segun-macrodistrito
+title: PUENTES PEATONALES CONSTRUIDOS Y REFACCIONADOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PUENTES PEATONALES CONSTRUIDOS
+  Y REFACCIONADOS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de puentes).
+  Fuente: Secretaría Municipal de Infraestructura Pública.'
+resources:
+- name: c204-puentes-peatonales-construidos-y-refaccionados-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

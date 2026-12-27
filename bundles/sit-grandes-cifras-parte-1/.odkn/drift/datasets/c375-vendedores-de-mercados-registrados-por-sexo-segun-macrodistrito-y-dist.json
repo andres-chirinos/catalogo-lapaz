@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 17646,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 320
+      },
+      "target_ref": "nodes/c375-vendedores-de-mercados-registrados-por-sexo-segun-macrodistrito-y-dist/data.csv",
+      "target_sha256": "94f8913388aba3c52b1a00f91354357add59324eb2fb7f0ca383d5effaae23e7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,24 @@
+name: c186-baterias-sanitarias-entregadas-en-barrios-de-mil-colores-segun-macrodi
+title: BATERÍAS SANITARIAS ENTREGADAS EN BARRIOS DE MIL COLORES, SEGÚN MACRODISTRITO
+  (1)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: BATERÍAS SANITARIAS ENTREGADAS
+  POR EL PROGRAMA BARRIOS DE VERDAD Y DE MIL COLORES, (1) SEGÚN MACRODISTRITO, 2006
+  - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Infraestructura
+  Pública.'
+resources:
+- name: c186-baterias-sanitarias-entregadas-en-barrios-de-mil-colores-segun-macrodi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

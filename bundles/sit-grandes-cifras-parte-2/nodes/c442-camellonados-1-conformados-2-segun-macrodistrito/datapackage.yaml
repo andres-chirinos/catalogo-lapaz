@@ -1,0 +1,21 @@
+name: c442-camellonados-1-conformados-2-segun-macrodistrito
+title: CAMELLONADOS (1) CONFORMADOS (2) SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CAMELLONADOS (1) CONFORMADOS
+  (2) SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Resiliencia y Gestión de Vulnerabilidades - Dirección de Reducción
+  del Riesgo de Desastres.'
+resources:
+- name: c442-camellonados-1-conformados-2-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

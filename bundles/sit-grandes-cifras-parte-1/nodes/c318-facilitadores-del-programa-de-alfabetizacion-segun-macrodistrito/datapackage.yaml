@@ -1,0 +1,20 @@
+name: c318-facilitadores-del-programa-de-alfabetizacion-segun-macrodistrito
+title: FACILITADORES DEL PROGRAMA DE ALFABETIZACIÓN SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: FACILITADORES DEL PROGRAMA DE
+  ALFABETIZACIÓN SEGÚN MACRODISTRITO, 2010 - 2016. Unidad: (En número de personas).
+  Fuente: Secretaría Municipal de Educación y Desarrollo Social - Dirección de Educación.'
+resources:
+- name: c318-facilitadores-del-programa-de-alfabetizacion-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

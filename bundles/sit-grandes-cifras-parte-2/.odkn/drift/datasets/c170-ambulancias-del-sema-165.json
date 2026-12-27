@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c170-ambulancias-del-sema-165",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 248,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c170-ambulancias-del-sema-165/data.csv",
+      "target_sha256": "e63d84ba874d25bf3b1f5e61c419f021e427a9237f8a4350ac631e1d7f1a4c92"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

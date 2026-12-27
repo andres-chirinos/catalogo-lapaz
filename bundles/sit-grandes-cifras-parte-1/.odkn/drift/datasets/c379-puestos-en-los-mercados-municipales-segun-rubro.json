@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c379-puestos-en-los-mercados-municipales-segun-rubro",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4376,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c379-puestos-en-los-mercados-municipales-segun-rubro/data.csv",
+      "target_sha256": "e9d724c788a16cd024310b1058190de6a0a97169cb59cbb3fb9cb1032649b11c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

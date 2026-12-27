@@ -1,0 +1,20 @@
+name: c353-aprobacion-de-permisos-de-construccion-segun-macrodistrito
+title: APROBACIÓN DE PERMISOS DE CONSTRUCCIÓN SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: APROBACIÓN DE PERMISOS DE CONSTRUCCIÓN
+  SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Desarrollo y Administración Territorial.'
+resources:
+- name: c353-aprobacion-de-permisos-de-construccion-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

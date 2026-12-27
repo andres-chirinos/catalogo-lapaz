@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c65-personal-de-planta-y-contrato-afiliados-a-las-administradoras-de-fondo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2607,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c65-personal-de-planta-y-contrato-afiliados-a-las-administradoras-de-fondo/data.csv",
+      "target_sha256": "7c3efd56242fe8d2d31e59d59ee2c7216505864eedaca28773850c401daefe72"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

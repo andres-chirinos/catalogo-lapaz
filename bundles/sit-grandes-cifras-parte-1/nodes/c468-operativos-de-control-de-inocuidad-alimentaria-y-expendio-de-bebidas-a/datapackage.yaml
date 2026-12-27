@@ -1,0 +1,20 @@
+name: c468-operativos-de-control-de-inocuidad-alimentaria-y-expendio-de-bebidas-a
+title: OPERATIVOS DE CONTROL DE INOCUIDAD ALIMENTARIA Y EXPENDIO DE BEBIDAS ALCOHÓLICAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: OPERATIVOS DE CONTROL DE CALIDAD
+  SANITARIA Y SALUBRIDAD, 2010 - 2021 (p). Unidad: (En número). Fuente: Despacho Alcalde
+  Municipal - Intendencia Municipal.'
+resources:
+- name: c468-operativos-de-control-de-inocuidad-alimentaria-y-expendio-de-bebidas-a
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: PROCEDIMIENTO
+      type: string
+    - name: valor
+      type: string

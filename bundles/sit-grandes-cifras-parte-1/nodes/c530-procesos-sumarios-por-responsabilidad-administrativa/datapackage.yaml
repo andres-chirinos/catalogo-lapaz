@@ -1,0 +1,20 @@
+name: c530-procesos-sumarios-por-responsabilidad-administrativa
+title: PROCESOS SUMARIOS POR RESPONSABILIDAD ADMINISTRATIVA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROCESOS SUMARIOS POR RESPONSABILIDAD
+  ADMINISTRATIVA, 2010 - 2022(p). Unidad: (En número de procesos). Fuente: Despacho
+  Alcalde Municipal - Unidad Sumariante.'
+resources:
+- name: c530-procesos-sumarios-por-responsabilidad-administrativa
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESTADO DE LOS PROCESOS
+      type: string
+    - name: valor
+      type: string

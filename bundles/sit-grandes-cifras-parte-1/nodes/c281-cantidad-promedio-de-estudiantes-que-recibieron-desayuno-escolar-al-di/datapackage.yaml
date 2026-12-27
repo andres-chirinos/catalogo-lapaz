@@ -1,0 +1,22 @@
+name: c281-cantidad-promedio-de-estudiantes-que-recibieron-desayuno-escolar-al-di
+title: CANTIDAD PROMEDIO DE ESTUDIANTES QUE RECIBIERON DESAYUNO ESCOLAR AL DÍA SEGÚN
+  MACRODISTRITO Y TURNO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ESTUDIANTES EFECTIVOS QUE RECIBIERON
+  EL DESAYUNO ESCOLAR SEGÚN MACRODISTRITO Y TURNO, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Investigación, Información
+  y Estadísticas Municipales.'
+resources:
+- name: c281-cantidad-promedio-de-estudiantes-que-recibieron-desayuno-escolar-al-di
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y TURNO
+      type: string
+    - name: valor
+      type: string

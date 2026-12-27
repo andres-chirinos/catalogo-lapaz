@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c214-certificaciones-jurisdiccionales-emitidas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4166,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 176
+      },
+      "target_ref": "nodes/c214-certificaciones-jurisdiccionales-emitidas-segun-macrodistrito/data.csv",
+      "target_sha256": "fc88af9e23a226fae9c6ad208ebe2aefae4603db98565a3a168e6d55d7686442"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

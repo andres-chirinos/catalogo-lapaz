@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7241,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 107
+      },
+      "target_ref": "nodes/c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig/data.csv",
+      "target_sha256": "0cff0ae61664a9bd2f0a1a43f0fbe54f549f30d1e28b0c6357dbdb9c0ec19246"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

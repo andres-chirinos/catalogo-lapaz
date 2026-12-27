@@ -15,6 +15,14 @@ Repositorio federado conforme al perfil **Open Data Knowledge Network (ODKN v0.4
 - `knowledge/.odkn/access/` — Descriptores de acceso Capa 2 (`schema_version: "0.4"`), conectando 59 datasets directamente a los endpoints vivos `dato-abierto/download/<dab_id>` del SIT.
 - `knowledge/.odkn/drift/` — Perfiles observados locales y *heartbeat* (`_run.json`) generados por `odkn profile`.
 
+## Bundles Hermanos ODKN v0.4 (`bundles/` — `#/datos-estadisticos`)
+
+Para respetar el límite de empaquetado de ODKN (**50 MiB / 2,000 archivos** por bundle), los **573 cuadros** con datos JSON extraídos de `#/datos-estadisticos` se organizan en 3 bundles hermanos validados de forma independiente:
+
+- `bundles/sit-general-y-anexos/` — **79 cuadros** (Capítulos 1, 2 y 4: Aspectos Generales, Información General y Anexos).
+- `bundles/sit-grandes-cifras-parte-1/` — **240 cuadros** (Capítulo 3: Grandes Cifras, parte 1).
+- `bundles/sit-grandes-cifras-parte-2/` — **254 cuadros** (Capítulo 3: Grandes Cifras, parte 2).
+
 ## Mantenibilidad y Sincronización (`scripts/sync_sit_lapaz.py`)
 
 La SPA Angular del portal consume endpoints REST JSON/CSV en `https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/`.

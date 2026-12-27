@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c73-inspecciones-y-evaluaciones-tecnicas-en-seguridad-y-salud-ocupacional-a",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11826,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 286
+      },
+      "target_ref": "nodes/c73-inspecciones-y-evaluaciones-tecnicas-en-seguridad-y-salud-ocupacional-a/data.csv",
+      "target_sha256": "432e8a0e51c32ea5d7d0c2c8db72dee8020692d76001a4e5b1b91f04f0984771"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

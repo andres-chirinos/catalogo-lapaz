@@ -1,0 +1,21 @@
+name: c579-cantidad-de-horas-destinadas-a-reuniones-participativas-1-segun-macrod
+title: CANTIDAD DE HORAS DESTINADAS A REUNIONES PARTICIPATIVAS (1) SEGÚN MACRODISTRITO
+  Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE HORAS DESTINADAS A
+  REUNIONES PARTICIPATIVAS (1) SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Subalcaldías.'
+resources:
+- name: c579-cantidad-de-horas-destinadas-a-reuniones-participativas-1-segun-macrod
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

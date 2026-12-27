@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c317-incorporacion-de-personas-postalfabetizadas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1094,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 63
+      },
+      "target_ref": "nodes/c317-incorporacion-de-personas-postalfabetizadas-segun-macrodistrito/data.csv",
+      "target_sha256": "3893494deeeec8da8835e8b8df5863d8d55a6b8807c6980895a295024c6f5b87"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

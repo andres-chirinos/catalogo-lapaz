@@ -1,0 +1,22 @@
+name: c163-prestaciones-del-seguro-basico-de-salud-seguro-universal-materno-infan
+title: PRESTACIONES DEL SEGURO BÁSICO DE SALUD, SEGURO UNIVERSAL MATERNO INFANTIL,
+  PRESTACIONES DE SERVICIO DE SALUD INTEGRAL Y SISTEMA UNICO DE SALUD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRESTACIONES DEL SEGURO BÁSICO
+  DE SALUD, SEGURO UNIVERSAL MATERNO INFANTIL, PRESTACIONES DE SERVICIO DE SALUD INTEGRAL
+  Y SISTEMA UNICO DE SALUD 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c163-prestaciones-del-seguro-basico-de-salud-seguro-universal-materno-infan
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: RED
+      type: string
+    - name: valor
+      type: string

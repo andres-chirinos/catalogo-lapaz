@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c501-promedio-de-la-carga-tributaria",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2502,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c501-promedio-de-la-carga-tributaria/data.csv",
+      "target_sha256": "15a1e834d678f132c8225395513e82cc5e2cd9f1881389f98753c1e386c53148"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c16-procesamiento-de-denuncias-quejas-y-o-reclamos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9249,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 176
+      },
+      "target_ref": "nodes/c16-procesamiento-de-denuncias-quejas-y-o-reclamos/data.csv",
+      "target_sha256": "539be7453f717daf43193e96086ed6e565f15496e1ce8e52eead3a1892ab763b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

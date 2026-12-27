@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c148-escuelas-deportivas-segun-disciplina",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5921,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 300
+      },
+      "target_ref": "nodes/c148-escuelas-deportivas-segun-disciplina/data.csv",
+      "target_sha256": "dbe513394e027c29ff702cc75db91b5d52fa136520206cd9794c44cb42e11689"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

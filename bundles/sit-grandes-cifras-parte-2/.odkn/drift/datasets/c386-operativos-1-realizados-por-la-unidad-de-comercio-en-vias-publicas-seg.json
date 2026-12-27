@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c386-operativos-1-realizados-por-la-unidad-de-comercio-en-vias-publicas-seg",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1705,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c386-operativos-1-realizados-por-la-unidad-de-comercio-en-vias-publicas-seg/data.csv",
+      "target_sha256": "79e1506460582ee42d552ef48e0c666b5f50c9a3dc39c76fd03e1695e9253dc4"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

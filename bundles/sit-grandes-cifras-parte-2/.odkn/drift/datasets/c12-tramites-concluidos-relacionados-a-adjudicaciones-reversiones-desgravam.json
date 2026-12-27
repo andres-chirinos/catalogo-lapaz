@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c12-tramites-concluidos-relacionados-a-adjudicaciones-reversiones-desgravam",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1705,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c12-tramites-concluidos-relacionados-a-adjudicaciones-reversiones-desgravam/data.csv",
+      "target_sha256": "78fad865eb7d6087603da233408871fe7722e0a768e8b90b1d3dd2a2bd9c2ca3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

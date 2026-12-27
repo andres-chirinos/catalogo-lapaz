@@ -1,0 +1,19 @@
+name: c454-poblacion-beneficiada-con-modulos-policiales-y-estaciones-integrales-p
+title: POBLACIÓN BENEFICIADA CON MÓDULOS POLICIALES Y ESTACIONES INTEGRALES POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: POBLACIÓN BENEFICIADA CON MÓDULOS
+  POLICIALES Y ESTACIONES INTEGRALES POR MACRODISTRITO, 2021 (p). Unidad: (En número
+  de personas). Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana -
+  Dirección de Seguridad Ciudadana - Unidad de Prevención Situacional.'
+resources:
+- name: c454-poblacion-beneficiada-con-modulos-policiales-y-estaciones-integrales-p
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: POBLACIÓN BENEFICIADA (1)
+      type: string

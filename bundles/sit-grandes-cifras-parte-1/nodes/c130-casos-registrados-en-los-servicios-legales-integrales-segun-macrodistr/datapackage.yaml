@@ -1,0 +1,32 @@
+name: c130-casos-registrados-en-los-servicios-legales-integrales-segun-macrodistr
+title: CASOS REGISTRADOS EN LOS SERVICIOS LEGALES INTEGRALES SEGÚN MACRODISTRITO POR
+  GRUPO DE EDAD DE LA VÍCTIMA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS REGISTRADOS EN LOS SERVICIOS
+  LEGALES INTEGRALES SEGÚN MACRODISTRITO POR GRUPO DE EDAD DE LA VÍCTIMA, 2010 - 2021
+  (p). Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c130-casos-registrados-en-los-servicios-legales-integrales-segun-macrodistr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: GRUPO DE EDAD
+      type: string
+    - name: col_3
+      type: string
+    - name: col_4
+      type: string
+    - name: col_5
+      type: string
+    - name: col_6
+      type: string
+    - name: col_7
+      type: string
+    - name: col_8
+      type: string

@@ -1,0 +1,22 @@
+name: c294-tramites-de-certificacion-catastral-de-propiedad-horizontal-segun-dist
+title: TRÁMITES DE CERTIFICACIÓN CATASTRAL DE PROPIEDAD HORIZONTAL SEGÚN DISTRITO
+  CATASTRAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TRÁMITES DE CERTIFICACIÓN CATASTRAL
+  DE PROPIEDAD HORIZONTAL SEGÚN DISTRITO CATASTRAL, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Desarrollo y Administración
+  Territorial.'
+resources:
+- name: c294-tramites-de-certificacion-catastral-de-propiedad-horizontal-segun-dist
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO CATASTRAL
+      type: string
+    - name: valor
+      type: string

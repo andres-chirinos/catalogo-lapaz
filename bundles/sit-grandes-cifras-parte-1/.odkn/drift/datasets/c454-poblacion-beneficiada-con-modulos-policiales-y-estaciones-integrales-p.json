@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c454-poblacion-beneficiada-con-modulos-policiales-y-estaciones-integrales-p",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 646,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 40
+      },
+      "target_ref": "nodes/c454-poblacion-beneficiada-con-modulos-policiales-y-estaciones-integrales-p/data.csv",
+      "target_sha256": "995348318fdfe183bd6ed15d816e3184c60f3c30424c042f3c434c133d17bf57"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

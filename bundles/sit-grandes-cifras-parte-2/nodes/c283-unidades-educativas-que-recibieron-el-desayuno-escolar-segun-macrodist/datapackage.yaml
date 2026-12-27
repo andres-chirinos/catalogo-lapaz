@@ -1,0 +1,22 @@
+name: c283-unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodist
+title: UNIDADES EDUCATIVAS QUE RECIBIERON EL DESAYUNO ESCOLAR SEGÚN MACRODISTRITO
+  Y NIVEL ESCOLAR
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: UNIDADES EDUCATIVAS QUE RECIBIERON
+  EL DESAYUNO ESCOLAR SEGÚN MACRODISTRITO Y NIVEL, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Investigación, Información
+  y Estadísticas Municipales.'
+resources:
+- name: c283-unidades-educativas-que-recibieron-el-desayuno-escolar-segun-macrodist
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y NIVEL ESCOLAR
+      type: string
+    - name: valor
+      type: string

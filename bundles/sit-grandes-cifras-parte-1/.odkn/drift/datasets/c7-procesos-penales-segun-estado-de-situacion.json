@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c7-procesos-penales-segun-estado-de-situacion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 866,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c7-procesos-penales-segun-estado-de-situacion/data.csv",
+      "target_sha256": "2cf0b76e7855871ae57ad9957e93b1c2aac5420cb7fc9c2be301d485f6768352"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

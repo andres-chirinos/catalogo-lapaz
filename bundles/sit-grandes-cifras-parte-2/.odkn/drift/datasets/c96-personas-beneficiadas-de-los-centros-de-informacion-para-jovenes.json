@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c96-personas-beneficiadas-de-los-centros-de-informacion-para-jovenes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2581,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c96-personas-beneficiadas-de-los-centros-de-informacion-para-jovenes/data.csv",
+      "target_sha256": "6cb79c7f1314ea64474616c1bfbccb8e4bd64f1453270c9ec0e8833e31452084"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

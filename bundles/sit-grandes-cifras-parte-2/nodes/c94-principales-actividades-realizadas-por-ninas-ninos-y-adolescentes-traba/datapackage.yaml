@@ -1,0 +1,24 @@
+name: c94-principales-actividades-realizadas-por-ninas-ninos-y-adolescentes-traba
+title: PRINCIPALES ACTIVIDADES REALIZADAS POR NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES
+  DEL MUNICIPIO DE LA PAZ
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRINCIPALES ACTIVIDADES REALIZADAS
+  POR NIÑAS, NIÑOS Y ADOLESCENTES TRABAJADORES DEL MUNICIPIO DE LA PAZ, 2011 - 2021
+  (p). Unidad: (En número). Fuente: Secretaria Municipal de Desarrollo Humano -Dirección
+  de Atención Social Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c94-principales-actividades-realizadas-por-ninas-ninos-y-adolescentes-traba
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES LABORALES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

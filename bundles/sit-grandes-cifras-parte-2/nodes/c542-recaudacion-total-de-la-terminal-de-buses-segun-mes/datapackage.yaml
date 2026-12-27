@@ -1,0 +1,21 @@
+name: c542-recaudacion-total-de-la-terminal-de-buses-segun-mes
+title: RECAUDACIÓN TOTAL DE LA TERMINAL DE BUSES SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIÓN TOTAL (PASAJEROS,
+  BUSES, VEHÍCULOS, PARQUEO, MINGITORIOS Y AUTORIZACIONES) DE LA TERMINAL DE BUSES
+  SEGÚN MES, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Entidad Descentralizada
+  Municipal Terminal de Buses La Paz.'
+resources:
+- name: c542-recaudacion-total-de-la-terminal-de-buses-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

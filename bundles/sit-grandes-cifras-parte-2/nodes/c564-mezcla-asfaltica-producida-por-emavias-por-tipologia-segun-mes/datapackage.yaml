@@ -1,0 +1,22 @@
+name: c564-mezcla-asfaltica-producida-por-emavias-por-tipologia-segun-mes
+title: MEZCLA ASFÁLTICA PRODUCIDA POR EMAVIAS POR TIPOLOGÍA SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MEZCLA ASFÁLTICA PRODUCIDA POR
+  EMAVÍAS POR TIPOLOGÍA SEGÚN MES, 2008 - 2021 (p). Unidad: (En metros cúbicos). Fuente:
+  Empresa Municipal de Asfaltos y Vías.'
+resources:
+- name: c564-mezcla-asfaltica-producida-por-emavias-por-tipologia-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

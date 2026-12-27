@@ -1,0 +1,32 @@
+name: c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig
+title: ENTREGA DE MATERIAL DEPORTIVO SEGÚN CAMPEONATO DE LA ASOCIACIÓN DE LIGAS DEPORTIVAS
+  ADELPAZ
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ENTREGA DE MATERIAL DEPORTIVO
+  SEGÚN CAMPEONATO DE LA ASOCIACIÓN DE LIGAS DEPORTIVAS ADELPAZ, 2010 - 2021 (p).
+  Unidad: (En número de premios). Fuente: Secretaría Municipal de Desarrollo Humano
+  - Dirección de Salud y Deportes.'
+resources:
+- name: c153-entrega-de-material-deportivo-segun-campeonato-de-la-asociacion-de-lig
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: CAMPEONATO
+      type: string
+    - name: EQUIPAMIENTO
+      type: string
+    - name: VESTIMENTA
+      type: string
+    - name: RECONOCIMIENTOS
+      type: string
+    - name: DEPORTISTAS BENEFICIADOS
+      type: string
+    - name: col_6
+      type: string
+    - name: col_7
+      type: string
+    - name: col_8
+      type: string

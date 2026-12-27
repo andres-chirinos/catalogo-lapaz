@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c515-supervision-a-empresas-proveedoras-del-alimento-complementario-escolar",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7659,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 368
+      },
+      "target_ref": "nodes/c515-supervision-a-empresas-proveedoras-del-alimento-complementario-escolar/data.csv",
+      "target_sha256": "a2de18a55affb9723c95655a644ff603cefc911164b0b890e2a8af26eb180c35"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

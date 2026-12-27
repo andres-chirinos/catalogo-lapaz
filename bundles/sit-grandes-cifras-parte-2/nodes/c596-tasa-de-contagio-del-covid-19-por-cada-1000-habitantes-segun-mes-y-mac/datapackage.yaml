@@ -1,0 +1,30 @@
+name: c596-tasa-de-contagio-del-covid-19-por-cada-1000-habitantes-segun-mes-y-mac
+title: TASA DE CONTAGIO DEL COVID-19 POR CADA 1000 HABITANTES SEGÚN MES Y MACRODISTRITO
+description: 'MUNICIPIO DE LA PAZ: TASA DE CONTAGIO DEL COVID-19 POR CADA 1000 HABITANTES
+  SEGÚN MES Y MACRODISTRITO, 2020 y 2021 (p). Unidad: (En número). Fuente: Servicio
+  Departamental de Salud de La Paz.'
+resources:
+- name: c596-tasa-de-contagio-del-covid-19-por-cada-1000-habitantes-segun-mes-y-mac
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITOS
+      type: string
+    - name: COTAHUMA
+      type: string
+    - name: MAX PAREDES
+      type: string
+    - name: PERIFÉRICA
+      type: string
+    - name: SAN ANTONIO
+      type: string
+    - name: SUR
+      type: string
+    - name: MALLASA
+      type: string
+    - name: CENTRO
+      type: string

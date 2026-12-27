@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c28-inversion-programada-y-ejecutada-en-servicios-higienicos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 656,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c28-inversion-programada-y-ejecutada-en-servicios-higienicos/data.csv",
+      "target_sha256": "32b6c4d23661c7303e60eecb4ab9b21f7b3d5c5827415be0d39325a55d452a84"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

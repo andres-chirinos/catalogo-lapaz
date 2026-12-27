@@ -1,0 +1,21 @@
+name: c12-tramites-concluidos-relacionados-a-adjudicaciones-reversiones-desgravam
+title: TRÁMITES CONCLUIDOS RELACIONADOS A ADJUDICACIONES, REVERSIONES, DESGRAVÁMENES
+  Y OTROS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TRÁMITES CONCLUIDOS RELACIONADOS
+  A ADJUDICACIONES, REVERSIONES, DESGRAVÁMENES Y OTROS, 2010 - 2021 (p). Unidad: (En
+  número). Fuente: Despacho Alcalde Municipal - Dirección General de Asuntos Jurídicos.'
+resources:
+- name: c12-tramites-concluidos-relacionados-a-adjudicaciones-reversiones-desgravam
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TRÁMITES
+      type: string
+    - name: valor
+      type: string

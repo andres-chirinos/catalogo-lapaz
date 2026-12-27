@@ -1,0 +1,20 @@
+name: c71-accidentes-de-trabajo-segun-unidades-de-mayor-riesgo
+title: ACCIDENTES DE TRABAJO SEGÚN UNIDADES DE MAYOR RIESGO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACCIDENTES DE TRABAJO SEGÚN UNIDADES
+  DE MAYOR RIESGO, 2010 - 2022 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Administracion y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c71-accidentes-de-trabajo-segun-unidades-de-mayor-riesgo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: UNIDADES DE MAYOR RIESGO
+      type: string
+    - name: valor
+      type: string

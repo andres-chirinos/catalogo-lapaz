@@ -1,0 +1,22 @@
+name: c115-ninos-y-ninas-atendidos-en-los-centros-de-dia
+title: NIÑOS Y NIÑAS ATENDIDOS EN LOS CENTROS DE DÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NIÑOS Y NIÑAS ATENDIDOS EN LOS
+  CENTROS DE DÍA, 2011 - 2021 (p). Unidad: (En número). Fuente: Secretaria Municipal
+  de Desarrollo Humano -Dirección de Atención Social Integral.'
+resources:
+- name: c115-ninos-y-ninas-atendidos-en-los-centros-de-dia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

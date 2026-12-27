@@ -1,0 +1,21 @@
+name: c278-inversion-ejecutada-en-prevencion-de-riesgos-segun-macrodistrito
+title: INVERSIÓN EJECUTADA EN PREVENCIÓN DE RIESGOS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN EJECUTADA EN PREVENCIÓN
+  DE RIESGOS SEGÚN MACRODISTRITO, 2011 - 2021 (p). Unidad: (En bolivianos). Fuente:
+  Secretaría Municipal de Planificación - Dirección de Investigación, Información
+  y Estadísticas Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c278-inversion-ejecutada-en-prevencion-de-riesgos-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

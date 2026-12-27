@@ -1,0 +1,21 @@
+name: c100-inversion-programada-y-ejecutada-en-el-programa-mi-primer-empleo
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN EL PROGRAMA "MI PRIMER EMPLEO"
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN EL PROGRAMA "MI PRIMER EMPLEO", 2011 - 2021 (p). Unidad: (En bolivianos). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  –Instituto de la Juventud.'
+resources:
+- name: c100-inversion-programada-y-ejecutada-en-el-programa-mi-primer-empleo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

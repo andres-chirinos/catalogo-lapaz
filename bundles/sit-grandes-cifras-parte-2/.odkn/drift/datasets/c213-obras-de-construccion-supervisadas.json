@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c213-obras-de-construccion-supervisadas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3419,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c213-obras-de-construccion-supervisadas/data.csv",
+      "target_sha256": "648d630a6124d9523e791d344625a2ab00030a15b9d69e6d7223cb4393c3459d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

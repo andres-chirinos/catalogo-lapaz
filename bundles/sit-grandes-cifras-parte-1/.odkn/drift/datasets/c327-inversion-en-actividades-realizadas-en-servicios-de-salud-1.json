@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c327-inversion-en-actividades-realizadas-en-servicios-de-salud-1",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 729,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c327-inversion-en-actividades-realizadas-en-servicios-de-salud-1/data.csv",
+      "target_sha256": "7deb4f501876b6de59a414fb2c116173aa72b4cfb5723906de3221386c8fec99"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

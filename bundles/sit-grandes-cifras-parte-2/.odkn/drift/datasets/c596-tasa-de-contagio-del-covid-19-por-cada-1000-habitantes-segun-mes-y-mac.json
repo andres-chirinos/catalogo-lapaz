@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c596-tasa-de-contagio-del-covid-19-por-cada-1000-habitantes-segun-mes-y-mac",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3322,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 34
+      },
+      "target_ref": "nodes/c596-tasa-de-contagio-del-covid-19-por-cada-1000-habitantes-segun-mes-y-mac/data.csv",
+      "target_sha256": "cb40c78417c13dc1f9b33e108e55e246128fd79abd1280d0c366f6a9db57c3bc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

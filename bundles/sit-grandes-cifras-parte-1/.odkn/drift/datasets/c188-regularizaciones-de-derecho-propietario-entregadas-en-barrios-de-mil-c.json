@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c188-regularizaciones-de-derecho-propietario-entregadas-en-barrios-de-mil-c",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4314,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 109
+      },
+      "target_ref": "nodes/c188-regularizaciones-de-derecho-propietario-entregadas-en-barrios-de-mil-c/data.csv",
+      "target_sha256": "6c4eb2db76b1891377e40d79d4c83a9ce72faeba9ddffc4117daa0a5ad0f4582"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

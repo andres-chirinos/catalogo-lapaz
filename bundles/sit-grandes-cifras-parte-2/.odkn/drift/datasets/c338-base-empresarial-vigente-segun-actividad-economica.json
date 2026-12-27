@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c338-base-empresarial-vigente-segun-actividad-economica",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 16379,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 336
+      },
+      "target_ref": "nodes/c338-base-empresarial-vigente-segun-actividad-economica/data.csv",
+      "target_sha256": "99057e35996cb1fc3734e25a1eb935b3b6dd52b12e6112170b8b964a5341461f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

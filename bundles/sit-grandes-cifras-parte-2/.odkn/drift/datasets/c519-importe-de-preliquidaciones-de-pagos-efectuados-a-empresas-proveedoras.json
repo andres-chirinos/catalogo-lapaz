@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c519-importe-de-preliquidaciones-de-pagos-efectuados-a-empresas-proveedoras",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6995,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 368
+      },
+      "target_ref": "nodes/c519-importe-de-preliquidaciones-de-pagos-efectuados-a-empresas-proveedoras/data.csv",
+      "target_sha256": "ac6c1890205523d79c3cdb50310e97df0389f6e1cae7ec93c90d8cb017d4c123"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

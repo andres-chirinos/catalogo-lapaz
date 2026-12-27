@@ -1,0 +1,21 @@
+name: c398-plataforma-de-aceleracion-de-empresas-encuentro-empresarial
+title: PLATAFORMA DE ACELERACIÓN DE EMPRESAS - ENCUENTRO EMPRESARIAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PLATAFORMA DE ACELERACIÓN DE
+  EMPRESAS - ENCUENTRO EMPRESARIAL 2018- 2021 (p). Unidad: (En número de unidades
+  económicas y en Dólares Americanos). Fuente: Secretaría Ejecutiva Municipal - Dirección
+  de Actividades Económicas, Promoción de Inversiones y Turismo.'
+resources:
+- name: c398-plataforma-de-aceleracion-de-empresas-encuentro-empresarial
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

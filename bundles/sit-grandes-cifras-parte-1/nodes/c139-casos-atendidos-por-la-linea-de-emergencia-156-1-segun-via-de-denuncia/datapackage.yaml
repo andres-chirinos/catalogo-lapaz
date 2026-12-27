@@ -1,0 +1,21 @@
+name: c139-casos-atendidos-por-la-linea-de-emergencia-156-1-segun-via-de-denuncia
+title: CASOS ATENDIDOS POR LA LÍNEA DE EMERGENCIA 156 (1) SEGÚN VÍA DE DENUNCIA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS ATENDIDOS POR LA LÍNEA
+  DE EMERGENCIA 156 (1) SEGÚN VÍA DE DENUNCIA, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social
+  Integral -Unidad de Defensoría Municipal.'
+resources:
+- name: c139-casos-atendidos-por-la-linea-de-emergencia-156-1-segun-via-de-denuncia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: VÍA DE DENUNCIA
+      type: string
+    - name: valor
+      type: string

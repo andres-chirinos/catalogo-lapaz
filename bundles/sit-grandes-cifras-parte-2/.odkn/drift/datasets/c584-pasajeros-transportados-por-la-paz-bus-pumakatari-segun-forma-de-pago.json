@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c584-pasajeros-transportados-por-la-paz-bus-pumakatari-segun-forma-de-pago",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1342,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 36
+      },
+      "target_ref": "nodes/c584-pasajeros-transportados-por-la-paz-bus-pumakatari-segun-forma-de-pago/data.csv",
+      "target_sha256": "c46d3143b8f9459b3d3af0eb58329c3268cb49fef4cae269a55a581245c6bfe2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

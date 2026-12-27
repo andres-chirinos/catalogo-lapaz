@@ -1,0 +1,21 @@
+name: c19-microprograma-y-periodico-las-cosas-claras-para-la-paz-emitidos-segun-t
+title: MICROPROGRAMA Y PERIÓDICO "LAS COSAS CLARAS PARA LA PAZ" EMITIDOS SEGÚN TIPO
+  DE MEDIO DE COMUNICACIÓN Y MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MICROPROGRAMA Y PERIÓDICO "LAS
+  COSAS CLARAS PARA LA PAZ" EMITIDOS SEGÚN TIPO DE MEDIO Y MES, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Despacho Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c19-microprograma-y-periodico-las-cosas-claras-para-la-paz-emitidos-segun-t
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE MEDIO Y MES
+      type: string
+    - name: valor
+      type: string

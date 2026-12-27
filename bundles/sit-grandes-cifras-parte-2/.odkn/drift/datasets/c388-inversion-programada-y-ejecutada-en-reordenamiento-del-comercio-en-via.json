@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c388-inversion-programada-y-ejecutada-en-reordenamiento-del-comercio-en-via",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 613,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c388-inversion-programada-y-ejecutada-en-reordenamiento-del-comercio-en-via/data.csv",
+      "target_sha256": "16d27b874b074ca9869b2dd64085d72889b6c0d7678233dd4efff32e2dd18248"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

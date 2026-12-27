@@ -1,0 +1,24 @@
+name: c310-inversion-en-construccion-en-unidades-educativas-intervenidas-con-obra
+title: INVERSIÓN EN CONSTRUCCIÓN EN UNIDADES EDUCATIVAS INTERVENIDAS CON OBRAS DE
+  CONSTRUCCIÓN SEGÚN MACRODISTRITO
+description: 'INVERSIÓN EN CONSTRUCCIÓN EN UNIDADES EDUCATIVAS INTERVENIDAS CON OBRAS
+  DE CONSTRUCCIÓN SEGÚN MACRODISTRITO. Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c310-inversion-en-construccion-en-unidades-educativas-intervenidas-con-obra
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,21 @@
+name: c164-inversiones-programadas-y-ejecutadas-en-seguros-de-salud-sbs-sumi-pssi
+title: INVERSIONES PROGRAMADAS Y EJECUTADAS EN SEGUROS DE SALUD, SBS, SUMI, PSSI Y
+  SSPAM
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIONES PROGRAMADAS Y EJECUTADAS
+  EN SEGUROS DE SALUD, SBS, SUMI, PSSI Y SSPAM, 2010 - 2021 (p). Unidad: (En bolivianos).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c164-inversiones-programadas-y-ejecutadas-en-seguros-de-salud-sbs-sumi-pssi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

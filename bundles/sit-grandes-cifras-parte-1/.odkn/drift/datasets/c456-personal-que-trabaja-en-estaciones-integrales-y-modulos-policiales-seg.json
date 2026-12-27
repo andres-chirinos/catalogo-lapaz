@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c456-personal-que-trabaja-en-estaciones-integrales-y-modulos-policiales-seg",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11842,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 273
+      },
+      "target_ref": "nodes/c456-personal-que-trabaja-en-estaciones-integrales-y-modulos-policiales-seg/data.csv",
+      "target_sha256": "b93402710948d9a437d0a60e949668585ca8491a4f6d5d87a72955cd4a760c4e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

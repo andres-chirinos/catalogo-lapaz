@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c466-cantidad-de-familias-participantes-del-programa-familias-fuertes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 832,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 49
+      },
+      "target_ref": "nodes/c466-cantidad-de-familias-participantes-del-programa-familias-fuertes/data.csv",
+      "target_sha256": "10db9b0d341e44ed25debb6e98c014396c275e645bfeabbc9c837df933bcdb89"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,20 @@
+name: c194-casos-de-emergencia-reportados-a-la-red-114-segun-mes
+title: CASOS DE EMERGENCIA REPORTADOS A LA RED 114 SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS DE EMERGENCIA REPORTADOS
+  A LA RED - 114 SEGÚN MES, 2010 - 2021 (p). Unidad: (En número de casos). Fuente:
+  Secretaría Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c194-casos-de-emergencia-reportados-a-la-red-114-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

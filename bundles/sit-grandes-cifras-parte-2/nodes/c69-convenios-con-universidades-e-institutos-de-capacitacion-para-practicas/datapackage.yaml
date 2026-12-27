@@ -1,0 +1,22 @@
+name: c69-convenios-con-universidades-e-institutos-de-capacitacion-para-practicas
+title: CONVENIOS CON UNIVERSIDADES E INSTITUTOS DE CAPACITACIÓN PARA PRÁCTICAS PRE
+  - PROFESIONALES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONVENIOS CON UNIVERSIDADES E
+  INSTITUTOS DE CAPACITACIÓN PARA PRÁCTICAS PRE - PROFESIONALES, 2010 - 2021 (p).
+  Unidad: (En número de convenios). Fuente: Secretaría Municipal de Administración
+  y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c69-convenios-con-universidades-e-institutos-de-capacitacion-para-practicas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MODALIDAD
+      type: string
+    - name: valor
+      type: string

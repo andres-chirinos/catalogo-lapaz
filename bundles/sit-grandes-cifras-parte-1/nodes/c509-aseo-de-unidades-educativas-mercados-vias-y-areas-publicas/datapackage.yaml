@@ -1,0 +1,20 @@
+name: c509-aseo-de-unidades-educativas-mercados-vias-y-areas-publicas
+title: ASEO DE UNIDADES EDUCATIVAS, MERCADOS, VÍAS Y ÁREAS PÚBLICAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ASEO DE UNIDADES EDUCATIVAS,
+  MERCADOS, VÍAS Y ÁREAS PÚBLICAS, 2010 - 2021 (p). Unidad: (En número). Fuente: Sistema
+  de Regulación y Supervisión Municipal.'
+resources:
+- name: c509-aseo-de-unidades-educativas-mercados-vias-y-areas-publicas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DETALLE
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,22 @@
+name: c519-importe-de-preliquidaciones-de-pagos-efectuados-a-empresas-proveedoras
+title: IMPORTE DE PRELIQUIDACIONES DE PAGOS EFECTUADOS A EMPRESAS PROVEEDORAS DEL
+  ALIMENTO COMPLEMENTARIO ESCOLAR
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: IMPORTE DE PRELIQUIDACIONES DE
+  PAGOS EFECTUADOS A EMPRESAS PROVEEDORAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR, 2010
+  - 2021 (p). Unidad: (En bolivianos). Fuente: Sistema de Regulación y Supervisión
+  Municipal.'
+resources:
+- name: c519-importe-de-preliquidaciones-de-pagos-efectuados-a-empresas-proveedoras
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EMPRESAS
+      type: string
+    - name: valor
+      type: string

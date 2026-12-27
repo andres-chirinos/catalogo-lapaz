@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c6-procesos-civiles-segun-estado-de-situacion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 894,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c6-procesos-civiles-segun-estado-de-situacion/data.csv",
+      "target_sha256": "a66afda4cdd30b950e5551f0615714e793db293ea6dd81c01f1d747ad4fd48ba"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

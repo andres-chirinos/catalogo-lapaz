@@ -1,0 +1,20 @@
+name: c5-auditorias-y-otras-realizadas-segun-estado-de-situacion
+title: AUDITORÍAS Y OTRAS REALIZADAS SEGÚN ESTADO DE SITUACIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: AUDITORÍAS Y OTRAS REALIZADAS
+  SEGÚN ESTADO DE SITUACIÓN, 2010 - 2021 (p). Unidad: (En número de auditorías internas).
+  Fuente: Despacho Alcalde Municipal - Unidad de Auditoría Interna.'
+resources:
+- name: c5-auditorias-y-otras-realizadas-segun-estado-de-situacion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AUDITORÍAS
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,22 @@
+name: c288-personas-mayores-de-18-anos-que-sufrieron-algun-tipo-de-acoso-en-los-u
+title: PERSONAS MAYORES DE 18 AÑOS QUE SUFRIERON ALGÚN TIPO DE ACOSO EN LOS ÚLTIMOS
+  12 MESES POR MACRODISTRITO SEGÚN SEXO
+description: 'MUNICIPIO DE LA PAZ: PERSONAS MAYORES DE 18 AÑOS QUE SUFRIERON ALGÚN
+  TIPO DE ACOSO EN LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO, 2018. Unidad:
+  (En porcentaje). Fuente: Secretaría Municipal de Planificación - Dirección de Investigación,
+  Información y Estadísticas Municipales - Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c288-personas-mayores-de-18-anos-que-sufrieron-algun-tipo-de-acoso-en-los-u
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: categoria
+      type: string
+    - name: valor
+      type: string

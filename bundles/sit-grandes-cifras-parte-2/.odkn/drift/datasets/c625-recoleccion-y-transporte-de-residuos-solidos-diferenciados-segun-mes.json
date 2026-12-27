@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c625-recoleccion-y-transporte-de-residuos-solidos-diferenciados-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11512,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 420
+      },
+      "target_ref": "nodes/c625-recoleccion-y-transporte-de-residuos-solidos-diferenciados-segun-mes/data.csv",
+      "target_sha256": "40efe84be8cb936621222523f27df97798719573d872fee53803ee9cffe80092"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

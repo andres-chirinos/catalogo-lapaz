@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c17-tramites-atendidos-y-contratos-requeridos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1105,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c17-tramites-atendidos-y-contratos-requeridos/data.csv",
+      "target_sha256": "d6e84a0e5eba149634a2e82ecb6e76f734db550f801d383d744f5d6f632a14a6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

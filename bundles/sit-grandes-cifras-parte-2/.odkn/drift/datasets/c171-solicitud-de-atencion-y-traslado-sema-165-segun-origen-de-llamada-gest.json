@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c171-solicitud-de-atencion-y-traslado-sema-165-segun-origen-de-llamada-gest",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6789,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c171-solicitud-de-atencion-y-traslado-sema-165-segun-origen-de-llamada-gest/data.csv",
+      "target_sha256": "28178c5596d6cf185625cf3ae8bbfaf78ea39d7d563a6c739100611ae0b62d2e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

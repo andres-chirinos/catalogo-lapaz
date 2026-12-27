@@ -1,0 +1,21 @@
+name: c360-inversion-programada-y-ejecutada-en-gestion-territorial
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN GESTIÓN TERRITORIAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN GESTIÓN TERRITORIAL, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c360-inversion-programada-y-ejecutada-en-gestion-territorial
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INVERSIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,20 @@
+name: c340-cantidad-de-empresas-vigentes-segun-tipo-societario
+title: CANTIDAD DE EMPRESAS VIGENTES SEGÚN TIPO SOCIETARIO
+description: 'MUNICIPIO DE LA PAZ: CANTIDAD DE EMPRESAS VIGENTES SEGÚN TIPO SOCIETARIO,
+  2010 - 2021 (p). Unidad: (En cantidad de empresas). Fuente: Servicio Plurinacional
+  de Registro de Comercio.'
+resources:
+- name: c340-cantidad-de-empresas-vigentes-segun-tipo-societario
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO SOCIETARIO
+      type: string
+    - name: valor
+      type: string

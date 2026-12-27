@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c302-inversion-programada-y-ejecutada-en-empedrados",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 645,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c302-inversion-programada-y-ejecutada-en-empedrados/data.csv",
+      "target_sha256": "bc4919148222228a9cd6ecb952b2bf7eba20c8f31d84f3d234c4ab5d4abfa9da"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

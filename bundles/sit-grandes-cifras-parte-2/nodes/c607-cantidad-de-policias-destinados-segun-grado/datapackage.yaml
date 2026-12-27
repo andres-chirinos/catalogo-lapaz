@@ -1,0 +1,21 @@
+name: c607-cantidad-de-policias-destinados-segun-grado
+title: CANTIDAD DE POLICÍAS DESTINADOS SEGÚN GRADO
+description: 'MUNICIPIO DE LA PAZ: CANTIDAD DE POLICÍAS DESTINADOS SEGÚN GRADO, 2021
+  - 2022 (p). Unidad: (En número de servidores). Fuente: Comando Departamental de
+  La Paz - Fuerza Especial de Lucha Contra el Crimen - Fuerza Especial de Lucha Contra
+  la Violencia.'
+resources:
+- name: c607-cantidad-de-policias-destinados-segun-grado
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTION
+      type: string
+    - name: valor
+      type: string

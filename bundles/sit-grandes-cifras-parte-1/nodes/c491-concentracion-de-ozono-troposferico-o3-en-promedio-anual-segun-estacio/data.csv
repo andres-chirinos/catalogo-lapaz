@@ -1,0 +1,241 @@
+gestion,ESTACIÓN DE MONITOREO,valor
+2010,"['Cota Cota ', ' CC ', '19']",20.880133462147
+2010,"['Obrajes', ' OB ', '21']",14.077997267677
+2010,"['Plaza Humbolt', ' PH ', '19']",18.972992451957
+2010,"['Villa Fátima', ' VF ', '13']",17.197378735208
+2010,"['San Antonio', ' SA ', '17']",n.d.
+2010,"['Plaza Isabel la Católica', ' IC ', '2']",6.8902665365066
+2010,"['Cotahuma', ' CH ', '3']",10.161997357605
+2010,"['San Francisco', ' SF ', '1']",7.8260651047515
+2010,"['Plan Autopista', ' PA ', '12']",25.501118005733
+2010,"['Garaje Municipal', ' GM ', '1']",9.4790491545045
+2010,"['Terminal', 'TM', '1']",n.d.
+2010,"['Plaza Villarroel', 'PV', '2']",n.d.
+2010,"['Los Pinos', 'LP', '18']",n.d.
+2010,"['Llojeta Buenos Aires', 'LL', '4']",n.d.
+2010,"['Portada Central', 'PC', '9']",n.d.
+2011,"['Cota Cota ', ' CC ', '19']",20.405215546065
+2011,"['Obrajes', ' OB ', '21']",15.943767160879
+2011,"['Plaza Humbolt', ' PH ', '19']",14.331247431854
+2011,"['Villa Fátima', ' VF ', '13']",16.070141598323
+2011,"['San Antonio', ' SA ', '17']",n.d.
+2011,"['Plaza Isabel la Católica', ' IC ', '2']",7.8913460624462
+2011,"['Cotahuma', ' CH ', '3']",8.8493056177133
+2011,"['San Francisco', ' SF ', '1']",9.3363832365412
+2011,"['Plan Autopista', ' PA ', '12']",27.678385978077
+2011,"['Garaje Municipal', ' GM ', '1']",10.224288916495
+2011,"['Terminal', 'TM', '1']",n.d.
+2011,"['Plaza Villarroel', 'PV', '2']",n.d.
+2011,"['Los Pinos', 'LP', '18']",n.d.
+2011,"['Llojeta Buenos Aires', 'LL', '4']",n.d.
+2011,"['Portada Central', 'PC', '9']",n.d.
+2012,"['Cota Cota ', ' CC ', '19']",23.449149396145
+2012,"['Obrajes', ' OB ', '21']",16.250806270934
+2012,"['Plaza Humbolt', ' PH ', '19']",21.267488012517
+2012,"['Villa Fátima', ' VF ', '13']",18.99762109428
+2012,"['San Antonio', ' SA ', '17']",n.d.
+2012,"['Plaza Isabel la Católica', ' IC ', '2']",9.2153469814631
+2012,"['Cotahuma', ' CH ', '3']",12.552049192074
+2012,"['San Francisco', ' SF ', '1']",10.286496238141
+2012,"['Plan Autopista', ' PA ', '12']",29.167219707086
+2012,"['Garaje Municipal', ' GM ', '1']",11.318226430131
+2012,"['Terminal', 'TM', '1']",11.79
+2012,"['Plaza Villarroel', 'PV', '2']",n.d.
+2012,"['Los Pinos', 'LP', '18']",n.d.
+2012,"['Llojeta Buenos Aires', 'LL', '4']",n.d.
+2012,"['Portada Central', 'PC', '9']",n.d.
+2013,"['Cota Cota ', ' CC ', '19']",26.645430218994
+2013,"['Obrajes', ' OB ', '21']",20.138372689031
+2013,"['Plaza Humbolt', ' PH ', '19']",23.470063322875
+2013,"['Villa Fátima', ' VF ', '13']",24.606010852894
+2013,"['San Antonio', ' SA ', '17']",n.d.
+2013,"['Plaza Isabel la Católica', ' IC ', '2']",11.685857720218
+2013,"['Cotahuma', ' CH ', '3']",5.3855123053353
+2013,"['San Francisco', ' SF ', '1']",14.708423798307
+2013,"['Plan Autopista', ' PA ', '12']",34.306519400624
+2013,"['Garaje Municipal', ' GM ', '1']",13.301204250071
+2013,"['Terminal', 'TM', '1']",14.236866444567
+2013,"['Plaza Villarroel', 'PV', '2']",n.d.
+2013,"['Los Pinos', 'LP', '18']",n.d.
+2013,"['Llojeta Buenos Aires', 'LL', '4']",n.d.
+2013,"['Portada Central', 'PC', '9']",n.d.
+2014,"['Cota Cota ', ' CC ', '19']",14.526611355526
+2014,"['Obrajes', ' OB ', '21']",12.751339412412
+2014,"['Plaza Humbolt', ' PH ', '19']",15.439926156959
+2014,"['Villa Fátima', ' VF ', '13']",17.019283327789
+2014,"['San Antonio', ' SA ', '17']",n.d.
+2014,"['Plaza Isabel la Católica', ' IC ', '2']",8.8450760561722
+2014,"['Cotahuma', ' CH ', '3']",11.237753379852
+2014,"['San Francisco', ' SF ', '1']",7.5096963797744
+2014,"['Plan Autopista', ' PA ', '12']",24.56365631032
+2014,"['Garaje Municipal', ' GM ', '1']",10.533160598137
+2014,"['Terminal', 'TM', '1']",6.6360111934637
+2014,"['Plaza Villarroel', 'PV', '2']",n.d.
+2014,"['Los Pinos', 'LP', '18']",n.d.
+2014,"['Llojeta Buenos Aires', 'LL', '4']",n.d.
+2014,"['Portada Central', 'PC', '9']",n.d.
+2015,"['Cota Cota ', ' CC ', '19']",23.58
+2015,"['Obrajes', ' OB ', '21']",17.04
+2015,"['Plaza Humbolt', ' PH ', '19']",19.8
+2015,"['Villa Fátima', ' VF ', '13']",17.45
+2015,"['San Antonio', ' SA ', '17']",n.d
+2015,"['Plaza Isabel la Católica', ' IC ', '2']",10.73
+2015,"['Cotahuma', ' CH ', '3']",11.23
+2015,"['San Francisco', ' SF ', '1']",9.7
+2015,"['Plan Autopista', ' PA ', '12']",24.23
+2015,"['Garaje Municipal', ' GM ', '1']",12.51
+2015,"['Terminal', 'TM', '1']",11.13
+2015,"['Plaza Villarroel', 'PV', '2']",n.d
+2015,"['Los Pinos', 'LP', '18']",n.d
+2015,"['Llojeta Buenos Aires', 'LL', '4']",n.d
+2015,"['Portada Central', 'PC', '9']",n.d
+2016,"['Cota Cota ', ' CC ', '19']",31.304153687021
+2016,"['Obrajes', ' OB ', '21']",22.989099951541
+2016,"['Plaza Humbolt', ' PH ', '19']",28.700670562107
+2016,"['Villa Fátima', ' VF ', '13']",25.032049956752
+2016,"['San Antonio', ' SA ', '17']",n.d
+2016,"['Plaza Isabel la Católica', ' IC ', '2']",13.045941468679
+2016,"['Cotahuma', ' CH ', '3']",15.04682526152
+2016,"['San Francisco', ' SF ', '1']",12.621797789411
+2016,"['Plan Autopista', ' PA ', '12']",41.103169134678
+2016,"['Garaje Municipal', ' GM ', '1']",15.545790732887
+2016,"['Terminal', 'TM', '1']",12.832180061027
+2016,"['Plaza Villarroel', 'PV', '2']",n.d
+2016,"['Los Pinos', 'LP', '18']",n.d
+2016,"['Llojeta Buenos Aires', 'LL', '4']",n.d
+2016,"['Portada Central', 'PC', '9']",n.d
+2017,"['Cota Cota ', ' CC ', '19']",30.134111027124
+2017,"['Obrajes', ' OB ', '21']",27.25206774773
+2017,"['Plaza Humbolt', ' PH ', '19']",29.50275677212
+2017,"['Villa Fátima', ' VF ', '13']",28.508887546313
+2017,"['San Antonio', ' SA ', '17']",39.362002275876
+2017,"['Plaza Isabel la Católica', ' IC ', '2']",15.47409851059
+2017,"['Cotahuma', ' CH ', '3']",17.501718831147
+2017,"['San Francisco', ' SF ', '1']",15.553403225995
+2017,"['Plan Autopista', ' PA ', '12']",43.185313221207
+2017,"['Garaje Municipal', ' GM ', '1']",20.443112396196
+2017,"['Terminal', 'TM', '1']",18.023380114968
+2017,"['Plaza Villarroel', 'PV', '2']",18.45705463548
+2017,"['Los Pinos', 'LP', '18']",32.569499521121
+2017,"['Llojeta Buenos Aires', 'LL', '4']",18.95832479699
+2017,"['Portada Central', 'PC', '9']",17.818296203925
+2018,"['Cota Cota ', ' CC ', '19']",30.3
+2018,"['Obrajes', ' OB ', '21']",21.9
+2018,"['Plaza Humbolt', ' PH ', '19']",30.5
+2018,"['Villa Fátima', ' VF ', '13']",24.2
+2018,"['San Antonio', ' SA ', '17']",30.6
+2018,"['Plaza Isabel la Católica', ' IC ', '2']",13.851278327706
+2018,"['Cotahuma', ' CH ', '3']",11.566870813636
+2018,"['San Francisco', ' SF ', '1']",11.256264598097
+2018,"['Plan Autopista', ' PA ', '12']",40.289206648268
+2018,"['Garaje Municipal', ' GM ', '1']",15.031790172746
+2018,"['Terminal', 'TM', '1']",12.161009636891
+2018,"['Plaza Villarroel', 'PV', '2']",24.322091249758
+2018,"['Los Pinos', 'LP', '18']",28.142756901997
+2018,"['Llojeta Buenos Aires', 'LL', '4']",11.817185292427
+2018,"['Portada Central', 'PC', '9']",10.598537134552
+2019,"['Cota Cota ', ' CC ', '19']",25.78
+2019,"['Obrajes', ' OB ', '21']",18.65
+2019,"['Plaza Humbolt', ' PH ', '19']",25.06
+2019,"['Villa Fátima', ' VF ', '13']",24.2
+2019,"['San Antonio', ' SA ', '17']",26.57
+2019,"['Plaza Isabel la Católica', ' IC ', '2']",14.69
+2019,"['Cotahuma', ' CH ', '3']",13.58
+2019,"['San Francisco', ' SF ', '1']",13.57
+2019,"['Plan Autopista', ' PA ', '12']",33.07
+2019,"['Garaje Municipal', ' GM ', '1']",15.26
+2019,"['Terminal', 'TM', '1']",15.38
+2019,"['Plaza Villarroel', 'PV', '2']",24.36
+2019,"['Los Pinos', 'LP', '18']",22.78
+2019,"['Llojeta Buenos Aires', 'LL', '4']",14.49
+2019,"['Portada Central', 'PC', '9']",17.84
+2020,"['Cota Cota ', ' CC ', '19']",31.019062521653
+2020,"['Obrajes', ' OB ', '21']",25.532121524524
+2020,"['Plaza Humbolt', ' PH ', '19']",34.749654489182
+2020,"['Villa Fátima', ' VF ', '13']",30.734333092926
+2020,"['San Antonio', ' SA ', '17']",32.367923872865
+2020,"['Plaza Isabel la Católica', ' IC ', '2']",25.028899126548
+2020,"['Cotahuma', ' CH ', '3']",20.619140356915
+2020,"['San Francisco', ' SF ', '1']",23.797473804901
+2020,"['Plan Autopista', ' PA ', '12']",40.190973514655
+2020,"['Garaje Municipal', ' GM ', '1']",26.448254637142
+2020,"['Terminal', 'TM', '1']",24.011783617824
+2020,"['Plaza Villarroel', 'PV', '2']",34.042154112638
+2020,"['Los Pinos', 'LP', '18']",32.183012864446
+2020,"['Llojeta Buenos Aires', 'LL', '4']",20.10000233775
+2020,"['Portada Central', 'PC', '9']",25.70948214273
+2021,"['Cota Cota ', ' CC ', '19']",25.295509110511
+2021,"['Obrajes', ' OB ', '21']",20.688182645589
+2021,"['Plaza Humbolt', ' PH ', '19']",25.204816430681
+2021,"['Villa Fátima', ' VF ', '13']",22.036005181792
+2021,"['San Antonio', ' SA ', '17']",28.283822664774
+2021,"['Plaza Isabel la Católica', ' IC ', '2']",14.340194842806
+2021,"['Cotahuma', ' CH ', '3']",14.74926105519
+2021,"['San Francisco', ' SF ', '1']",14.247011758142
+2021,"['Plan Autopista', ' PA ', '12']",35.327370304624
+2021,"['Garaje Municipal', ' GM ', '1']",17.306460213774
+2021,"['Terminal', 'TM', '1']",17.235852943997
+2021,"['Plaza Villarroel', 'PV', '2']",26.878458881338
+2021,"['Los Pinos', 'LP', '18']",24.65742971939
+2021,"['Llojeta Buenos Aires', 'LL', '4']",14.878027167173
+2021,"['Portada Central', 'PC', '9']",22.796263874008
+2022,"['Cota Cota ', ' CC ', '19']",24.4
+2022,"['Obrajes', ' OB ', '21']",19.6
+2022,"['Plaza Humbolt', ' PH ', '19']",23
+2022,"['Villa Fátima', ' VF ', '13']",24.1
+2022,"['San Antonio', ' SA ', '17']",23.6
+2022,"['Plaza Isabel la Católica', ' IC ', '2']",14.6
+2022,"['Cotahuma', ' CH ', '3']",14.5
+2022,"['San Francisco', ' SF ', '1']",12.8
+2022,"['Plan Autopista', ' PA ', '12']",29.3
+2022,"['Garaje Municipal', ' GM ', '1']",15.6
+2022,"['Terminal', 'TM', '1']",14.7
+2022,"['Plaza Villarroel', 'PV', '2']",26.1
+2022,"['Los Pinos', 'LP', '18']",24.9
+2022,"['Llojeta Buenos Aires', 'LL', '4']",13.4
+2022,"['Portada Central', 'PC', '9']",18.6
+2023,"['Cota Cota ', ' CC ', '19']",21.99
+2023,"['Obrajes', ' OB ', '21']",19.15
+2023,"['Plaza Humbolt', ' PH ', '19']",25.25
+2023,"['Villa Fátima', ' VF ', '13']",24.75
+2023,"['San Antonio', ' SA ', '17']",27.01
+2023,"['Plaza Isabel la Católica', ' IC ', '2']",15.63
+2023,"['Cotahuma', ' CH ', '3']",14.3
+2023,"['San Francisco', ' SF ', '1']",16.95
+2023,"['Plan Autopista', ' PA ', '12']",28.72
+2023,"['Garaje Municipal', ' GM ', '1']",19.39
+2023,"['Terminal', 'TM', '1']",17.44
+2023,"['Plaza Villarroel', 'PV', '2']",22.7
+2023,"['Los Pinos', 'LP', '18']",21.81
+2023,"['Llojeta Buenos Aires', 'LL', '4']",16.57
+2023,"['Portada Central', 'PC', '9']",17.09
+2024,"['Cota Cota ', ' CC ', '19']",26
+2024,"['Obrajes', ' OB ', '21']",27
+2024,"['Plaza Humbolt', ' PH ', '19']",29
+2024,"['Villa Fátima', ' VF ', '13']",21
+2024,"['San Antonio', ' SA ', '17']",32
+2024,"['Plaza Isabel la Católica', ' IC ', '2']",20
+2024,"['Cotahuma', ' CH ', '3']",21
+2024,"['San Francisco', ' SF ', '1']",18
+2024,"['Plan Autopista', ' PA ', '12']",34
+2024,"['Garaje Municipal', ' GM ', '1']",24
+2024,"['Terminal', 'TM', '1']",26
+2024,"['Plaza Villarroel', 'PV', '2']",27
+2024,"['Los Pinos', 'LP', '18']",28
+2024,"['Llojeta Buenos Aires', 'LL', '4']",20
+2024,"['Portada Central', 'PC', '9']",22
+2025,"['Cota Cota ', ' CC ', '19']",28
+2025,"['Obrajes', ' OB ', '21']",24
+2025,"['Plaza Humbolt', ' PH ', '19']",26
+2025,"['Villa Fátima', ' VF ', '13']",18
+2025,"['San Antonio', ' SA ', '17']",27
+2025,"['Plaza Isabel la Católica', ' IC ', '2']",12
+2025,"['Cotahuma', ' CH ', '3']",15
+2025,"['San Francisco', ' SF ', '1']",14
+2025,"['Plan Autopista', ' PA ', '12']",33
+2025,"['Garaje Municipal', ' GM ', '1']",16
+2025,"['Terminal', 'TM', '1']",16
+2025,"['Plaza Villarroel', 'PV', '2']",24
+2025,"['Los Pinos', 'LP', '18']",28
+2025,"['Llojeta Buenos Aires', 'LL', '4']",16
+2025,"['Portada Central', 'PC', '9']",17

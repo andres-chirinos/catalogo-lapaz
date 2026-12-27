@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c459-servicios-basicos-disponibles-en-las-estaciones-integrales-y-modulos-p",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 17380,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 640
+      },
+      "target_ref": "nodes/c459-servicios-basicos-disponibles-en-las-estaciones-integrales-y-modulos-p/data.csv",
+      "target_sha256": "5bc039ecc13d1940ddeead136d1c9da5e2fb16b155117984381f0a45cc1500c8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

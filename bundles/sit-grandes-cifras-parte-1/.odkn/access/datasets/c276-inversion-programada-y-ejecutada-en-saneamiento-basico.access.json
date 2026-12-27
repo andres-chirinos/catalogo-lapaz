@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c276-inversion-programada-y-ejecutada-en-saneamiento-basico",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c276-inversion-programada-y-ejecutada-en-saneamiento-basico/data.csv",
+      "contract_ref": "nodes/c276-inversion-programada-y-ejecutada-en-saneamiento-basico/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    },
+    {
+      "id": "sit-cuadro-276",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/276",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/276",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c276-inversion-programada-y-ejecutada-en-saneamiento-basico/datapackage.yaml",
+      "max_bytes_hint": 1048576,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

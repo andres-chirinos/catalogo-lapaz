@@ -1,0 +1,23 @@
+name: c30-certificados-de-obito-emitidos-en-el-cementerio-general-segun-mes
+title: CERTIFICADOS DE ÓBITO EMITIDOS EN EL CEMENTERIO GENERAL SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CERTIFICADOS DE ÓBITO EMITIDOS
+  EN EL CEMENTERIO GENERAL SEGÚN MES, 2010 - 2021 (p). Unidad: (En número de certificados
+  y en bolivianos). Fuente: Entidad Descentralizada Municipal de Cementerios de La
+  Paz.'
+resources:
+- name: c30-certificados-de-obito-emitidos-en-el-cementerio-general-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

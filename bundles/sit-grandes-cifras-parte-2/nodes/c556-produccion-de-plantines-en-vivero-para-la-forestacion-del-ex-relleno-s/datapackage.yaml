@@ -1,0 +1,21 @@
+name: c556-produccion-de-plantines-en-vivero-para-la-forestacion-del-ex-relleno-s
+title: PRODUCCIÓN DE PLANTINES EN VIVERO PARA LA FORESTACIÓN DEL EX-RELLENO SANITARIO
+  DE MALLASA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRODUCCIÓN DE PLANTINES EN VIVERO
+  PARA LA FORESTACIÓN DEL EX-RELLENO SANITARIO DE MALLASA, 2011 - 2021 (p). Unidad:
+  (En unidades). Fuente: Empresa Municipal de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c556-produccion-de-plantines-en-vivero-para-la-forestacion-del-ex-relleno-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

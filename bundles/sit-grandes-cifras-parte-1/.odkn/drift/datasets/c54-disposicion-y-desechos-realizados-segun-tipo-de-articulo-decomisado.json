@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c54-disposicion-y-desechos-realizados-segun-tipo-de-articulo-decomisado",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6257,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 75
+      },
+      "target_ref": "nodes/c54-disposicion-y-desechos-realizados-segun-tipo-de-articulo-decomisado/data.csv",
+      "target_sha256": "8f646693973db214f05bf31106a096481b7f7331adc9046ed802494d4d874737"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

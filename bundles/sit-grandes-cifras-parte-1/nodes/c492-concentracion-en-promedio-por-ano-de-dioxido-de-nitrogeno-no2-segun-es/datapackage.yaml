@@ -1,0 +1,21 @@
+name: c492-concentracion-en-promedio-por-ano-de-dioxido-de-nitrogeno-no2-segun-es
+title: CONCENTRACIÓN, EN PROMEDIO POR AÑO, DE DIÓXIDO DE NITRÓGENO (NO2) SEGÚN ESTACIÓN
+  DE MONITOREO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONCENTRACIÓN, EN PROMEDIO POR
+  AÑO, DE DIÓXIDO DE NITRÓGENO (NO2) SEGÚN ESTACIÓN DE MONITOREO, 2010 - 2021 (p).
+  Unidad: (En µgNO2/m3). Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c492-concentracion-en-promedio-por-ano-de-dioxido-de-nitrogeno-no2-segun-es
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ESTACIÓN DE MONITOREO
+      type: string
+    - name: valor
+      type: string

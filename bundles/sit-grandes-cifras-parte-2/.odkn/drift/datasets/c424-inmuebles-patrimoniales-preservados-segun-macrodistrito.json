@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c424-inmuebles-patrimoniales-preservados-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6532,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 196
+      },
+      "target_ref": "nodes/c424-inmuebles-patrimoniales-preservados-segun-macrodistrito/data.csv",
+      "target_sha256": "3b8cce13a8ea220f89dd0e969b647646e852875daaa32d233059916a6e4d0530"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

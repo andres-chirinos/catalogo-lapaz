@@ -1,0 +1,24 @@
+name: c456-personal-que-trabaja-en-estaciones-integrales-y-modulos-policiales-seg
+title: PERSONAL QUE TRABAJA EN ESTACIONES INTEGRALES Y MÓDULOS POLICIALES SEGÚN MACRODISTRITO
+  Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAL QUE TRABAJA EN ESTACIONES
+  INTEGRALES Y MÓDULOS POLICIALES SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2020. Unidad:
+  (En número de efectivos policiales). Fuente: Secretaría Municipal de Movilidad y
+  Seguridad Ciudadana - Dirección de Seguridad Ciudadana - Unidad de Prevención Situacional.'
+resources:
+- name: c456-personal-que-trabaja-en-estaciones-integrales-y-modulos-policiales-seg
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

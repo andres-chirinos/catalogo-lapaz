@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c151-programa-deporte-asociativo-competitivo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4330,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c151-programa-deporte-asociativo-competitivo/data.csv",
+      "target_sha256": "2227165302efe7221836c4e8d763a9f8572cb7349554cdd7b4f27dad775cc038"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

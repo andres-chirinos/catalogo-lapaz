@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c172-tiempo-de-activacion-para-la-atencion-de-casos-solicitados-1-sema-165",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6827,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c172-tiempo-de-activacion-para-la-atencion-de-casos-solicitados-1-sema-165/data.csv",
+      "target_sha256": "f87c5f760ad4d2d4e05bb7afa587b74eee6ee76ab3d963fd2efe651d318ebfc2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

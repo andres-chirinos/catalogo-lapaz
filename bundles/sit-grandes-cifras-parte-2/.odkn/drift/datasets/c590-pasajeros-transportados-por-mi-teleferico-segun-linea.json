@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c590-pasajeros-transportados-por-mi-teleferico-segun-linea",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6820,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c590-pasajeros-transportados-por-mi-teleferico-segun-linea/data.csv",
+      "target_sha256": "20af0ac7da53d3848fa6fb07b3ea7e1b11095b63ec8c062cb42359fc2418eec7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

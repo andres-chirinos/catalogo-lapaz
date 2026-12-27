@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c415-participantes-en-actividades-y-programas-especiales-en-museos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7803,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c415-participantes-en-actividades-y-programas-especiales-en-museos/data.csv",
+      "target_sha256": "b5da2b50e9795f9479cc6d42af55a38ab195f6ff78b2e88c46443737449c1fb9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

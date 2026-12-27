@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c370-cursos-de-manipulacion-de-alimentos-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11078,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 408
+      },
+      "target_ref": "nodes/c370-cursos-de-manipulacion-de-alimentos-por-mes/data.csv",
+      "target_sha256": "74c559607606e3b06a194cc322f2e4b519af16158d6fb21ee6e519d2d5d5cff1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

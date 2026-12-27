@@ -1,0 +1,22 @@
+name: c539-cobro-por-salida-de-buses-de-la-terminal-segun-mes
+title: COBRO POR SALIDA DE BUSES DE LA TERMINAL SEGÚN MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: COBRO POR SALIDA DE BUSES DE
+  LA TERMINAL SEGÚN MES, 2010 - 2021 (p). Unidad: (En número de buses y en bolivianos).
+  Fuente: Entidad Descentralizada Municipal Terminal de Buses La Paz.'
+resources:
+- name: c539-cobro-por-salida-de-buses-de-la-terminal-segun-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

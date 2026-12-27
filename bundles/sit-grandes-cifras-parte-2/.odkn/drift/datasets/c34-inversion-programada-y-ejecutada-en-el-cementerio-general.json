@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c34-inversion-programada-y-ejecutada-en-el-cementerio-general",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 682,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c34-inversion-programada-y-ejecutada-en-el-cementerio-general/data.csv",
+      "target_sha256": "5b1af33c571d9de41fba893529dab970534414b7200304af06d003f57d85be34"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

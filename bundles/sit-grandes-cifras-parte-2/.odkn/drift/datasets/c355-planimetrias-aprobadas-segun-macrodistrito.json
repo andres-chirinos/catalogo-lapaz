@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c355-planimetrias-aprobadas-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 668,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 40
+      },
+      "target_ref": "nodes/c355-planimetrias-aprobadas-segun-macrodistrito/data.csv",
+      "target_sha256": "41190aa1b0b95358197614085e8c9088a544cc2750770a009780d319c14f9a1c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

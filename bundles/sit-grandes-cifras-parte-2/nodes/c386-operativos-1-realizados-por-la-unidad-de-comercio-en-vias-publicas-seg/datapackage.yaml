@@ -1,0 +1,21 @@
+name: c386-operativos-1-realizados-por-la-unidad-de-comercio-en-vias-publicas-seg
+title: OPERATIVOS (1) REALIZADOS POR LA UNIDAD DE COMERCIO EN VÍAS PÚBLICAS SEGÚN
+  MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: OPERATIVOS (1) REALIZADOS POR
+  LA UNIDAD DE COMERCIO EN VÍAS PÚBLICAS SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Despacho Alcalde Municipal - Dirección Municipal de Gobernabilidad.'
+resources:
+- name: c386-operativos-1-realizados-por-la-unidad-de-comercio-en-vias-publicas-seg
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

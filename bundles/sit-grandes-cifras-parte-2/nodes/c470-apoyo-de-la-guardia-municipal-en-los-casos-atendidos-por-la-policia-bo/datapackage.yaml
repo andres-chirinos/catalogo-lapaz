@@ -1,0 +1,21 @@
+name: c470-apoyo-de-la-guardia-municipal-en-los-casos-atendidos-por-la-policia-bo
+title: APOYO DE LA GUARDIA MUNICIPAL EN LOS CASOS ATENDIDOS POR LA POLICÍA BOLIVIANA
+  U OTRAS ORGANIZACIONES CIVILES O PÚBLICAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: COMUNICACIÓN PARA LA ATENCIÓN
+  POR LA POLICÍA BOLIVIANA, 2015 - 2021 (p). Unidad: (En número). Fuente: Secretaría
+  Municipal de Movilidad y Seguridad Ciudadana - Unidad de la Guardia Municipal.'
+resources:
+- name: c470-apoyo-de-la-guardia-municipal-en-los-casos-atendidos-por-la-policia-bo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

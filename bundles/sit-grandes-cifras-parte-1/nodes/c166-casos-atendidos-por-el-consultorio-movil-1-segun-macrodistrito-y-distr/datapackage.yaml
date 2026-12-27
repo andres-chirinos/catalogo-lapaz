@@ -1,0 +1,20 @@
+name: c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr
+title: CASOS ATENDIDOS POR EL CONSULTORIO MÓVIL (1) SEGÚN MACRODISTRITO Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CASOS ATENDIDOS POR EL CONSULTORIO
+  MÓVIL (1) SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c166-casos-atendidos-por-el-consultorio-movil-1-segun-macrodistrito-y-distr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

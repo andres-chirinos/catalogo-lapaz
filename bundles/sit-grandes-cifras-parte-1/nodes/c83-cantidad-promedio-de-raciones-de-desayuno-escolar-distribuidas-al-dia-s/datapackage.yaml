@@ -1,0 +1,21 @@
+name: c83-cantidad-promedio-de-raciones-de-desayuno-escolar-distribuidas-al-dia-s
+title: CANTIDAD PROMEDIO DE RACIONES DE DESAYUNO ESCOLAR DISTRIBUIDAS AL DÍA SEGÚN
+  NIVEL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO PROMEDIO DE RACIONES DE
+  DESAYUNO ESCOLAR DISTRIBUIDAS AL DÍA SEGÚN NIVEL, 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Educación.'
+resources:
+- name: c83-cantidad-promedio-de-raciones-de-desayuno-escolar-distribuidas-al-dia-s
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: NIVEL
+      type: string
+    - name: valor
+      type: string

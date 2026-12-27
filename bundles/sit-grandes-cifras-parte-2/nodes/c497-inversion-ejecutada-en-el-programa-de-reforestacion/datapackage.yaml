@@ -1,0 +1,20 @@
+name: c497-inversion-ejecutada-en-el-programa-de-reforestacion
+title: INVERSIÓN EJECUTADA EN EL PROGRAMA DE REFORESTACIÓN
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN EJECUTADA EN EL PROGRAMA
+  DE REFORESTACIÓN, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Autoridad Ambiental
+  Municipal - Unidad de Biodiversidad y Conservación.'
+resources:
+- name: c497-inversion-ejecutada-en-el-programa-de-reforestacion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

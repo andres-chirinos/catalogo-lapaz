@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c480-promedio-de-vehiculos-por-linea-de-transporte-segun-modalidad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1395,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 30
+      },
+      "target_ref": "nodes/c480-promedio-de-vehiculos-por-linea-de-transporte-segun-modalidad/data.csv",
+      "target_sha256": "41a821f95d810a092d7c54c6dd16a488de818f1faaeb94963eb627214f2b44d5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

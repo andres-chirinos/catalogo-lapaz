@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c391-resultados-plataforma-de-creacion-de-empresas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7360,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/c391-resultados-plataforma-de-creacion-de-empresas/data.csv",
+      "target_sha256": "b64ee5d33dd43e2b9d5e429bd03d421452362a994f30326eb0ce04446fd8cff9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

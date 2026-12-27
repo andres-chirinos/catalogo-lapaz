@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c576-cantidad-de-barrios-participantes-en-audiencias-distritales-segun-macr",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3312,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c576-cantidad-de-barrios-participantes-en-audiencias-distritales-segun-macr/data.csv",
+      "target_sha256": "8bd6077da73401f5c35c2a9b1b2e65eb9a29bee9cb563be10d2461995c824d3a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

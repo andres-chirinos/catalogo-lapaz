@@ -1,0 +1,21 @@
+name: c37-refaccion-ampliacion-y-equipamiento-de-ambientes-para-visitantes-en-el
+title: REFACCIÓN, AMPLIACIÓN Y EQUIPAMIENTO DE AMBIENTES PARA VISITANTES EN EL ZOOLÓGICO
+  MUNICIPAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REFACCIÓN, AMPLIACIÓN Y EQUIPAMIENTO
+  DE AMBIENTES PARA VISITANTES EN EL ZOOLÓGICO MUNICIPAL, 2010 - 2021 (p). Unidad:
+  (En número). Fuente: Bioparque Municipal Vesty Pakos.'
+resources:
+- name: c37-refaccion-ampliacion-y-equipamiento-de-ambientes-para-visitantes-en-el
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

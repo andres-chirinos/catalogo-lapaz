@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c36-animales-del-zoologico-municipal-por-numero-de-especies-y-animales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 463,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c36-animales-del-zoologico-municipal-por-numero-de-especies-y-animales/data.csv",
+      "target_sha256": "6b7cf2b41153450e3c215e5413142285619f60162cce9b707df540ee41927e56"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

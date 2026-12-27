@@ -1,0 +1,22 @@
+name: c603-camaras-de-vigilancia-administradas-por-el-gobierno-autonomo-municipal
+title: CÁMARAS DE VIGILANCIA ADMINISTRADAS POR EL GOBIERNO AUTÓNOMO MUNICIPAL DE LA
+  PAZ SEGÚN CUENCA
+description: 'MUNICIPIO DE LA PAZ: CÁMARAS DE VIGILANCIA ADMINISTRADAS POR EL GOBIERNO
+  AUTÓNOMO MUNICIPAL DE LA PAZ SEGÚN CUENCA, 2022 (p). Unidad: (En número). Fuente:
+  Secretaría Municipal de Resiliencia y Gestión de Vulnerabilidades - Dirección de
+  Análisis del Riesgo y Proyectos Estratégicos - Unidad de Sistema de Alerta Temprana.'
+resources:
+- name: c603-camaras-de-vigilancia-administradas-por-el-gobierno-autonomo-municipal
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CUENCA
+      type: string
+    - name: valor
+      type: string

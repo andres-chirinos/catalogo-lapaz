@@ -1,0 +1,21 @@
+name: c302-inversion-programada-y-ejecutada-en-empedrados
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN EMPEDRADOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN EMPEDRADOS, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c302-inversion-programada-y-ejecutada-en-empedrados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c205-intervenciones-bacheo-y-recapeo-realizados-por-la-unidad-de-mantenimie",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 8296,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 252
+      },
+      "target_ref": "nodes/c205-intervenciones-bacheo-y-recapeo-realizados-por-la-unidad-de-mantenimie/data.csv",
+      "target_sha256": "10d36b1a45eeb10bbe33f7bf0ac4885e479eb745ebd66d84dc2edf568482e362"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

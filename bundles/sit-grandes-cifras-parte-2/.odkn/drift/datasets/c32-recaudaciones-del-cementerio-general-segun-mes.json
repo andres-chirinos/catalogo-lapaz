@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c32-recaudaciones-del-cementerio-general-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4082,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c32-recaudaciones-del-cementerio-general-segun-mes/data.csv",
+      "target_sha256": "291221e20ea41926e38291e4b75d7d05a415de46681a1fa4b5a741a2407c26be"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

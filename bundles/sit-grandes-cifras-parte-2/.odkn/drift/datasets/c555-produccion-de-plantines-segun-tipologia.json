@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c555-produccion-de-plantines-segun-tipologia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 906,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c555-produccion-de-plantines-segun-tipologia/data.csv",
+      "target_sha256": "f812758288eefc66f0015aaf59db7a33f39ce3066d98f3859fe756d565adf85e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

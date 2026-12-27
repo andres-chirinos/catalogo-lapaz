@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c129-casos-registrados-en-los-servicios-legales-integrales-por-tipo-de-caso",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6101,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 155
+      },
+      "target_ref": "nodes/c129-casos-registrados-en-los-servicios-legales-integrales-por-tipo-de-caso/data.csv",
+      "target_sha256": "951a9234709db0e190f95cc16491c243b535897036e78df70bb4e91982a5e96d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c581-inspecciones-para-seguimiento-de-obras-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2650,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c581-inspecciones-para-seguimiento-de-obras-segun-macrodistrito/data.csv",
+      "target_sha256": "bdfdc36a1fc7b102092d808d5c2714a7620d1fe7d8896bd7f15386dd678ad15d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

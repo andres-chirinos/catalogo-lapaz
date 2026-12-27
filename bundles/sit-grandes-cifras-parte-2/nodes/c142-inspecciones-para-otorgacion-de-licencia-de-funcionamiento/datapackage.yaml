@@ -1,0 +1,20 @@
+name: c142-inspecciones-para-otorgacion-de-licencia-de-funcionamiento
+title: INSPECCIONES PARA OTORGACIÓN DE LICENCIA DE FUNCIONAMIENTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INSPECCIONES PARA OTORGACIÓN
+  DE LICENCIA DE FUNCIONAMIENTO, 2010 - 2021 (p). Unidad: (En número de inspecciones).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c142-inspecciones-para-otorgacion-de-licencia-de-funcionamiento
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AÑO
+      type: string
+    - name: valor
+      type: string

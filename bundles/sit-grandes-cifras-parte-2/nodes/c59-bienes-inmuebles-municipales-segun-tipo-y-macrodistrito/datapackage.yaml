@@ -1,0 +1,23 @@
+name: c59-bienes-inmuebles-municipales-segun-tipo-y-macrodistrito
+title: BIENES INMUEBLES MUNICIPALES SEGÚN TIPO Y MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: BIENES INMUEBLES MUNICIPALES
+  SEGÚN TIPO Y MACRODISTRITO, 2010 - 2021 (p). Unidad: (En cantidad y en bolivianos).
+  Fuente: Secretaría Municipal de Administración y Finanzas- Dirección de Administración
+  General.'
+resources:
+- name: c59-bienes-inmuebles-municipales-segun-tipo-y-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

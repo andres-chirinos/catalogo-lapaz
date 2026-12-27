@@ -1,0 +1,22 @@
+name: c141-actividad-de-mascotas-y-animales-vacunados-casos-de-rabia-esterilizaci
+title: ACTIVIDAD DE MASCOTAS Y ANIMALES VACUNADOS, CASOS DE RABIA, ESTERILIZACIÓN
+  (1)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACTIVIDADES DE LA UNIDAD DE SALUD
+  INTEGRAL DE ANIMALES Y ZOONOSIS (1), 2010 - 2021 (p). Unidad: (En número). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral
+  -Unidad de Atención Integral de Animales y Zoonosis.'
+resources:
+- name: c141-actividad-de-mascotas-y-animales-vacunados-casos-de-rabia-esterilizaci
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

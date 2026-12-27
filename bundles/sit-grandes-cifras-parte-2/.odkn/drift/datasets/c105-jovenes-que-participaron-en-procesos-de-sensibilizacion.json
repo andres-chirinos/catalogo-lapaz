@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c105-jovenes-que-participaron-en-procesos-de-sensibilizacion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2194,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c105-jovenes-que-participaron-en-procesos-de-sensibilizacion/data.csv",
+      "target_sha256": "7ec1f23d60cee72fed07b44eb86f0a80e497694c9d1e1622fb805f306af52342"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

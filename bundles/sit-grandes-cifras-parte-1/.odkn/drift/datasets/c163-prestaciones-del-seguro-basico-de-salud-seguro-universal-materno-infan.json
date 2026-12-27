@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c163-prestaciones-del-seguro-basico-de-salud-seguro-universal-materno-infan",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2119,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c163-prestaciones-del-seguro-basico-de-salud-seguro-universal-materno-infan/data.csv",
+      "target_sha256": "18088c10e40619e72a5b0d33e3605cf854ce395435615e6478bebc0168bff9e2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

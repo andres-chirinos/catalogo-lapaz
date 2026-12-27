@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c526-programas-y-participantes-de-formacion-postgradual-especializada",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 610,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 12
+      },
+      "target_ref": "nodes/c526-programas-y-participantes-de-formacion-postgradual-especializada/data.csv",
+      "target_sha256": "5ed7a731d755b5fa8875d54d6665a00a68470eb762fe2969ead64d3b6dd4bd1d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

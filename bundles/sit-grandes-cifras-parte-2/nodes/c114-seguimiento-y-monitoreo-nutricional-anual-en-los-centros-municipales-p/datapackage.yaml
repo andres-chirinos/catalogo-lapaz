@@ -1,0 +1,23 @@
+name: c114-seguimiento-y-monitoreo-nutricional-anual-en-los-centros-municipales-p
+title: SEGUIMIENTO Y MONITOREO NUTRICIONAL ANUAL EN LOS CENTROS MUNICIPALES PARA EL
+  DESARROLLO INFANTIL
+description: 'SEGUIMIENTO Y MONITOREO NUTRICIONAL ANUAL EN LOS CENTROS MUNICIPALES
+  PARA EL DESARROLLO INFANTIL. Unidad: (En número de niños/as asistentes). Fuente:
+  Secretaria Municipal de Desarrollo Humano -Dirección de Atención Social Integral.'
+resources:
+- name: c114-seguimiento-y-monitoreo-nutricional-anual-en-los-centros-municipales-p
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MONITOREO NUTRICIONAL
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c113-atencion-de-los-ninos-y-ninas-en-los-centros-municipales-para-el-desar",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11021,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 224
+      },
+      "target_ref": "nodes/c113-atencion-de-los-ninos-y-ninas-en-los-centros-municipales-para-el-desar/data.csv",
+      "target_sha256": "e6ad295c03c7b7486c420db7185a7169052ba2968edeb7a2fac0396425aae91b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

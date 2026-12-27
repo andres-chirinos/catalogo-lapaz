@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c493-concentracion-en-promedio-anual-de-material-particulado-en-suspension",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2258,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c493-concentracion-en-promedio-anual-de-material-particulado-en-suspension/data.csv",
+      "target_sha256": "f6b39560183fa1e7a9ad5ea331d7e923516316e48d0e0153b44b8a6267f68527"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

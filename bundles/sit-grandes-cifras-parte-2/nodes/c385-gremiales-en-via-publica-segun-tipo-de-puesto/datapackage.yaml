@@ -1,0 +1,20 @@
+name: c385-gremiales-en-via-publica-segun-tipo-de-puesto
+title: GREMIALES EN VÍA PÚBLICA SEGÚN TIPO DE PUESTO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GREMIALES EN VÍA PÚBLICA SEGÚN
+  TIPO DE PUESTO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Desarrollo Económico - Dirección de Actividades Económicas y Mercados.'
+resources:
+- name: c385-gremiales-en-via-publica-segun-tipo-de-puesto
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE PUESTO
+      type: string
+    - name: valor
+      type: string

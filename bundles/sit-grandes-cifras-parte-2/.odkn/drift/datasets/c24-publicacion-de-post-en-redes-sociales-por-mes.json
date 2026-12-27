@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c24-publicacion-de-post-en-redes-sociales-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2190,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 132
+      },
+      "target_ref": "nodes/c24-publicacion-de-post-en-redes-sociales-por-mes/data.csv",
+      "target_sha256": "7feff38b933583c47ecbabb0c2e3f2f4137d24f6c21a51839dffd8aaaa644c77"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

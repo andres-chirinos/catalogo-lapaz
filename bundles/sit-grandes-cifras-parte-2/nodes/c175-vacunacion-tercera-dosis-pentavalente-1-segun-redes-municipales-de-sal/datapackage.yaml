@@ -1,0 +1,20 @@
+name: c175-vacunacion-tercera-dosis-pentavalente-1-segun-redes-municipales-de-sal
+title: VACUNACIÓN TERCERA DOSIS PENTAVALENTE (1) SEGÚN REDES MUNICIPALES DE SALUD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: VACUNACIÓN TERCERA DOSIS PENTAVALENTE
+  (1) SEGÚN REDES MUNICIPALES DE SALUD, 2010 - 2021 (p). Unidad: (En número de niños).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c175-vacunacion-tercera-dosis-pentavalente-1-segun-redes-municipales-de-sal
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: RED
+      type: string
+    - name: valor
+      type: string

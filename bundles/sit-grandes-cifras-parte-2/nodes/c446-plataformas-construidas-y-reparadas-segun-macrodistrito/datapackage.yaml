@@ -1,0 +1,20 @@
+name: c446-plataformas-construidas-y-reparadas-segun-macrodistrito
+title: PLATAFORMAS CONSTRUIDAS Y REPARADAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PLATAFORMAS CONSTRUIDAS Y REPARADAS
+  SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Planificación - Línea Base de Inversión Histórica.'
+resources:
+- name: c446-plataformas-construidas-y-reparadas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

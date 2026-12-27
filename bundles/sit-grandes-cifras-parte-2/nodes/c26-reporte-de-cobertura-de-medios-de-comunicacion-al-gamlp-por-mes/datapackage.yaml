@@ -1,0 +1,20 @@
+name: c26-reporte-de-cobertura-de-medios-de-comunicacion-al-gamlp-por-mes
+title: REPORTE DE COBERTURA DE MEDIOS DE COMUNICACIÓN AL GAMLP POR MES
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REPORTE DE COBERTURA DE MEDIOS
+  DE COMUNICACIÓN AL GAMLP POR AÑO, 2018 - 2020. Unidad: (En número). Fuente: Despacho
+  Alcalde Municipal - Dirección de Comunicación.'
+resources:
+- name: c26-reporte-de-cobertura-de-medios-de-comunicacion-al-gamlp-por-mes
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: valor
+      type: string

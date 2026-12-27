@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c139-casos-atendidos-por-la-linea-de-emergencia-156-1-segun-via-de-denuncia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 637,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c139-casos-atendidos-por-la-linea-de-emergencia-156-1-segun-via-de-denuncia/data.csv",
+      "target_sha256": "dd2f240e3dd3f20553a8611a2efde9437f6f5b21a893b4be089a32c16c40ba24"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

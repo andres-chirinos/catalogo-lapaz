@@ -1,0 +1,20 @@
+name: c431-espectadores-segun-principales-entradas-o-expresiones-folkloricas
+title: ESPECTADORES SEGÚN PRINCIPALES ENTRADAS O EXPRESIONES FOLKLÓRICAS
+description: 'MUNICIPIO DE LA PAZ: ESPECTADORES SEGÚN PRINCIPALES ENTRADAS O EXPRESIONES
+  FOLKLÓRICAS, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Culturas - Dirección de Promoción de la Diversidad Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c431-espectadores-segun-principales-entradas-o-expresiones-folkloricas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ENTRADAS FOLKLÓRICAS
+      type: string
+    - name: valor
+      type: string

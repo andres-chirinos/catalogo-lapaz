@@ -1,0 +1,21 @@
+name: c621-instrumentos-de-administracion-territorial-aprobadas-segun-macrodistri
+title: INSTRUMENTOS DE ADMINISTRACIÓN TERRITORIAL APROBADAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INSTRUMENTOS DE ADMINISTRACIÓN
+  TERRITORIAL APROBADAS SEGÚN MACRODISTRITO, 2010-2023. Unidad: (En número). Fuente:
+  Secretaría Municipal de Planificación - Dirección de Desarrollo y Administración
+  Territorial.'
+resources:
+- name: c621-instrumentos-de-administracion-territorial-aprobadas-segun-macrodistri
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

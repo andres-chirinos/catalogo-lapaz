@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c351-recaudacion-por-concepto-de-certificaciones-catastrales-otorgadas-por",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11133,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 384
+      },
+      "target_ref": "nodes/c351-recaudacion-por-concepto-de-certificaciones-catastrales-otorgadas-por/data.csv",
+      "target_sha256": "d61b1aa25fca15a8eef3b3bd3c87a7a443cf5e2a92ea21c8a126591c249b1052"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

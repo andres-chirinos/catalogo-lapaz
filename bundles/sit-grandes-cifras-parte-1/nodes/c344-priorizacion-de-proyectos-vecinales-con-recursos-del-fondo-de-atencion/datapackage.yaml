@@ -1,0 +1,25 @@
+name: c344-priorizacion-de-proyectos-vecinales-con-recursos-del-fondo-de-atencion
+title: PRIORIZACIÓN DE PROYECTOS VECINALES CON RECURSOS DEL FONDO DE ATENCIÓN CIUDADANA
+  SEGÚN MACRODISTRITO Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRIORIZACIÓN DE PROYECTOS VECINALES
+  CON RECURSOS DEL FONDO DE ATENCIÓN CIUDADANA SEGÚN MACRODISTRITO Y DISTRITO , 2010
+  - 2021 (p). Unidad: (En número y en bolivianos). Fuente: Secretaría Municipal de
+  Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Línea Base Histórica de Inversión Municipal.'
+resources:
+- name: c344-priorizacion-de-proyectos-vecinales-con-recursos-del-fondo-de-atencion
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

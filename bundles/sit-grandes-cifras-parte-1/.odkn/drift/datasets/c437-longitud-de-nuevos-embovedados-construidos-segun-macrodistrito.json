@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c437-longitud-de-nuevos-embovedados-construidos-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1627,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c437-longitud-de-nuevos-embovedados-construidos-segun-macrodistrito/data.csv",
+      "target_sha256": "213facdc7c65a14081027508001b28cc4be0f59fc01118f5c632f98a5dd58fcb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

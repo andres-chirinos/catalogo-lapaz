@@ -1,0 +1,21 @@
+name: c502-monto-recaudado-en-impuestos-de-inmuebles-vehiculos-transferencias-de
+title: MONTO RECAUDADO EN IMPUESTOS DE INMUEBLES, VEHÍCULOS, TRANSFERENCIAS DE INMUEBLES
+  Y TRANSFERENCIAS DE VEHÍCULOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MONTO RECAUDADO EN IMPUESTOS
+  DE INMUEBLES, VEHÍCULOS, TRANSFERENCIAS DE INMUEBLES Y TRANSFERENCIAS DE VEHÍCULOS
+  2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Administración Tributaria Municipal.'
+resources:
+- name: c502-monto-recaudado-en-impuestos-de-inmuebles-vehiculos-transferencias-de
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CONCEPTO
+      type: string
+    - name: valor
+      type: string

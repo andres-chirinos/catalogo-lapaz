@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c202-areas-barrios-intervenidos-con-acciones-de-mantenimiento-y-o-mejoramie",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2340,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c202-areas-barrios-intervenidos-con-acciones-de-mantenimiento-y-o-mejoramie/data.csv",
+      "target_sha256": "f2e7d109cc2f3dfaac331c542aac74b8189b5f9458f60389b7cfe05e9db5e1f1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

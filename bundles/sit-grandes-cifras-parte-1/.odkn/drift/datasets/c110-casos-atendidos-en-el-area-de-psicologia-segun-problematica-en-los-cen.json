@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c110-casos-atendidos-en-el-area-de-psicologia-segun-problematica-en-los-cen",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 14986,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 180
+      },
+      "target_ref": "nodes/c110-casos-atendidos-en-el-area-de-psicologia-segun-problematica-en-los-cen/data.csv",
+      "target_sha256": "7d16b8a77b4a658aaba03c6831159be0d2bc9565fa151a7a00b54e4354181fda"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

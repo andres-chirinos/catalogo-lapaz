@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c125-plataforma-de-atencion-inmediata-al-adulto-mayor-paiam",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9050,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 294
+      },
+      "target_ref": "nodes/c125-plataforma-de-atencion-inmediata-al-adulto-mayor-paiam/data.csv",
+      "target_sha256": "8922c129ad7116e6b5af6a1a7082a1beb8f84f32d7b3b17bced35d1a79601c4f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

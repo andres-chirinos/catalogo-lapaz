@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c603-camaras-de-vigilancia-administradas-por-el-gobierno-autonomo-municipal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 484,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 24
+      },
+      "target_ref": "nodes/c603-camaras-de-vigilancia-administradas-por-el-gobierno-autonomo-municipal/data.csv",
+      "target_sha256": "32a6eb6476824042c86e6b4378b839566b1e597f1b69e952d8bf6c49a3242a82"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

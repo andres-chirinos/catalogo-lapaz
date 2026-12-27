@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c340-cantidad-de-empresas-vigentes-segun-tipo-societario",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6150,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 160
+      },
+      "target_ref": "nodes/c340-cantidad-de-empresas-vigentes-segun-tipo-societario/data.csv",
+      "target_sha256": "ddcb1ea53477a0a30946b37f3fa56112d76fbde32eac06989649299d0b7a1db3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

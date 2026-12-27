@@ -1,0 +1,23 @@
+name: c161-centros-de-salud-y-hospitales-construidos
+title: CENTROS DE SALUD Y HOSPITALES CONSTRUIDOS
+description: 'CENTROS DE SALUD Y HOSPITALES CONSTRUIDOS. Unidad: (En bolivianos).
+  Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud y Deportes.'
+resources:
+- name: c161-centros-de-salud-y-hospitales-construidos
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: DETALLE
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: PROGRAMADO
+      type: string
+    - name: EJECUTADO
+      type: string

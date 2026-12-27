@@ -1,0 +1,22 @@
+name: c471-tareas-en-el-marco-de-la-competencias-municipales-realizadas-por-la-gu
+title: TAREAS EN EL MARCO DE LA COMPETENCIAS MUNICIPALES REALIZADAS POR LA GUARDIA
+  MUNICIPAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: TAREAS EN EL MARCO DE LA COMPETENCIAS
+  MUNICIPALES REALIZADAS POR LA GUARDIA MUNICIPAL, 2015 - 2021 (p). Unidad: (En número).
+  Fuente: Secretaría Municipal de Movilidad y Seguridad Ciudadana - Unidad de la Guardia
+  Municipal.'
+resources:
+- name: c471-tareas-en-el-marco-de-la-competencias-municipales-realizadas-por-la-gu
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TAREA
+      type: string
+    - name: valor
+      type: string

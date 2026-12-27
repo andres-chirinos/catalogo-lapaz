@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c508-pagos-realizados-por-aseo-urbano-segun-empresa-operadora",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2668,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c508-pagos-realizados-por-aseo-urbano-segun-empresa-operadora/data.csv",
+      "target_sha256": "19cb0ee2d4170f42d4016cc882396960056a0d473f621d90ddc291804108386c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

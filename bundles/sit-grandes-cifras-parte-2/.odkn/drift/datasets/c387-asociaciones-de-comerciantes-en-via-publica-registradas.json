@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c387-asociaciones-de-comerciantes-en-via-publica-registradas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 379,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c387-asociaciones-de-comerciantes-en-via-publica-registradas/data.csv",
+      "target_sha256": "ed16a9a8845d1223fbc7b65602749b5d2f49bf478511e98d171684cd99e48cc8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,23 @@
+name: c480-promedio-de-vehiculos-por-linea-de-transporte-segun-modalidad
+title: PROMEDIO DE VEHÍCULOS POR LÍNEA DE TRANSPORTE SEGÚN MODALIDAD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PROMEDIO DE VEHÍCULOS POR LÍNEA
+  DE TRANSPORTE SEGÚN MODALIDAD, 2020. Unidad: (En número). Fuente: Secretaría Municipal
+  de Movilidad y Seguridad Ciudadana - Dirección de Planificación y Regulación de
+  la Movilidad.'
+resources:
+- name: c480-promedio-de-vehiculos-por-linea-de-transporte-segun-modalidad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MODALIDAD
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

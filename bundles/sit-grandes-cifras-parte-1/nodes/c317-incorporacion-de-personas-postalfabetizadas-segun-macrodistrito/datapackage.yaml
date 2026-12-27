@@ -1,0 +1,20 @@
+name: c317-incorporacion-de-personas-postalfabetizadas-segun-macrodistrito
+title: INCORPORACIÓN DE PERSONAS POSTALFABETIZADAS SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INCORPORACIÓN DE PERSONAS POSTALFABETIZADAS
+  SEGÚN MACRODISTRITO, 2010 - 2016. Unidad: (En número). Fuente: Secretaría Municipal
+  de Educación y Desarrollo Social - Dirección de Educación.'
+resources:
+- name: c317-incorporacion-de-personas-postalfabetizadas-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c298-cantidad-de-energia-electrica-facturada-por-tipo-de-usuario-por-la-emp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2239,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c298-cantidad-de-energia-electrica-facturada-por-tipo-de-usuario-por-la-emp/data.csv",
+      "target_sha256": "2e2427f15379a3f01c22634d3f0ae36e2efdcdd52e9d1f85e69f229a59e22584"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

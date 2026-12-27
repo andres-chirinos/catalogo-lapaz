@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c180-atencion-de-parto-en-servicio-1-segun-redes-municipales-de-salud",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2695,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c180-atencion-de-parto-en-servicio-1-segun-redes-municipales-de-salud/data.csv",
+      "target_sha256": "76fd6b27258f29aadc4da6eabde248d3f7c5f85e07fbab28561e8215c425ee3a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,20 @@
+name: c334-promedio-de-tarifa-1-segun-categoria-hotelera
+title: PROMEDIO DE TARIFA (1) SEGÚN CATEGORÍA HOTELERA
+description: 'BOLIVIA: PROMEDIO DE TARIFA (1) SEGÚN CATEGORÍA HOTELERA, 2010 - 2021
+  (p). Unidad: (En dólares americanos). Fuente: Instituto Nacional de Estadística
+  - Viceministerio de Turismo - Políticas y Estrategias Turísticas.'
+resources:
+- name: c334-promedio-de-tarifa-1-segun-categoria-hotelera
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CATEGORÍA HOTELERA
+      type: string
+    - name: valor
+      type: string

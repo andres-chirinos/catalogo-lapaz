@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c407-promocion-y-difusion-de-actividades-artistico-culturales-a-traves-de-h",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 15498,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 656
+      },
+      "target_ref": "nodes/c407-promocion-y-difusion-de-actividades-artistico-culturales-a-traves-de-h/data.csv",
+      "target_sha256": "579eee4ebcadb36f1ce9a64e2f815fe15ae1bd978d4d4e411458bace93abcae9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

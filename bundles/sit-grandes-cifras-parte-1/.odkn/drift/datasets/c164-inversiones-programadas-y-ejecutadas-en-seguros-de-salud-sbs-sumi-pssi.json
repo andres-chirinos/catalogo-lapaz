@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c164-inversiones-programadas-y-ejecutadas-en-seguros-de-salud-sbs-sumi-pssi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 690,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c164-inversiones-programadas-y-ejecutadas-en-seguros-de-salud-sbs-sumi-pssi/data.csv",
+      "target_sha256": "cff73332d03074793cb836354c9c523adb0589c60579886414e0239c491e5a4a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

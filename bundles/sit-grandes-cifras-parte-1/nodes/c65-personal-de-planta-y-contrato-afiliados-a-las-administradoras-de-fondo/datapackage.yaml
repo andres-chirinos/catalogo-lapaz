@@ -1,0 +1,22 @@
+name: c65-personal-de-planta-y-contrato-afiliados-a-las-administradoras-de-fondo
+title: PERSONAL DE PLANTA Y CONTRATO AFILIADOS A LAS ADMINISTRADORAS DE FONDO DE PENSIONES
+  SEGÚN SEXO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PERSONAL DE PLANTA Y CONTRATO
+  AFILIADOS A LAS ADMINISTRADORAS DE FONDO DE PENSIONES SEGÚN SEXO, 2010 - 2021 (p).
+  Unidad: (En número de personas). Fuente: Secretaria Municipal de Administración
+  y Finanzas - Dirección de Gestión de Recursos Humanos.'
+resources:
+- name: c65-personal-de-planta-y-contrato-afiliados-a-las-administradoras-de-fondo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

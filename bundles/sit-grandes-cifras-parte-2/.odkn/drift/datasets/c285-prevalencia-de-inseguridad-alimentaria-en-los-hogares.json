@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c285-prevalencia-de-inseguridad-alimentaria-en-los-hogares",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3623,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c285-prevalencia-de-inseguridad-alimentaria-en-los-hogares/data.csv",
+      "target_sha256": "b8c3b853bda6c7c734b32e08f8c1488e12db8fa421d3a4ecb1c006a2d0a5f2a7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

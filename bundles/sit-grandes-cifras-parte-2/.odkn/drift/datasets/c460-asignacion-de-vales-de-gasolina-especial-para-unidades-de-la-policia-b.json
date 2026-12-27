@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c460-asignacion-de-vales-de-gasolina-especial-para-unidades-de-la-policia-b",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13264,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c460-asignacion-de-vales-de-gasolina-especial-para-unidades-de-la-policia-b/data.csv",
+      "target_sha256": "c0bfccf601fff66db78e907324f57d82f5a0573e70d00650a9d79b8c778da7d8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

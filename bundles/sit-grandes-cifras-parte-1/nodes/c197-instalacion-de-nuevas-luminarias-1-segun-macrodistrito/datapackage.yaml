@@ -1,0 +1,20 @@
+name: c197-instalacion-de-nuevas-luminarias-1-segun-macrodistrito
+title: INSTALACIÓN DE NUEVAS LUMINARIAS (1) SEGÚN MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INSTALACIÓN DE NUEVAS LUMINARIAS
+  SEGÚN MACRODISTRITO, 2010 - 2021 (p). Unidad: (En número de instalaciones). Fuente:
+  Secretaría Municipal de Infraestructura Pública - Dirección de Mantenimiento.'
+resources:
+- name: c197-instalacion-de-nuevas-luminarias-1-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

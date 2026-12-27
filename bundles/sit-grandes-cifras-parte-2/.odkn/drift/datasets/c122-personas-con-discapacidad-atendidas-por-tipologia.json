@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c122-personas-con-discapacidad-atendidas-por-tipologia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1582,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c122-personas-con-discapacidad-atendidas-por-tipologia/data.csv",
+      "target_sha256": "f722e918ef9c03b2ce3abbb5bac76991c6af08654371fb3063c18af376608caf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

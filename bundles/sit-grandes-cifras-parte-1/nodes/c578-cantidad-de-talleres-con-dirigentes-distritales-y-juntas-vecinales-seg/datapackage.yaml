@@ -1,0 +1,21 @@
+name: c578-cantidad-de-talleres-con-dirigentes-distritales-y-juntas-vecinales-seg
+title: CANTIDAD DE TALLERES CON DIRIGENTES DISTRITALES Y JUNTAS VECINALES SEGÚN MACRODISTRITO
+  Y DISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NÚMERO DE TALLERES CON DIRIGENTES
+  DISTRITALES Y JUNTAS VECINALES SEGÚN MACRODISTRITO Y DISTRITO, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Subalcaldias.'
+resources:
+- name: c578-cantidad-de-talleres-con-dirigentes-distritales-y-juntas-vecinales-seg
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

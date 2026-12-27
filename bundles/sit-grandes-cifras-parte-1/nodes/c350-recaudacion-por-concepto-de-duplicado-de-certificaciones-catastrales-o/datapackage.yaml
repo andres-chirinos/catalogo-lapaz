@@ -1,0 +1,23 @@
+name: c350-recaudacion-por-concepto-de-duplicado-de-certificaciones-catastrales-o
+title: RECAUDACIÓN POR CONCEPTO DE DUPLICADO DE CERTIFICACIONES CATASTRALES OTORGADAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RECAUDACIÓN POR CONCEPTO DE DUPLICADO
+  DE CERTIFICACIONES CATASTRALES OTORGADAS, 2010 - 2021 (p). Unidad: (En número de
+  casos y en bolivianos). Fuente: Secretaría Municipal de Planificación - Autoridad
+  Catastral Municipal.'
+resources:
+- name: c350-recaudacion-por-concepto-de-duplicado-de-certificaciones-catastrales-o
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MES
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c570-graderias-construidas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 299,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 16
+      },
+      "target_ref": "nodes/c570-graderias-construidas/data.csv",
+      "target_sha256": "b4748442a4d337976fb5dbf40c532f3bae6c1117a01db03af4ed43f384e646ed"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c38-recaudaciones-obtenidas-por-el-zoologico-municipal",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3843,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c38-recaudaciones-obtenidas-por-el-zoologico-municipal/data.csv",
+      "target_sha256": "b51dc0ae811b5eeb85207f2d8085ec058f5e11c2d2f1db62fdde075683660c9b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

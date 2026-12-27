@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c40-inversion-programada-y-ejecutada-en-construccion-refaccion-y-otros-en-e",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2218,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c40-inversion-programada-y-ejecutada-en-construccion-refaccion-y-otros-en-e/data.csv",
+      "target_sha256": "5c82b01e2c92d79b59ec01ef9ba363abcf049a406be9ce7534ab3a495567451d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

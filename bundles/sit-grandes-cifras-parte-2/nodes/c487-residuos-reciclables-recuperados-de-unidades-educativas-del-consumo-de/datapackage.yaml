@@ -1,0 +1,21 @@
+name: c487-residuos-reciclables-recuperados-de-unidades-educativas-del-consumo-de
+title: RESIDUOS RECICLABLES RECUPERADOS DE UNIDADES EDUCATIVAS DEL CONSUMO DE ALIMENTO
+  COMPLEMENTARIO ESCOLAR PARA RECICLAJE
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: RESIDUOS RECICLABLES RECUPERADOS
+  DE UNIDADES EDUCATIVAS DEL CONSUMO DE ALIMENTO COMPLEMENTARIO ESCOLAR PARA RECICLAJE,
+  2015 - 2021 (p). Unidad: (En kilogramos). Fuente: Autoridad Ambiental Municipal.'
+resources:
+- name: c487-residuos-reciclables-recuperados-de-unidades-educativas-del-consumo-de
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

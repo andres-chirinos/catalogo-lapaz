@@ -1,0 +1,21 @@
+name: c279-inversion-programada-y-ejecutada-en-atencion-de-emergencias
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN ATENCIÓN DE EMERGENCIAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN ATENCIÓN DE EMERGENCIAS, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Secretaría
+  Municipal de Planificación - Dirección de Investigación, Información y Estadísticas
+  Municipales.'
+resources:
+- name: c279-inversion-programada-y-ejecutada-en-atencion-de-emergencias
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

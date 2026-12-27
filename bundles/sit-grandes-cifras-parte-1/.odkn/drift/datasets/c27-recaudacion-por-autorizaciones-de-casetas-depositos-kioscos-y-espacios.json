@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c27-recaudacion-por-autorizaciones-de-casetas-depositos-kioscos-y-espacios",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4200,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c27-recaudacion-por-autorizaciones-de-casetas-depositos-kioscos-y-espacios/data.csv",
+      "target_sha256": "9424614396fa3f891e8834e1531cac21fcdc264b6aa639219c53aadb55ed5305"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

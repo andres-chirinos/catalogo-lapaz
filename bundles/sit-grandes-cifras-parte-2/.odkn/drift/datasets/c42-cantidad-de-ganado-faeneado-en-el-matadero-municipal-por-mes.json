@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c42-cantidad-de-ganado-faeneado-en-el-matadero-municipal-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6559,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 264
+      },
+      "target_ref": "nodes/c42-cantidad-de-ganado-faeneado-en-el-matadero-municipal-por-mes/data.csv",
+      "target_sha256": "aa3dd95735ebd519bd34397f53d268c41175d332ec4d9e25eb82ec107ab5bb6b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

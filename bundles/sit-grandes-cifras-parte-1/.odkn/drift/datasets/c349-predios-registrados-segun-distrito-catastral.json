@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c349-predios-registrados-segun-distrito-catastral",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 13706,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 672
+      },
+      "target_ref": "nodes/c349-predios-registrados-segun-distrito-catastral/data.csv",
+      "target_sha256": "35f431047e1e1c9d11f67246af7f949acd145ac6b198347ac987dadb069ed329"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

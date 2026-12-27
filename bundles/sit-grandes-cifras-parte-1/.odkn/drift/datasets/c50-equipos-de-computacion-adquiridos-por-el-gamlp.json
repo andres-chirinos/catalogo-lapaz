@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c50-equipos-de-computacion-adquiridos-por-el-gamlp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4662,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 352
+      },
+      "target_ref": "nodes/c50-equipos-de-computacion-adquiridos-por-el-gamlp/data.csv",
+      "target_sha256": "b7c28d4f2068b13688938b93c8d891a56be49ad390c65f7afeced88c6079990f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

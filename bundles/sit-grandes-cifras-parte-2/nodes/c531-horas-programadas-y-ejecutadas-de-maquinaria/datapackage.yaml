@@ -1,0 +1,20 @@
+name: c531-horas-programadas-y-ejecutadas-de-maquinaria
+title: HORAS PROGRAMADAS Y EJECUTADAS DE MAQUINARIA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CANTIDAD DE HORAS PROGRAMADAS
+  Y EJECUTADAS DE MAQUINARIA SEGÚN GESTIÓN, 2010 - 2021 (p). Unidad: (En número de
+  horas). Fuente: Entidad Descentralizada Municipal de Maquinaria y Equipo.'
+resources:
+- name: c531-horas-programadas-y-ejecutadas-de-maquinaria
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

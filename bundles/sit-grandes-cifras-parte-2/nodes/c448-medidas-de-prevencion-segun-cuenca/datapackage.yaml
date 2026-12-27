@@ -1,0 +1,20 @@
+name: c448-medidas-de-prevencion-segun-cuenca
+title: MEDIDAS DE PREVENCIÓN SEGÚN CUENCA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: MEDIDAS DE PREVENCIÓN SEGÚN CUENCA,
+  2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Resiliencia
+  y Gestión de Vulnerabilidades - Dirección de Reducción del Riesgo de Desastres.'
+resources:
+- name: c448-medidas-de-prevencion-segun-cuenca
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CUENCA
+      type: string
+    - name: valor
+      type: string

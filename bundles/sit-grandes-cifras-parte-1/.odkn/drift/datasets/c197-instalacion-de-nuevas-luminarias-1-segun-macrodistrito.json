@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c197-instalacion-de-nuevas-luminarias-1-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2460,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 144
+      },
+      "target_ref": "nodes/c197-instalacion-de-nuevas-luminarias-1-segun-macrodistrito/data.csv",
+      "target_sha256": "2267b5f7bb93887993587abc93f1660b822589623ead5d4636fd7a9e8e2ae68f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

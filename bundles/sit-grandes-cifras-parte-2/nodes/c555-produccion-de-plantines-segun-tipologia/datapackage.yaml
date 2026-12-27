@@ -1,0 +1,20 @@
+name: c555-produccion-de-plantines-segun-tipologia
+title: PRODUCCIÓN DE PLANTINES SEGÚN TIPOLOGÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRODUCCIÓN DE PLANTINES SEGÚN
+  TIPOLOGÍA, 2010 - 2021 (p). Unidad: (En número de plantines). Fuente: Empresa Municipal
+  de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c555-produccion-de-plantines-segun-tipologia
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

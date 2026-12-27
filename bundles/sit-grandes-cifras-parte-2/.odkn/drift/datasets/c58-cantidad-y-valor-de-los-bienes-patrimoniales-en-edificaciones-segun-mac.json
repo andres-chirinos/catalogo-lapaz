@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c58-cantidad-y-valor-de-los-bienes-patrimoniales-en-edificaciones-segun-mac",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 9165,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 288
+      },
+      "target_ref": "nodes/c58-cantidad-y-valor-de-los-bienes-patrimoniales-en-edificaciones-segun-mac/data.csv",
+      "target_sha256": "49417277dd7f64ee7213d9fc71b16bab4d4e48a2adb7e2e94981dc4a2f7caf92"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

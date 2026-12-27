@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c342-cantidad-de-empresas-canceladas-segun-tipo-societario",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3394,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c342-cantidad-de-empresas-canceladas-segun-tipo-societario/data.csv",
+      "target_sha256": "34228df2c3ae9e7f2a29b1d9916673869a1fd65e763106289cbca22eb1c9fd7a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

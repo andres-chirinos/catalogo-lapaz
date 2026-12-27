@@ -1,0 +1,23 @@
+name: c324-inversion-programada-y-ejecutada-en-refaccion-y-mantenimiento-de-hospi
+title: INVERSIÓN PROGRAMADA Y EJECUTADA EN REFACCIÓN Y MANTENIMIENTO DE HOSPITALES
+  Y CENTROS DE SALUD
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: INVERSIÓN PROGRAMADA Y EJECUTADA
+  EN REFACCIÓN Y MANTENIMIENTO DE HOSPITALES Y CENTROS DE SALUD, 2010 - 2022 (p).
+  Unidad: (En bolivianos y porcentaje). Fuente: Secretaría Municipal de Planificación
+  - Dirección de Investigación, Información y Estadísticas Municipales - Línea Base
+  Histórica de Inversión Municipal.'
+resources:
+- name: c324-inversion-programada-y-ejecutada-en-refaccion-y-mantenimiento-de-hospi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

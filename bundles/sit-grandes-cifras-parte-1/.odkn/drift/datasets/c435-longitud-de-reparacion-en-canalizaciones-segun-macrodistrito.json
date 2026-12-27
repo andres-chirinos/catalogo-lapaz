@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c435-longitud-de-reparacion-en-canalizaciones-segun-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2130,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c435-longitud-de-reparacion-en-canalizaciones-segun-macrodistrito/data.csv",
+      "target_sha256": "ea53398f3972388f358b67562577cfe5500af393f22b95ea1a92d52d50e2e82c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

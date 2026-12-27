@@ -1,0 +1,21 @@
+name: c515-supervision-a-empresas-proveedoras-del-alimento-complementario-escolar
+title: SUPERVISIÓN A EMPRESAS PROVEEDORAS DEL ALIMENTO COMPLEMENTARIO ESCOLAR (RACIONES
+  SÓLIDAS Y LÍQUIDAS)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: SUPERVISIÓN A EMPRESAS PROVEEDORAS
+  DEL ALIMENTO COMPLEMENTARIO ESCOLAR (RACIONES SÓLIDAS Y LÍQUIDAS), 2010-2022(p).
+  Unidad: (En número de veces). Fuente: Sistema de Regulación y Supervisión Municipal.'
+resources:
+- name: c515-supervision-a-empresas-proveedoras-del-alimento-complementario-escolar
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: EMPRESAS PROVEEDORAS
+      type: string
+    - name: valor
+      type: string

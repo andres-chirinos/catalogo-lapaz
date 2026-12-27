@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c295-inmuebles-municipales-registrados-segun-distrito-catastral",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 12546,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 672
+      },
+      "target_ref": "nodes/c295-inmuebles-municipales-registrados-segun-distrito-catastral/data.csv",
+      "target_sha256": "51dc30de949d96ddd7eb08648ce70045602ed164684f7d2fce108fa19c8a9926"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

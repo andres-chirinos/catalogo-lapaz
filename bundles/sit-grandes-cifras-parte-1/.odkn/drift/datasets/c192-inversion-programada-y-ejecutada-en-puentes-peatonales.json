@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c192-inversion-programada-y-ejecutada-en-puentes-peatonales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1047,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c192-inversion-programada-y-ejecutada-en-puentes-peatonales/data.csv",
+      "target_sha256": "9b2b4f051c46fee4b3f24b3e13c6a7c3b4d4f212aea9fb2b9b486fb06186c322"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

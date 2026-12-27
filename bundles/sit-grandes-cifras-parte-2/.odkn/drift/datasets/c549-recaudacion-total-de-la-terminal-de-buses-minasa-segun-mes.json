@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c549-recaudacion-total-de-la-terminal-de-buses-minasa-segun-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2337,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 108
+      },
+      "target_ref": "nodes/c549-recaudacion-total-de-la-terminal-de-buses-minasa-segun-mes/data.csv",
+      "target_sha256": "e0beceb6e940ae0b83c1c75776043f30a87e0344b3a23e52e264f46749e49511"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

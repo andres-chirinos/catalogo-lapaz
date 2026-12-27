@@ -1,0 +1,22 @@
+name: c188-regularizaciones-de-derecho-propietario-entregadas-en-barrios-de-mil-c
+title: REGULARIZACIONES DE DERECHO PROPIETARIO ENTREGADAS EN BARRIOS DE MIL COLORES,
+  SEGÚN MACRODISTRITO (1)(2)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: REGULARIZACIONES DE DERECHO PROPIETARIO
+  ENTREGADAS (1) POR EL PROGRAMA BARRIOS DE VERDAD Y DE MIL COLORES (2) SEGÚN MACRODISTRITO,
+  2006 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal de Infraestructura
+  Pública.'
+resources:
+- name: c188-regularizaciones-de-derecho-propietario-entregadas-en-barrios-de-mil-c
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: MACRODISTRITO
+      type: string
+    - name: BARRIO
+      type: string
+    - name: CANTIDAD
+      type: string

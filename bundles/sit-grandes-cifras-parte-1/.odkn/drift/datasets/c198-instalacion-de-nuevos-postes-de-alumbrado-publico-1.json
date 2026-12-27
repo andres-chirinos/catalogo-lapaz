@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c198-instalacion-de-nuevos-postes-de-alumbrado-publico-1",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4044,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 128
+      },
+      "target_ref": "nodes/c198-instalacion-de-nuevos-postes-de-alumbrado-publico-1/data.csv",
+      "target_sha256": "5a39d24941ae282f0123b2a6646c7227d4ae92344a898187bbe58822e07088c1"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

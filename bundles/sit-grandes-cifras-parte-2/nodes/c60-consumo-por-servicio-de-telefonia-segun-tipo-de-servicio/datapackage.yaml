@@ -1,0 +1,23 @@
+name: c60-consumo-por-servicio-de-telefonia-segun-tipo-de-servicio
+title: CONSUMO POR SERVICIO DE TELEFONÍA SEGÚN TIPO DE SERVICIO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: CONSUMO POR SERVICIO DE TELEFONÍA
+  SEGÚN TIPO DE SERVICIO, 2011 - 2021 (p). Unidad: (En bolivianos y número de líneas).
+  Fuente: Secretaría Municipal de Administración y Finanzas - Dirección de Administración
+  General.'
+resources:
+- name: c60-consumo-por-servicio-de-telefonia-segun-tipo-de-servicio
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: TIPO DE SERVICIOS
+      type: string
+    - name: NÚMERO DE LÍNEAS
+      type: string
+    - name: PROMEDIO CONSUMO MES Bs
+      type: string
+    - name: TOTAL CONSUMO Bs
+      type: string

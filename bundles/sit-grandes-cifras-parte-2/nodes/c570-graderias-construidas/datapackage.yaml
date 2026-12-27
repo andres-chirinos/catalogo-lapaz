@@ -1,0 +1,19 @@
+name: c570-graderias-construidas
+title: GRADERÍAS CONSTRUIDAS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: GRADERÍAS CONSTRUIDAS, 2010 -
+  2021 (p). Unidad: (En metros lineales). Fuente: Subalcaldías.'
+resources:
+- name: c570-graderias-construidas
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

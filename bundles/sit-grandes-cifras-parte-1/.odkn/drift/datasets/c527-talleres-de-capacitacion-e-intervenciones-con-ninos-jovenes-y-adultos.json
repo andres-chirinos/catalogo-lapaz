@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c527-talleres-de-capacitacion-e-intervenciones-con-ninos-jovenes-y-adultos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2711,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c527-talleres-de-capacitacion-e-intervenciones-con-ninos-jovenes-y-adultos/data.csv",
+      "target_sha256": "c7ddaf7faa300687e3f2b9ef7a6324c8c10ed359b3934f76fff31ca79e8ff0f3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

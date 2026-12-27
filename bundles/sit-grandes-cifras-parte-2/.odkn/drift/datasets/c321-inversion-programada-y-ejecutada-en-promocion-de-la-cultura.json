@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c321-inversion-programada-y-ejecutada-en-promocion-de-la-cultura",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 696,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c321-inversion-programada-y-ejecutada-en-promocion-de-la-cultura/data.csv",
+      "target_sha256": "bb4af1d55bf6434952d7f8954e85e18bcade123d0ce1b563198edec9fa3ca287"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

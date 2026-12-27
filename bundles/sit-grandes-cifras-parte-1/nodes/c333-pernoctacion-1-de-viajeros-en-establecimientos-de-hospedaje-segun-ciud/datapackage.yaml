@@ -1,0 +1,22 @@
+name: c333-pernoctacion-1-de-viajeros-en-establecimientos-de-hospedaje-segun-ciud
+title: PERNOCTACIÓN (1) DE VIAJEROS EN ESTABLECIMIENTOS DE HOSPEDAJE, SEGÚN CIUDAD
+  Y TIPO DE VIAJERO (2)
+description: 'DEPARTAMENTO DE LA PAZ: PERNOCTACIÓN (1) DE VIAJEROS EN ESTABLECIMIENTOS
+  DE HOSPEDAJE, SEGÚN CIUDAD Y TIPO DE VIAJERO (2), 2010 - 2021 (p). Unidad: (En número).
+  Fuente: Instituto Nacional de Estadística - Gobierno Autónomo Departamental - Cámara
+  de Hotelería Departamental.'
+resources:
+- name: c333-pernoctacion-1-de-viajeros-en-establecimientos-de-hospedaje-segun-ciud
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: VIAJEROS
+      type: string
+    - name: valor
+      type: string

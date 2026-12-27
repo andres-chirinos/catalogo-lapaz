@@ -1,0 +1,22 @@
+name: c417-exposiciones-y-visitantes-segun-sala-cultural
+title: EXPOSICIONES Y VISITANTES SEGÚN SALA CULTURAL
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: EXPOSICIONES Y VISITANTES SEGÚN
+  SALA CULTURAL, 2010 - 2021 (p). Unidad: (En número). Fuente: Secretaría Municipal
+  de Culturas - Dirección de Espacios Culturales y Formación Cultural.'
+resources:
+- name: c417-exposiciones-y-visitantes-segun-sala-cultural
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: SALA DE EXPOSICIÓN
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

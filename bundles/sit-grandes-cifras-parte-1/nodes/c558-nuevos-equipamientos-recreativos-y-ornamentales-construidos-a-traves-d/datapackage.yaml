@@ -1,0 +1,21 @@
+name: c558-nuevos-equipamientos-recreativos-y-ornamentales-construidos-a-traves-d
+title: NUEVOS EQUIPAMIENTOS RECREATIVOS Y ORNAMENTALES CONSTRUIDOS A TRAVÉS DE EMAVERDE
+  SEGÚN TIPOLOGÍA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: NUEVOS EQUIPAMIENTOS RECREATIVOS
+  Y ORNAMENTALES CONSTRUIDOS A TRAVÉS DE EMAVERDE SEGÚN TIPOLOGÍA, 2010 - 2021 (p).
+  Unidad: (En número). Fuente: Empresa Municipal de Áreas Verdes, Parques y Forestación.'
+resources:
+- name: c558-nuevos-equipamientos-recreativos-y-ornamentales-construidos-a-traves-d
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPOLOGÍA
+      type: string
+    - name: valor
+      type: string

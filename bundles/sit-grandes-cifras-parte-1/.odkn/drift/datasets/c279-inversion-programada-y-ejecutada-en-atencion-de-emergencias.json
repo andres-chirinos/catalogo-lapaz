@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:28Z",
+  "concept_id": "datasets/c279-inversion-programada-y-ejecutada-en-atencion-de-emergencias",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 710,
+        "profiled_at": "2026-12-06T05:31:28Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c279-inversion-programada-y-ejecutada-en-atencion-de-emergencias/data.csv",
+      "target_sha256": "91e5ed0b73e27c0307ee17b87159ac0510c9ea05fd4743b1d5e5f4e28e560cd2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

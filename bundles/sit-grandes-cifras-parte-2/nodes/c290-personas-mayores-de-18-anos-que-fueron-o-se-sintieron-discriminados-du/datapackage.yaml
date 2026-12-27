@@ -1,0 +1,23 @@
+name: c290-personas-mayores-de-18-anos-que-fueron-o-se-sintieron-discriminados-du
+title: PERSONAS MAYORES DE 18 AÑOS QUE FUERON O SE SINTIERON DISCRIMINADOS, DURANTE
+  LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO
+description: 'MUNICIPIO DE LA PAZ: PERSONAS MAYORES DE 18 AÑOS QUE FUERON O SE SINTIERON
+  DISCRIMINADOS, DURANTE LOS ÚLTIMOS 12 MESES POR MACRODISTRITO SEGÚN SEXO, 2018.
+  Unidad: (En porcentaje). Fuente: Secretaría Municipal de Planificación - Dirección
+  de Investigación, Información y Estadísticas Municipales - Encuesta Municipal de
+  Hogares 2018 y 2023.'
+resources:
+- name: c290-personas-mayores-de-18-anos-que-fueron-o-se-sintieron-discriminados-du
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: HOMBRE
+      type: string
+    - name: valor
+      type: string

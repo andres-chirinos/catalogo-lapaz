@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c60-consumo-por-servicio-de-telefonia-segun-tipo-de-servicio",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4725,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 97
+      },
+      "target_ref": "nodes/c60-consumo-por-servicio-de-telefonia-segun-tipo-de-servicio/data.csv",
+      "target_sha256": "8ecab5382204bca51fb4c2468ed07cd9dafae2a99815b63a050e56b98ee1cbdf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+name: c406-actividades-de-exposicion-de-gigantografias-en-la-galeria-arte-al-aire
+title: ACTIVIDADES DE EXPOSICIÓN DE GIGANTOGRAFÍAS EN LA GALERÍA ARTE AL AIRE LIBRE
+  DE BAJO SEGUENCOMA
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: ACTIVIDADES DE EXPOSICIÓN DE
+  GIGANTOGRAFÍAS EN LA GALERÍA ARTE AL AIRE LIBRE DE BAJO SEGUENCOMA, 2010 - 2021
+  (p). Unidad: (En número). Fuente: Secretaría Municipal de Culturas.'
+resources:
+- name: c406-actividades-de-exposicion-de-gigantografias-en-la-galeria-arte-al-aire
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ACTIVIDADES
+      type: string
+    - name: valor
+      type: string

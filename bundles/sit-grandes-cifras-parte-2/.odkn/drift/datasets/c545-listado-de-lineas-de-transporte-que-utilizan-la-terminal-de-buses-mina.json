@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:31:43Z",
+  "concept_id": "datasets/c545-listado-de-lineas-de-transporte-que-utilizan-la-terminal-de-buses-mina",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22634,
+        "profiled_at": "2026-12-06T05:31:43Z",
+        "row_count": 358
+      },
+      "target_ref": "nodes/c545-listado-de-lineas-de-transporte-que-utilizan-la-terminal-de-buses-mina/data.csv",
+      "target_sha256": "61438ba9963688133156476d34038d55c8d20f9225d6d0cf1245344b257f09f7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}
