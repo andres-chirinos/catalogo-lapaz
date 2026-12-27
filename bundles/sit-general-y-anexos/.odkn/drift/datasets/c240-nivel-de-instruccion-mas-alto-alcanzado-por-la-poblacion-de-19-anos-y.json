@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c240-nivel-de-instruccion-mas-alto-alcanzado-por-la-poblacion-de-19-anos-y",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 42902,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 576
+      },
+      "target_ref": "nodes/c240-nivel-de-instruccion-mas-alto-alcanzado-por-la-poblacion-de-19-anos-y/data.csv",
+      "target_sha256": "1b20dd7727b1f88075c0fc3f49aa4aed4addafeaa562f9c668abe1781c3a611f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

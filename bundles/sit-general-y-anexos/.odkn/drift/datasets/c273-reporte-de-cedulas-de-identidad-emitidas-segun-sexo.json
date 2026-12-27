@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c273-reporte-de-cedulas-de-identidad-emitidas-segun-sexo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 634,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 30
+      },
+      "target_ref": "nodes/c273-reporte-de-cedulas-de-identidad-emitidas-segun-sexo/data.csv",
+      "target_sha256": "d9b86ec56c54c90b43ed60d1f0feae384c405594935894442167e0ae2925d9fb"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

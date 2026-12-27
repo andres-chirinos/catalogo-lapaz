@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c262-precio-promedio-de-materiales-de-construccion-segun-articulo-base-2002",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 61430,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 768
+      },
+      "target_ref": "nodes/c262-precio-promedio-de-materiales-de-construccion-segun-articulo-base-2002/data.csv",
+      "target_sha256": "977e5497f49f0bcd5799770cc76cc953b85e1b95434132132ac5bbd567643519"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

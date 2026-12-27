@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c408-calendario-festivo-folklorico-ritual-y-civico-del-municipio",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 67711,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 750
+      },
+      "target_ref": "nodes/c408-calendario-festivo-folklorico-ritual-y-civico-del-municipio/data.csv",
+      "target_sha256": "5ec58e302e24befab0b97844b49c2f884cf95ef5dee3f43b8aeb5c32e6b1c01a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

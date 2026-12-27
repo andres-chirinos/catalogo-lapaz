@@ -1,0 +1,34 @@
+name: c160-listado-completo-y-clasificacion-por-tipo-de-infraestructura-deportiva
+title: LISTADO COMPLETO Y CLASIFICACIÓN POR TIPO DE INFRAESTRUCTURA DEPORTIVA SEGÚN
+  MACRODISTRITO Y DISTRITO (1)
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO COMPLETO Y CLASIFICACIÓN
+  POR TIPO DE INFRAESTRUCTURA DEPORTIVA SEGÚN MACRODISTRITO Y DISTRITO (1), 2022 (p).
+  Unidad: N/D. Fuente: Secretaría Municipal de Desarrollo Humano - Dirección de Salud
+  y Deportes.'
+resources:
+- name: c160-listado-completo-y-clasificacion-por-tipo-de-infraestructura-deportiva
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: UBICACIÓN
+      type: string
+    - name: ZONA
+      type: string
+    - name: TIPO
+      type: string
+    - name: CATEGORÍA
+      type: string
+    - name: ADMINISTRACIÓN
+      type: string
+    - name: UBICACIÓN DEL CAMPO DEPORTIVO
+      type: string

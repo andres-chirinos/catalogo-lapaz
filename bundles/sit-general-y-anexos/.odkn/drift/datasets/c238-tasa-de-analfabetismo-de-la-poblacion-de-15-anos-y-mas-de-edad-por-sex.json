@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c238-tasa-de-analfabetismo-de-la-poblacion-de-15-anos-y-mas-de-edad-por-sex",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4141,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 120
+      },
+      "target_ref": "nodes/c238-tasa-de-analfabetismo-de-la-poblacion-de-15-anos-y-mas-de-edad-por-sex/data.csv",
+      "target_sha256": "aa14bb0f8fc6ac6245a2929cfdcac09a90f604a091763b7bfb1a035a4af60636"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

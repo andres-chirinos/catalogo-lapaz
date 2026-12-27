@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 344909,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 7378
+      },
+      "target_ref": "nodes/c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas/data.csv",
+      "target_sha256": "5b487b29adf447113e43a5139b3bacc3628847454be6fd74f06d87af1b2d3fb3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

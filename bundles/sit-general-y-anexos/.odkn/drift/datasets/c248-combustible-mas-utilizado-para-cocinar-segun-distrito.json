@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c248-combustible-mas-utilizado-para-cocinar-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2952,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c248-combustible-mas-utilizado-para-cocinar-segun-distrito/data.csv",
+      "target_sha256": "ebdfe3c3bf6665de96e13f2737272ab723134a3dd4c8c5b2fa3b840fa0814ec6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

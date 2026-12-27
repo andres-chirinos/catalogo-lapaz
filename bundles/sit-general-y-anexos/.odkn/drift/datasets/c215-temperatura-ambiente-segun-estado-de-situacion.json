@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c215-temperatura-ambiente-segun-estado-de-situacion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2033,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 80
+      },
+      "target_ref": "nodes/c215-temperatura-ambiente-segun-estado-de-situacion/data.csv",
+      "target_sha256": "2999a2f7ef632fa1f04369c0c057941a92a992865a41fb3e62e1b3f492c76a99"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

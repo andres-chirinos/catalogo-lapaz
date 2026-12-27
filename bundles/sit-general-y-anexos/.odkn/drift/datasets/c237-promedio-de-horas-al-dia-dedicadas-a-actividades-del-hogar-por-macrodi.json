@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c237-promedio-de-horas-al-dia-dedicadas-a-actividades-del-hogar-por-macrodi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 15271,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 360
+      },
+      "target_ref": "nodes/c237-promedio-de-horas-al-dia-dedicadas-a-actividades-del-hogar-por-macrodi/data.csv",
+      "target_sha256": "6476d9bcdc779ef9f81fce4e5cd3bfb8880885bfa493aabc3ad761d28dfe9e6b"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

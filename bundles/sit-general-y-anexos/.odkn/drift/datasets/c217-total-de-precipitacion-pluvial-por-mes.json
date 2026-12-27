@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c217-total-de-precipitacion-pluvial-por-mes",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3285,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 192
+      },
+      "target_ref": "nodes/c217-total-de-precipitacion-pluvial-por-mes/data.csv",
+      "target_sha256": "970aee6c53b18068db2989ce23c33545aedb0f605bf58dd7d852dacca7936e28"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

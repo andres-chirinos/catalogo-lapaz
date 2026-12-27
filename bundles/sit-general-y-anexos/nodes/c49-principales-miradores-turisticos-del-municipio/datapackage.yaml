@@ -1,0 +1,23 @@
+name: c49-principales-miradores-turisticos-del-municipio
+title: PRINCIPALES MIRADORES TURÍSTICOS DEL MUNICIPIO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: PRINCIPALES MIRADORES TURÍSTICOS
+  DEL MUNICIPIO, 2021 (p). Unidad: (Miradores turísticos). Fuente: Dirección de Turismo
+  de Altura de la Secretaría Municipal de Ciudad Cultural, Turismo de Altura y Economía
+  Naranja..'
+resources:
+- name: c49-principales-miradores-turisticos-del-municipio
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: MIRADORES
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: UBICACIÓN
+      type: string

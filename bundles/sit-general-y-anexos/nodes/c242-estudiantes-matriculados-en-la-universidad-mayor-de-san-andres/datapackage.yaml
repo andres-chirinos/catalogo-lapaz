@@ -1,0 +1,20 @@
+name: c242-estudiantes-matriculados-en-la-universidad-mayor-de-san-andres
+title: ESTUDIANTES MATRICULADOS EN LA UNIVERSIDAD MAYOR DE SAN ANDRÉS
+description: 'MUNICIPIO DE LA PAZ: NÚMERO DE ESTUDIANTES MATRICULADOS EN LA UNIVERSIDAD
+  MAYOR DE SAN ANDRÉS, 2010 - 2021 (p). Unidad: (En número). Fuente: Universidad Mayor
+  de San Andrés - División de Sistemas de información y Estadística.'
+resources:
+- name: c242-estudiantes-matriculados-en-la-universidad-mayor-de-san-andres
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: FACULTADES
+      type: string
+    - name: valor
+      type: string

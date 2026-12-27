@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 33765,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 391
+      },
+      "target_ref": "nodes/c346-caracteristicas-generales-de-las-canchas-segun-distrito-y-campo-deport/data.csv",
+      "target_sha256": "de7dcce1054e0d8b70caf1dde5209683317ae626fd2858b1a01545f116a95362"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

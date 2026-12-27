@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c91-listado-de-unidades-educativas-existentes-por-macrodistrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 74535,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 1828
+      },
+      "target_ref": "nodes/c91-listado-de-unidades-educativas-existentes-por-macrodistrito/data.csv",
+      "target_sha256": "d7755a45481beed9673e9382d4f4f5067aaeb0a4f551e2eee4efe38403b14a70"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

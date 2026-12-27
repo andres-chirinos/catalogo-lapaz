@@ -1,0 +1,20 @@
+name: c266-vehiculos-y-autopartes-robados-segun-tipo-de-vehiculo
+title: VEHÍCULOS Y AUTOPARTES ROBADOS SEGÚN TIPO DE VEHÍCULO
+description: 'DEPARTAMENTO DE LA PAZ: NÚMERO DE VEHÍCULOS Y AUTOPARTES ROBADOS SEGÚN
+  TIPO DE VEHÍCULO, 2010 - 2021 (p). Unidad: (En número de vehículos). Fuente: Instituto
+  Nacional de Estadística - Policía Boliviana.'
+resources:
+- name: c266-vehiculos-y-autopartes-robados-segun-tipo-de-vehiculo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: TIPO DE VEHÍCULO
+      type: string
+    - name: valor
+      type: string

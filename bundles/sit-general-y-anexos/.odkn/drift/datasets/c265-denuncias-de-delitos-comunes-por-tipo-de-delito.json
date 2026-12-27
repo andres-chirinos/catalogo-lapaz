@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c265-denuncias-de-delitos-comunes-por-tipo-de-delito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10856,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 180
+      },
+      "target_ref": "nodes/c265-denuncias-de-delitos-comunes-por-tipo-de-delito/data.csv",
+      "target_sha256": "1cf8ee3f75ce193996cb36e49a44e26e9f2ca2cc151688cea41c95b4d84732ed"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

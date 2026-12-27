@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c616-indice-de-costo-de-la-construccion-de-edificaciones-residenciales-segu",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2754,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 88
+      },
+      "target_ref": "nodes/c616-indice-de-costo-de-la-construccion-de-edificaciones-residenciales-segu/data.csv",
+      "target_sha256": "ed9962895666b61707991ace98c8c81ff1c97cfcc7daad0ac7f77789de336bf6"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

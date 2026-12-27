@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c270-matrimonios-por-ano-de-inscripcion-segun-sexo-y-grupos-de-edad",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 717,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 32
+      },
+      "target_ref": "nodes/c270-matrimonios-por-ano-de-inscripcion-segun-sexo-y-grupos-de-edad/data.csv",
+      "target_sha256": "dfcb7bb41261d911231ed27483444424110e87535408ce5f4e22f3167b5d274d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

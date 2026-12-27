@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c234-sectores-del-mercado-de-trabajo-de-la-poblacion-ocupada-por-macrodistr",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 604,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 33
+      },
+      "target_ref": "nodes/c234-sectores-del-mercado-de-trabajo-de-la-poblacion-ocupada-por-macrodistr/data.csv",
+      "target_sha256": "afd9444def81b6c180facffdca11e88793f3852574d8242f5643a079f0f0fc98"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

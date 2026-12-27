@@ -1,0 +1,23 @@
+name: c230-poblacion-por-pobreza-subjetiva-segun-macrodistrito-y-distrito
+title: POBLACIÓN POR POBREZA SUBJETIVA SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: POBLACIÓN POR POBREZA SUBJETIVA SEGÚN MACRODISTRITO
+  Y DISTRITO, 2018. Unidad: (En porcentaje). Fuente: Secretaría Municipal de Planificación
+  - Dirección Investigación Información y Estadísticas Municipales - Encuesta Municipal
+  de Hogares 2018 y 2023.'
+resources:
+- name: c230-poblacion-por-pobreza-subjetiva-segun-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c236-indicadores-de-empleo-por-area-geografica-segun-sexo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4370,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 108
+      },
+      "target_ref": "nodes/c236-indicadores-de-empleo-por-area-geografica-segun-sexo/data.csv",
+      "target_sha256": "860e171dc886f40647401431a76e65d1c025e4a11793c099d419efc6939c2dcf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

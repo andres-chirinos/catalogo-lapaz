@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c598-listado-de-lineas-de-radio-taxi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 33882,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 351
+      },
+      "target_ref": "nodes/c598-listado-de-lineas-de-radio-taxi/data.csv",
+      "target_sha256": "3c84bf1261f0be014b1b9c1308c7738e846498b833b567020e03025cbfb15bc0"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

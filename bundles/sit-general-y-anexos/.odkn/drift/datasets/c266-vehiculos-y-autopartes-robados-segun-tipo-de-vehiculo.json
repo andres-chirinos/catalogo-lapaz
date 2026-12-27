@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c266-vehiculos-y-autopartes-robados-segun-tipo-de-vehiculo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 918,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 30
+      },
+      "target_ref": "nodes/c266-vehiculos-y-autopartes-robados-segun-tipo-de-vehiculo/data.csv",
+      "target_sha256": "9fbaf9e11a1a1407ddc7b105a62fec091ecb620790d54e18cb74e62fb45a49d3"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

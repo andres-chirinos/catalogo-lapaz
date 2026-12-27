@@ -1,0 +1,21 @@
+name: c244-tenencia-de-la-vivienda-segun-distrito
+title: TENENCIA DE LA VIVIENDA SEGÚN DISTRITO
+description: 'MUNICIPIO DE LA PAZ: TENENCIA DE LA VIVIENDA SEGÚN DISTRITO, 1992, 2001
+  Y 2018. Unidad: (En porcentaje). Fuente: Instituto Nacional de Estadística. Censo
+  Nacional de Población y Vivienda 1992, 2001 - Secretaría Municipal de Planificación,
+  Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c244-tenencia-de-la-vivienda-segun-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO Y TENENCIA DE VIVIENDA
+      type: string
+    - name: valor
+      type: string

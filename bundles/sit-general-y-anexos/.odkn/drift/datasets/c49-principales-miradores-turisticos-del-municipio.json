@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c49-principales-miradores-turisticos-del-municipio",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5522,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 83
+      },
+      "target_ref": "nodes/c49-principales-miradores-turisticos-del-municipio/data.csv",
+      "target_sha256": "d47c7ca67579b1ea68d5c6c235284fa678fc60e02e5405f76e5dc75e8c5a5fbf"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

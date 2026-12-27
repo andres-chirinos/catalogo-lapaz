@@ -1,0 +1,21 @@
+name: c223-tasa-de-dependencia-demografica-1-segun-macrodistrito-y-distrito
+title: TASA DE DEPENDENCIA DEMOGRÁFICA (1) SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: TASA DE DEPENDENCIA DEMOGRÁFICA (1) SEGÚN MACRODISTRITO
+  Y DISTRITO, 1992, 2001 Y 2018. Unidad: (En porcentaje). Fuente: Instituto Nacional
+  de Estadística. Censo Nacional de Población y Vivienda 2001 - Secretaría Municipal
+  de Planificación. Encuesta Municipal de Hogares, 2023.'
+resources:
+- name: c223-tasa-de-dependencia-demografica-1-segun-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: AÑOS
+      type: string
+    - name: valor
+      type: string

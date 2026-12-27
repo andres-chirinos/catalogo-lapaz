@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c242-estudiantes-matriculados-en-la-universidad-mayor-de-san-andres",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6726,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 208
+      },
+      "target_ref": "nodes/c242-estudiantes-matriculados-en-la-universidad-mayor-de-san-andres/data.csv",
+      "target_sha256": "efd207a9915abd2266afbd5082853a3bc8cad860ed9ac5baa0ed28e66a972efc"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

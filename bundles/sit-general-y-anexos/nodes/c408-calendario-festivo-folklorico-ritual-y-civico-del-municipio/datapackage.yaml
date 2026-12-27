@@ -1,0 +1,23 @@
+name: c408-calendario-festivo-folklorico-ritual-y-civico-del-municipio
+title: CALENDARIO FESTIVO, FOLKLÓRICO, RITUAL Y CÍVICO DEL MUNICIPIO
+description: 'MUNICIPIO DE LA PAZ: CALENDARIO FESTIVO, FOLKLÓRICO, RITUAL Y CÍVICO
+  DEL MUNICIPIO, 2021 (p). Unidad: (Calendario festivo, folklórico, ritual y cívico).
+  Fuente: Secretaría Municipal de Culturas - Dirección de Promoción de la Diversidad
+  Cultural y Patrimonio Inmaterial.'
+resources:
+- name: c408-calendario-festivo-folklorico-ritual-y-civico-del-municipio
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: FECHA
+      type: string
+    - name: NOMBRE DE LA EXPRESIÓN CULTURAL, FESTIVA, FOLCLÓRICA, RITUAL Y CÍVICA
+      type: string
+    - name: LUGAR
+      type: string

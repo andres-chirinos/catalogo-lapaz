@@ -1,0 +1,24 @@
+name: c598-listado-de-lineas-de-radio-taxi
+title: LISTADO DE LÍNEAS DE RADIO TAXI
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE LÍNEAS DE RADIO TAXI,
+  2022 (p). Unidad: Líneas de radio taxi. Fuente: Secretaría Municipal de Movilidad
+  y Seguridad Ciudadana - Dirección de Planificación y Regulación de la Movilidad.'
+resources:
+- name: c598-listado-de-lineas-de-radio-taxi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: DIRECCIÓN
+      type: string
+    - name: TELEFONO
+      type: string

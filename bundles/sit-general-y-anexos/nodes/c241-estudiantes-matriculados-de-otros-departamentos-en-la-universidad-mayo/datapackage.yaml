@@ -1,0 +1,34 @@
+name: c241-estudiantes-matriculados-de-otros-departamentos-en-la-universidad-mayo
+title: ESTUDIANTES MATRICULADOS DE OTROS DEPARTAMENTOS EN LA UNIVERSIDAD MAYOR DE
+  SAN ANDRÉS SEGÚN FACULTADES
+description: 'MUNICIPIO DE LA PAZ: ESTUDIANTES MATRICULADOS DE OTROS DEPARTAMENTOS
+  EN LA UNIVERSIDAD MAYOR DE SAN ANDRÉS SEGÚN FACULTADES, 2012 - 2021 (p). Unidad:
+  (En número). Fuente: Universidad Mayor de San Andrés - División de Sistemas de Información
+  y Estadística.'
+resources:
+- name: c241-estudiantes-matriculados-de-otros-departamentos-en-la-universidad-mayo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: FACULTADES
+      type: string
+    - name: BENI
+      type: string
+    - name: CHUQUISACA
+      type: string
+    - name: COCHABAMBA
+      type: string
+    - name: ORURO
+      type: string
+    - name: PANDO
+      type: string
+    - name: POTOSÍ
+      type: string
+    - name: SANTA CRUZ
+      type: string
+    - name: TARIJA
+      type: string

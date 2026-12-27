@@ -1,0 +1,22 @@
+name: c252-disponibilidad-de-energia-electrica-en-la-vivienda-segun-macrodistrito
+title: DISPONIBILIDAD DE ENERGÍA ELÉCTRICA EN LA VIVIENDA SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: DISPONIBILIDAD DE ENERGÍA ELÉCTRICA EN LA VIVIENDA
+  SEGÚN MACRODISTRITO Y DISTRITO, 1992, 2001 Y 2018. Unidad: (En porcentaje). Fuente:
+  Instituto Nacional de Estadística. Censo Nacional de Población y Vivienda 1992,
+  2001 - Secretaría Municipal de Planificación. Encuesta Municipal de Hogares 2018
+  y 2023.'
+resources:
+- name: c252-disponibilidad-de-energia-electrica-en-la-vivienda-segun-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c229-poblacion-en-condicion-de-pobreza-por-gasto-segun-macrodistrito-y-dist",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5810,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 132
+      },
+      "target_ref": "nodes/c229-poblacion-en-condicion-de-pobreza-por-gasto-segun-macrodistrito-y-dist/data.csv",
+      "target_sha256": "d15ae881761673975236e4636a4e41b7274b270e575f7e88b6935c270a48165d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

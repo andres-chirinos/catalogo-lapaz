@@ -1,0 +1,24 @@
+name: c237-promedio-de-horas-al-dia-dedicadas-a-actividades-del-hogar-por-macrodi
+title: PROMEDIO DE HORAS AL DÍA DEDICADAS A ACTIVIDADES DEL HOGAR POR MACRODISTRITO
+  Y GRUPOS DE EDAD SEGÚN SEXO
+description: 'MUNICIPIO DE LA PAZ: PROMEDIO DE HORAS AL DÍA DEDICADAS A ACTIVIDADES
+  DEL HOGAR POR MACRODISTRITO Y GRUPOS DE EDAD SEGÚN SEXO, 2018. Unidad: (En horas).
+  Fuente: Secretaría Municipal de Planificación - Dirección de Investigación, Información
+  y Estadísticas Municipales - Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c237-promedio-de-horas-al-dia-dedicadas-a-actividades-del-hogar-por-macrodi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: Macrodistrito / Grupos de edad
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c268-afiliados-registrados-en-el-seguro-social-obligatorio-de-largo-plazo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 760,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 48
+      },
+      "target_ref": "nodes/c268-afiliados-registrados-en-el-seguro-social-obligatorio-de-largo-plazo/data.csv",
+      "target_sha256": "3350cec24c1eab0d34a9ed37affe49652477fc802b60776efd447d7296b8cfc5"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+name: c253-cobertura-de-gas-domiciliario-por-ano
+title: COBERTURA DE GAS DOMICILIARIO POR AÑO
+description: 'COBERTURA DE GAS DOMICILIARIO POR AÑO. Unidad: (En porcentaje). Fuente:
+  Yacimientos Petrolíferos Fiscales Bolivianos - YFPB.'
+resources:
+- name: c253-cobertura-de-gas-domiciliario-por-ano
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DESCRIPCIÓN
+      type: string
+    - name: valor
+      type: string

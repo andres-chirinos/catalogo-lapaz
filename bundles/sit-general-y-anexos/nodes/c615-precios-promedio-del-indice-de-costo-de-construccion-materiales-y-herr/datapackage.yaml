@@ -1,0 +1,21 @@
+name: c615-precios-promedio-del-indice-de-costo-de-construccion-materiales-y-herr
+title: PRECIOS PROMEDIO DEL INDICE DE COSTO DE CONSTRUCCIÓN, MATERIALES Y HERRAMIENTAS
+  (BASE DIC-2020)
+description: 'PRECIOS PROMEDIO DEL INDICE DE COSTO DE CONSTRUCCIÓN (BASE DIC-2020),
+  MATERIALES Y HERRAMIENTAS. Unidad: (En bolivianos). Fuente: Instituto Nacional de
+  Estadística.'
+resources:
+- name: c615-precios-promedio-del-indice-de-costo-de-construccion-materiales-y-herr
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: PRODUCTO
+      type: string
+    - name: valor
+      type: string

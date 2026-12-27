@@ -1,0 +1,23 @@
+name: c614-listado-de-hidrantes-segun-macrodistrito-y-distrito
+title: LISTADO DE HIDRANTES SEGÚN MACRODISTRITO Y DISTRITO
+description: 'LISTADO DE HIDRANTES SEGÚN MACRODISTRITO Y DISTRITO, 2022 (p). Unidad:
+  (Hidrantes). Fuente: Empresa Pública Social de Agua y Saneamiento.'
+resources:
+- name: c614-listado-de-hidrantes-segun-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: BARRIO
+      type: string
+    - name: DIRECCIÓN
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: SISTEMA
+      type: string

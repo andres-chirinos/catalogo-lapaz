@@ -1,0 +1,21 @@
+name: c251-desague-del-bano-en-la-vivienda-segun-distrito
+title: DESAGÜE DEL BAÑO EN LA VIVIENDA SEGÚN DISTRITO
+description: 'MUNICIPIO DE LA PAZ: DESAGÜE DEL BAÑO EN LA VIVIENDA SEGÚN DISTRITO,
+  1992, 2001 y 2018. Unidad: (En porcentaje). Fuente: Instituto Nacional de Estadística.
+  Censo Nacional de Población y Vivienda 1992, 2001 - Secretaría Municipal de Planificación.
+  Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c251-desague-del-bano-en-la-vivienda-segun-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO Y TIPO DE DESAGÜE
+      type: string
+    - name: valor
+      type: string

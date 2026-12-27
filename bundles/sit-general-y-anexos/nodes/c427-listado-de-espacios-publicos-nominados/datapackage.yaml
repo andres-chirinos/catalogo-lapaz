@@ -1,0 +1,25 @@
+name: c427-listado-de-espacios-publicos-nominados
+title: LISTADO DE ESPACIOS PÚBLICOS NOMINADOS
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE ESPACIOS PÚBLICOS
+  NOMINADOS, 2013 - 2020. Unidad: (Espacios públicos nominados). Fuente: Secretaría
+  Municipal de Culturas - Dirección de Promoción de la Diversidad Cultural y Patrimonio
+  Inmaterial.'
+resources:
+- name: c427-listado-de-espacios-publicos-nominados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: NOMBRE
+      type: string
+    - name: TIPO
+      type: string
+    - name: ZONA
+      type: string
+    - name: ORDENANZA MUNICIPAL
+      type: string

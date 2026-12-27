@@ -1,0 +1,25 @@
+name: c240-nivel-de-instruccion-mas-alto-alcanzado-por-la-poblacion-de-19-anos-y
+title: NIVEL DE INSTRUCCIÓN MÁS ALTO ALCANZADO POR LA POBLACIÓN DE 19 AÑOS Y MÁS DE
+  EDAD POR SEXO SEGÚN DISTRITO
+description: 'MUNICIPIO DE LA PAZ: NIVEL DE INSTRUCCIÓN MÁS ALTO ALCANZADO POR LA
+  POBLACIÓN DE 19 AÑOS Y MÁS DE EDAD POR SEXO SEGÚN DISTRITO, 1992, 2001 Y 2018. Unidad:
+  (En porcentaje). Fuente: Instituto Nacional de Estadística. Censo Nacional de Población
+  y Vivienda 1992, 2001 - Secretaría Municipal de Planificación. Encuesta Municipal
+  de Hogares 2018 y 2023.'
+resources:
+- name: c240-nivel-de-instruccion-mas-alto-alcanzado-por-la-poblacion-de-19-anos-y
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

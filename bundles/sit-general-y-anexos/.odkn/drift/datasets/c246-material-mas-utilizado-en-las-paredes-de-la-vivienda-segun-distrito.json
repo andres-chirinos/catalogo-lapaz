@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c246-material-mas-utilizado-en-las-paredes-de-la-vivienda-segun-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3649,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 96
+      },
+      "target_ref": "nodes/c246-material-mas-utilizado-en-las-paredes-de-la-vivienda-segun-distrito/data.csv",
+      "target_sha256": "accf5ab35f30c687bbfb409053f7ca0fffd366980c02f85c32ea5d586ffa4a6e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

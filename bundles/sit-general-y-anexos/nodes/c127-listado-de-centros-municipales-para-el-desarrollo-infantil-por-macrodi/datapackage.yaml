@@ -1,0 +1,23 @@
+name: c127-listado-de-centros-municipales-para-el-desarrollo-infantil-por-macrodi
+title: LISTADO DE CENTROS MUNICIPALES PARA EL DESARROLLO INFANTIL POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE SERVICIOS INTEGRALES
+  DE EMERGENCIA A LA PRIMERA INFANCIA EN LA PAZ DE MIL COLORES ¡POR EL BIEN COMUN!,
+  2021 (p). Unidad: Centros municipales. Fuente: Secretaria Municipal de Desarrollo
+  Humano -Dirección de Atención Social Integral.'
+resources:
+- name: c127-listado-de-centros-municipales-para-el-desarrollo-infantil-por-macrodi
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: ESTABLECIMIENTO
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: DIRECCIÓN
+      type: string

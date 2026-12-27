@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c258-recursos-de-coparticipacion-tributaria-segun-gobierno-autonomo-municip",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5857,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 180
+      },
+      "target_ref": "nodes/c258-recursos-de-coparticipacion-tributaria-segun-gobierno-autonomo-municip/data.csv",
+      "target_sha256": "d6672f4efff8c16638623ff6fddbf8426236f6c53179a944fd9a6c6015b26648"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

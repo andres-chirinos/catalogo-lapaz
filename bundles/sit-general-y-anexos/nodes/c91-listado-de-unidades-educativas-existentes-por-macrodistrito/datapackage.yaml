@@ -1,0 +1,22 @@
+name: c91-listado-de-unidades-educativas-existentes-por-macrodistrito
+title: LISTADO DE UNIDADES EDUCATIVAS EXISTENTES POR MACRODISTRITO
+description: 'GOBIERNO AUTÓNOMO MUNICIPAL DE LA PAZ: LISTADO DE UNIDADES EDUCATIVAS
+  EXISTENTES POR MACRODISTRITO, 2021 (p). Unidad: Unidades educativas. Fuente: Secretaría
+  Municipal de Desarrollo Humano - Dirección de Educación.'
+resources:
+- name: c91-listado-de-unidades-educativas-existentes-por-macrodistrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: Nº
+      type: string
+    - name: UNIDAD EDUCATIVA
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: CÓDIGO
+      type: string

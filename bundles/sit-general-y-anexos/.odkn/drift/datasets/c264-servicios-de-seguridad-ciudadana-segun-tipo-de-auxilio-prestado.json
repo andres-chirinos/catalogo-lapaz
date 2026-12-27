@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c264-servicios-de-seguridad-ciudadana-segun-tipo-de-auxilio-prestado",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4293,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 130
+      },
+      "target_ref": "nodes/c264-servicios-de-seguridad-ciudadana-segun-tipo-de-auxilio-prestado/data.csv",
+      "target_sha256": "686922f26706c4558e97efc56d09f7353c3050bbff5f474afab019410db3d06a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

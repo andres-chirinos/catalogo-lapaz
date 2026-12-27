@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c606-registro-de-uniones-libres-por-ano-de-registro-segun-sexo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 413,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 20
+      },
+      "target_ref": "nodes/c606-registro-de-uniones-libres-por-ano-de-registro-segun-sexo/data.csv",
+      "target_sha256": "503f515cda7a5afa4d0de4f4fd7c6c0b2745212bcae4bb9d5ed702664560b46f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

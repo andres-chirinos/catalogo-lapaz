@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c256-producto-interno-bruto-por-ano",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7995,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 210
+      },
+      "target_ref": "nodes/c256-producto-interno-bruto-por-ano/data.csv",
+      "target_sha256": "078563d2a1fd114d82ee5cebb82e4167b5239f3ff84ddf5191772a96095df40a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

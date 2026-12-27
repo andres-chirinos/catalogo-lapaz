@@ -1,0 +1,21 @@
+name: c221-poblacion-segun-macrodistrito-y-distrito
+title: POBLACIÓN SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LA PAZ: POBLACIÓN SEGÚN MACRODISTRITO Y DISTRITO, 1992,
+  2001 y 2022(1). Unidad: (En número de habitantes). Fuente: Secretaría Municipal
+  de Planificación - Instituto Nacional de Estadística. Censo Nacional de Población
+  y Vivienda 1992, 2001.'
+resources:
+- name: c221-poblacion-segun-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: valor
+      type: string

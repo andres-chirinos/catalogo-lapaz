@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c159-programas-y-actividades-deportivas-realizadas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3035,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 64
+      },
+      "target_ref": "nodes/c159-programas-y-actividades-deportivas-realizadas/data.csv",
+      "target_sha256": "f68691ddbc91100572030c0a7bcbd966af434e5f7d4096315fe5cd59d49bd363"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

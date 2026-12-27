@@ -1,0 +1,24 @@
+name: c608-cantidad-de-denuncias-de-robo-violencia-hechos-de-transito-y-delitos-c
+title: CANTIDAD DE DENUNCIAS DE ROBO, VIOLENCIA, HECHOS DE TRANSITO y DELITOS CONTRA
+  LA VIDA SEGÚN MACRODISTRITO
+description: 'CANTIDAD DE DENUNCIAS DE ROBO, VIOLENCIA, HECHOS DE TRANSITO y DELITOS
+  CONTRA LA VIDA SEGÚN MACRODISTRITO. Unidad: (En número de denuncias). Fuente: Comando
+  Departamental de La Paz - Fuerza Especial de Lucha Contra el Crimen (FELCC) - Fuerza
+  Especial de Lucha Contra la Violencia (FELCV).'
+resources:
+- name: c608-cantidad-de-denuncias-de-robo-violencia-hechos-de-transito-y-delitos-c
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO Y DISTRITO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

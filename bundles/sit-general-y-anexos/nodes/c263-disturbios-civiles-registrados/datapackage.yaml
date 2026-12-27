@@ -1,0 +1,19 @@
+name: c263-disturbios-civiles-registrados
+title: DISTURBIOS CIVILES REGISTRADOS
+description: 'DEPARTAMENTO DE LA PAZ: DISTURBIOS CIVILES REGISTRADOS. Unidad: (En
+  número). Fuente: Instituto Nacional de Estadística - Policía Boliviana.'
+resources:
+- name: c263-disturbios-civiles-registrados
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: DISTURBIOS CIVILES
+      type: string
+    - name: valor
+      type: string

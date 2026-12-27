@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas",
+  "resources": [
+    {
+      "id": "local-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "nodes/c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas/data.csv",
+      "contract_ref": "nodes/c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas/datapackage.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 1379636
+    },
+    {
+      "id": "sit-cuadro-561",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://sitservicios.lapaz.bo/proxy2.jsp?url=http://gmlpsr00036:8081/cuadro/561",
+      "conforms_to": "https://sitservicios.lapaz.bo/portal-estadistico/",
+      "resource_selector": "cuadro/561",
+      "supported_formats": [
+        "application/json"
+      ],
+      "contract_ref": "nodes/c561-listado-de-plazas-y-parques-con-areas-verdes-intervenidas/datapackage.yaml",
+      "max_bytes_hint": 1379636,
+      "read_only": true,
+      "connector_id": "sit-lapaz-rest"
+    }
+  ]
+}

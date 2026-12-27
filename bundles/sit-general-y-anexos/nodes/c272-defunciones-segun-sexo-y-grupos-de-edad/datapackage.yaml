@@ -1,0 +1,20 @@
+name: c272-defunciones-segun-sexo-y-grupos-de-edad
+title: DEFUNCIONES SEGÚN SEXO Y GRUPOS DE EDAD
+description: 'MUNICIPIO DE LA PAZ: DEFUNCIONES POR AÑO SEGÚN SEXO Y GRUPOS DE EDAD,
+  2010 - 2022 (p). Unidad: (En número). Fuente: Dirección Nacional de Servicio de
+  Registro Cívico - Departamento de Tecnologías y Registro Cívico.'
+resources:
+- name: c272-defunciones-segun-sexo-y-grupos-de-edad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: SEXO DEL FALLECIDO
+      type: string
+    - name: valor
+      type: string

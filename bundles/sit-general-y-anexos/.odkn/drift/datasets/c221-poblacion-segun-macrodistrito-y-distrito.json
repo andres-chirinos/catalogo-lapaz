@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c221-poblacion-segun-macrodistrito-y-distrito",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 737,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 27
+      },
+      "target_ref": "nodes/c221-poblacion-segun-macrodistrito-y-distrito/data.csv",
+      "target_sha256": "f27ca242c8f510d6cb3ef3bb2103a48ef5cac9f60d217fb644cb48a97943564f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

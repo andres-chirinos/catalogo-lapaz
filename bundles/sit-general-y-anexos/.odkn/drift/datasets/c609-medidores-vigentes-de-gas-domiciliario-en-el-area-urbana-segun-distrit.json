@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c609-medidores-vigentes-de-gas-domiciliario-en-el-area-urbana-segun-distrit",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2872,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 126
+      },
+      "target_ref": "nodes/c609-medidores-vigentes-de-gas-domiciliario-en-el-area-urbana-segun-distrit/data.csv",
+      "target_sha256": "d442d7284cf31f14d3a4b59864dfdfb1e00298cc7c408165243ad7d64e949055"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

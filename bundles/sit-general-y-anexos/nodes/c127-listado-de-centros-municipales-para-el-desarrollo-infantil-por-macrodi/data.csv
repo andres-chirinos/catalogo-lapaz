@@ -1,0 +1,106 @@
+Nº,ESTABLECIMIENTO,MACRODISTRITO,DIRECCIÓN
+1,CAMACHO,CENTRO,ZONA CENTRAL AV. CAMACHO ESQ. BUENO 3ER SUBSUELO – INTERIOR MERCADO CAMACHO
+2,GENOVEVA RIOS,CENTRO,"ZONA CENTRAL, CALLE YUNGAS- INTERIOR DEL MERCADO YUNGAS 3ER PISO"
+3,LANZA,CENTRO,ZONA CENTRAL AV. PÉREZ VELASCO TERCER NIVEL - MERCADO LANZA
+4,MIRAFLORES,CENTRO,"ZONA MIRAFLORES. AV., SAAVEDRA ESQ., DÍAZ ROMERO - INTERIOR DEL MERCADO MIRAFLORES 4TO PISO"
+5,ACHACHICALA,PERIFERICA,"ZONA ACHACHICALA, CALLE 2 DE ACHACHICALA LADO MERCADO DEL MISMO NOMBRE"
+6,VILLA NUEVO POTOSÍ,COTAHUMA,"Z/VILLA NUEVO POTOSÍ ENTRE LA CALLE RICARDO BUSTAMANTE Y MARTÍNEZ MONJE PARADA DEL MINIBÚS 335, 873,322 (BIBLIOTECA) LADO CENTRO DE SALUD"
+7,WARA WARITA,SAN ANTONIO,"ALTO PAMPAHASI, AVENIDA CIRCUNVALACIÓN, CALLE O"
+8,EL PEDREGAL,SUR,"EL PEDREGAL AV. PRINCIPAL C. 10 Nº 11 MINIBUS 207, 922, 288, 826"
+1,LANZA,Centro,Zona Central Av. Pérez Velasco Tercer Nivel - Mercado Lanza
+2,CAMACHO,Centro,Zona Central Av. Camacho Esq. Bueno 3er Subsuelo – Interior Mercado Camacho
+3,MIRAFLORES,Centro,Zona Miraflores. Av. Saavedra Esq. Díaz Romero - Interior Del Mercado Miraflores 4to Piso
+4,GENOVEVA RÍOS,Centro,"Zona Central, Calle Yungas- Interior Del Mercado Yungas 3er Piso"
+5,VILLA NUEVO POTOSÍ,Cotahuma,"Zona Villa Nuevo Potosí Entre La Calle Ricardo Bustamante Y Martínez Monje Parada Del Minibús 335, 873,322 (Biblioteca) Lado Centro De Salud"
+6,RODRIGUEZ,Cotahuma,"Pasaje Rodríguez, Detrás del Mercado S/N cerca de la Calle Illampu Y Hotel Milton"
+7,ALTO TACAGUA,Cotahuma,"Zona Alto Tacagua Calle Kiswarani, Sector Calvario, Referencia Casa Comunal y Colegio Artemio Camargo. Minibuses Parada 212"
+8,PORTADA TRIANGULAR,Max Paredes,"Zona La Portada, Av. Naciones Unidas Frente Al Parque Mirador S/N Final Ballivián Debajo de Parque"
+9,MAX PAREDES,Max Paredes,"Calle Max Paredes, Frente a la Tablada Lado Sub Alcaldía De Max Paredes"
+10,LOS ANDES,Max Paredes,"Calle final Los Andes, lado mercado Los Andes a dos cuadras de la unidad educativa Holanda (detrás del cementerio)"
+11,ALTO LA MERCED A- 2,Periférica,"Zona Alto la Merced, 2 Dos Cuadras Por Encima La Av., Periférica - Altura Colegio La Merced (Tomar Movilidad de La Plaza Eguino Con Letreros 3 De Mayo) (Barrio De Verdad)"
+12,LA MERCED SECTOR B,Periférica,"Av. Periférica C. Chirca S/N, En La Sede Social Barrios De Verdad. Zona Rosasani"
+13,ACHACHICALA,Periférica,"Zona Achachicala, Calle 2 Lado Mercado del mismo nombre"
+14,ROSAL-MANZANANI,Periférica,Zona Rosal Manzanani Av. Bicentenario Gradas Puskalla Casa Comunal Altura Puente Minasa
+15,SUMAJ PANKARITA,San Antonio,Zona Pampahasi Bajo Cancha Venus Calle 7 Sobre El Modulo Policial
+16,KOLLASUYO,San Antonio,Cruce San Antonio - Villa Copacabana Dentro del Mercado Kollasuyo
+17,WARA WARITA,San Antonio,"Zona Alto Pampahasi, Avenida Circunvalación, Calle O"
+18,ALTO KUPINI,San Antonio,"Zona Alto Kupini, Calle 5, Casa Comunal, Minibús 815"
+19,VALLE HERMOSO CENTRAL,San Antonio,"Zona Valle Hermoso Central , Av. Litoral S/N Parada Minibús 299 Casa Comunal"
+20,CHASQUIPAMPA 51,Sur,"Zona Chasquipampa, Calle 51 Av. Defensores Del Chaco -Transporte 42 Lado Modulo Policial"
+21,EL PEDREGAL,Sur,"El Pedregal Av. Principal C. 10 Nº 11 Minibús 207, 922, 288, 826"
+22,VILLA CONCEPCIÓN,Sur,Zona Villa Concepción Calle 4 Y 5 (Meseta De Achumani) Sede Social S/N
+23,VENTILLA SUR,Sur,Zona Ventilla Sur Casa Comunal de la Zona
+1,LANZA,Centro,Zona Central Av. Pérez Velasco Tercer Nivel - Mercado Lanza
+2,CAMACHO,Centro,Zona Central Av. Camacho Esq. Bueno 3er Subsuelo – Interior Mercado Camacho
+3,MIRAFLORES,Centro,Zona Miraflores. Av. Saavedra Esq. Díaz Romero - Interior Del Mercado Miraflores 4to Piso
+4,GENOVEVA RÍOS,Centro,"Zona Central, Calle Yungas- Interior Del Mercado Yungas 3er Piso"
+5,VILLA NUEVO POTOSÍ,Cotahuma,"Zona Villa Nuevo Potosí Entre La Calle Ricardo Bustamante Y Martínez Monje Parada Del Minibús 335, 873,322 (Biblioteca) Lado Centro De Salud"
+6,RODRIGUEZ,Cotahuma,"Pasaje Rodríguez, Detrás del Mercado S/N cerca de la Calle Illampu Y Hotel Milton"
+7,ALTO TACAGUA,Cotahuma,"Zona Alto Tacagua Calle Kiswarani, Sector Calvario, Referencia Casa Comunal y Colegio Artemio Camargo. Minibuses Parada 212"
+8,PORTADA TRIANGULAR,Max Paredes,"Zona La Portada, Av. Naciones Unidas Frente Al Parque Mirador S/N Final Ballivián Debajo de Parque"
+9,MAX PAREDES,Max Paredes,"Calle Max Paredes, Frente a la Tablada Lado Sub Alcaldía De Max Paredes"
+10,LOS ANDES,Max Paredes,"Calle final Los Andes, lado mercado Los Andes a dos cuadras de la unidad educativa Holanda (detrás del cementerio)"
+11,ALTO LA MERCED A- 2,Periférica,"Zona Alto la Merced, 2 Dos Cuadras Por Encima La Av., Periférica - Altura Colegio La Merced (Tomar Movilidad de La Plaza Eguino Con Letreros 3 De Mayo) (Barrio De Verdad)"
+12,LA MERCED SECTOR B,Periférica,"Av. Periférica C. Chirca S/N, En La Sede Social Barrios De Verdad. Zona Rosasani"
+13,ACHACHICALA,Periférica,"Zona Achachicala, Calle 2 Lado Mercado del mismo nombre"
+14,ROSAL-MANZANANI,Periférica,Zona Rosal Manzanani Av. Bicentenario Gradas Puskalla Casa Comunal Altura Puente Minasa
+15,SUMAJ PANKARITA,San Antonio,Zona Pampahasi Bajo Cancha Venus Calle 7 Sobre El Modulo Policial
+16,KOLLASUYO,San Antonio,Cruce San Antonio - Villa Copacabana Dentro del Mercado Kollasuyo
+17,WARA WARITA,San Antonio,"Zona Alto Pampahasi, Avenida Circunvalación, Calle O"
+18,ALTO KUPINI,San Antonio,"Zona Alto Kupini, Calle 5, Casa Comunal, Minibús 815"
+19,VALLE HERMOSO CENTRAL,San Antonio,"Zona Valle Hermoso Central , Av. Litoral S/N Parada Minibús 299 Casa Comunal"
+20,CHASQUIPAMPA 51,Sur,"Zona Chasquipampa, Calle 51 Av. Defensores Del Chaco -Transporte 42 Lado Modulo Policial"
+21,EL PEDREGAL,Sur,"El Pedregal Av. Principal C. 10 Nº 11 Minibús 207, 922, 288, 826"
+22,VILLA CONCEPCIÓN,Sur,Zona Villa Concepción Calle 4 Y 5 (Meseta De Achumani) Sede Social S/N
+23,VENTILLA SUR,Sur,Zona Ventilla Sur Casa Comunal de la Zona
+24,BOQUERON CENTRAL,Cotahuma,"Zona Pasankeri Sector Sur, Av. Marcelo Santa Cruz esquina Los Pinos, lado Parroquia Pasankeri, micro azul Ch o 29 parada de minibus."
+25,PASANKERI NORTE ANTOFAGASTA,Cotahuma,"ZONA PASANKERI Sector Sur, Av. Marcelo Santa Cruz Y CALLE 14 DE JUNIO,CERCA COLEGIO LUIS ESPINAL CAMPS micro azul 27 o TRUFI CORRECAMINOS QUE SALE DE SAN PEDRO C/MEXICO"
+26,VILLA 5 DEDOS,Periférica,"Av. Periférica, Calle Adriana Pariente, parada minibús 207"
+27,VILLA 28 DE MAYO,Periférica,ZONA 18 DE MAYO LADO CENTRO DE SALUD
+1,LANZA,Centro,Zona Central Av. Pérez Velasco Tercer Nivel - Mercado Lanza
+2,CAMACHO,Centro,Zona Central Av. Camacho Esq. Bueno 3er Subsuelo – Interior Mercado Camacho
+3,MIRAFLORES,Centro,Zona Miraflores. Av. Saavedra Esq. Díaz Romero - Interior Del Mercado Miraflores 4to Piso
+4,GENOVEVA RÍOS,Centro,"Zona Central, Calle Yungas- Interior Del Mercado Yungas 3er Piso"
+5,VILLA NUEVO POTOSÍ,Cotahuma,"Zona Villa Nuevo Potosí Entre La Calle Ricardo Bustamante Y Martínez Monje Parada Del Minibús 335, 873,322 (Biblioteca) Lado Centro De Salud"
+6,RODRIGUEZ,Cotahuma,"Pasaje Rodríguez, Detrás del Mercado S/N cerca de la Calle Illampu Y Hotel Milton"
+7,ALTO TACAGUA,Cotahuma,"Zona Alto Tacagua Calle Kiswarani, Sector Calvario, Referencia Casa Comunal y Colegio Artemio Camargo. Minibuses Parada 212"
+8,PORTADA TRIANGULAR,Max Paredes,"Zona La Portada, Av. Naciones Unidas Frente Al Parque Mirador S/N Final Ballivián Debajo de Parque"
+9,MAX PAREDES,Max Paredes,"Calle Max Paredes, Frente a la Tablada Lado Sub Alcaldía De Max Paredes"
+10,LOS ANDES,Max Paredes,"Calle final Los Andes, lado mercado Los Andes a dos cuadras de la unidad educativa Holanda (detrás del cementerio)"
+11,ALTO LA MERCED A- 2,Periférica,"Zona Alto la Merced, 2 Dos Cuadras Por Encima La Av., Periférica - Altura Colegio La Merced (Tomar Movilidad de La Plaza Eguino Con Letreros 3 De Mayo) (Barrio De Verdad)"
+12,LA MERCED SECTOR B,Periférica,"Av. Periférica C. Chirca S/N, En La Sede Social Barrios De Verdad. Zona Rosasani"
+13,ACHACHICALA,Periférica,"Zona Achachicala, Calle 2 Lado Mercado del mismo nombre"
+14,ROSAL-MANZANANI,Periférica,Zona Rosal Manzanani Av. Bicentenario Gradas Puskalla Casa Comunal Altura Puente Minasa
+15,SUMAJ PANKARITA,San Antonio,Zona Pampahasi Bajo Cancha Venus Calle 7 Sobre El Modulo Policial
+16,KOLLASUYO,San Antonio,Cruce San Antonio - Villa Copacabana Dentro del Mercado Kollasuyo
+17,WARA WARITA,San Antonio,"Zona Alto Pampahasi, Avenida Circunvalación, Calle O"
+18,ALTO KUPINI,San Antonio,"Zona Alto Kupini, Calle 5, Casa Comunal, Minibús 815"
+19,VALLE HERMOSO CENTRAL,San Antonio,"Zona Valle Hermoso Central , Av. Litoral S/N Parada Minibús 299 Casa Comunal"
+20,EL PEDREGAL,Sur,"El Pedregal Av. Principal C. 10 Nº 11 Minibús 207, 922, 288, 826"
+21,VILLA CONCEPCIÓN,Sur,Zona Villa Concepción Calle 4 Y 5 (Meseta De Achumani) Sede Social S/N
+22,VENTILLA SUR,Sur,Zona Ventilla Sur Casa Comunal de la Zona
+23,PASANKERI NORTE ANTOFAGASTA,Cotahuma,"ZONA PASANKERI Sector Sur, Av. Marcelo Santa Cruz Y CALLE 14 DE JUNIO,CERCA COLEGIO LUIS ESPINAL CAMPS micro azul 27 o TRUFI CORRECAMINOS QUE SALE DE SAN PEDRO C/MEXICO"
+24,18 DE MAYO,Periférica,ZONA 18 DE MAYO LADO CENTRO DE SALUD
+1,LANZA,Centro,Zona Central Av. Pérez Velasco Tercer Nivel - Mercado Lanza
+2,CAMACHO,Centro,Zona Central Av. Camacho Esq. Bueno 3er Subsuelo – Interior Mercado Camacho
+3,MIRAFLORES,Centro,Zona Miraflores. Av. Saavedra Esq. Díaz Romero - Interior Del Mercado Miraflores 4to Piso
+4,GENOVEVA RÍOS,Centro,"Zona Central, Calle Yungas- Interior Del Mercado Yungas 3er Piso"
+5,VILLA NUEVO POTOSÍ,Cotahuma,"Zona Villa Nuevo Potosí Entre La Calle Ricardo Bustamante Y Martínez Monje Parada Del Minibús 335, 873,322 (Biblioteca) Lado Centro De Salud"
+6,RODRIGUEZ,Cotahuma,"Pasaje Rodríguez, Detrás del Mercado S/N cerca de la Calle Illampu Y Hotel Milton"
+7,PORTADA TRIANGULAR,Max Paredes,"Zona La Portada, Av. Naciones Unidas Frente Al Parque Mirador S/N Final Ballivián Debajo de Parque"
+8,MAX PAREDES,Max Paredes,"Calle Max Paredes, Frente a la Tablada Lado Sub Alcaldía De Max Paredes"
+9,LOS ANDES,Max Paredes,"Calle final Los Andes, lado mercado Los Andes a dos cuadras de la unidad educativa Holanda (detrás del cementerio)"
+10,LA MERCED SECTOR B,Periférica,"Av. Periférica C. Chirca S/N, En La Sede Social Barrios De Verdad. Zona Rosasani"
+11,ACHACHICALA,Periférica,"Zona Achachicala, Calle 2 Lado Mercado del mismo nombre"
+12,KOLLASUYO,San Antonio,Cruce San Antonio - Villa Copacabana Dentro del Mercado Kollasuyo
+13,WARA WARITA,San Antonio,"Zona Alto Pampahasi, Avenida Circunvalación, Calle O"
+14,ALTO KUPINI,San Antonio,"Zona Alto Kupini, Calle 5, Casa Comunal, Minibús 815"
+15,VALLE PACASA,San Antonio,"Zona Valle Hermoso Central , Av. Litoral S/N Parada Minibús 299 Casa Comunal"
+16,EL PEDREGAL,Sur,"El Pedregal Av. Principal C. 10 Nº 11 Minibús 207, 922, 288, 826"
+17,VILLA CONCEPCIÓN,Sur,Zona Villa Concepción Calle 4 Y 5 (Meseta De Achumani) Sede Social S/N
+18,VENTILLA SUR,Sur,Zona Ventilla Sur Casa Comunal de la Zona
+19,PASANKERI NORTE ANTOFAGASTA,Cotahuma,"ZONA PASANKERI Sector Sur, Av. Marcelo Santa Cruz Y CALLE 14 DE JUNIO,CERCA COLEGIO LUIS ESPINAL CAMPS micro azul 27 o TRUFI CORRECAMINOS QUE SALE DE SAN PEDRO C/MEXICO"
+20,VILLA 18 DE MAYO,Periférica,ZONA 18 DE MAYO LADO CENTRO DE SALUD
+21,VILLA CHAPUMA,Periférica,"ZONA VILLA CHAPUMA, CALLE 3 EX SURTIDOR , A CUATRO CUADRAS DEL CENTRO DE SALUD"
+22,CHAMOCO CHICO,Max Paredes,"Zona Chamoco Chico 1B, Avenida Abaroa , calle Ananta"
+23,SANTA FE DE KHESENI,Sur,Zona Santa Fe de Kheseni a la paralela de chasquipampa 53

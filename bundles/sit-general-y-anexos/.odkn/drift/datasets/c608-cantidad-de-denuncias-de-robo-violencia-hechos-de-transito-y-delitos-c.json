@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c608-cantidad-de-denuncias-de-robo-violencia-hechos-de-transito-y-delitos-c",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7919,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 92
+      },
+      "target_ref": "nodes/c608-cantidad-de-denuncias-de-robo-violencia-hechos-de-transito-y-delitos-c/data.csv",
+      "target_sha256": "493c13f40d299a7f55b3c6bfded4876903fbb818575f7c00b32cdb3bece803e7"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,23 @@
+name: c220-poblacion-por-sexo-segun-grupos-de-edad
+title: POBLACIÓN POR SEXO SEGÚN GRUPOS DE EDAD
+description: 'MUNICIPIO DE LA PAZ: POBLACIÓN POR SEXO SEGÚN GRUPOS DE EDAD, 1992,2001,2012,2023.
+  Unidad: (En número de habitantes). Fuente: Secretaría Municipal de Planificación
+  - Instituto Nacional de Estadística. Censo Nacional de Población y Vivienda 1992,
+  2001.'
+resources:
+- name: c220-poblacion-por-sexo-segun-grupos-de-edad
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GRUPOS DE EDAD
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

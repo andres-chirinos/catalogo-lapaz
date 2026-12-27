@@ -1,0 +1,23 @@
+name: c233-condicion-de-actividad-por-area-geografica-segun-sexo
+title: CONDICIÓN DE ACTIVIDAD POR ÁREA GEOGRÁFICA SEGÚN SEXO
+description: 'MUNICIPIO DE LA PAZ: CONDICIÓN DE ACTIVIDAD POR ÁREA GEOGRÁFICA SEGÚN
+  SEXO, 2012 Y 2018. Unidad: (En número de personas). Fuente: Secretaría Municipal
+  de Planificación - Dirección de Investigación, Información y Estadísticas Municipales
+  - Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c233-condicion-de-actividad-por-area-geografica-segun-sexo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: CONDICIÓN DE ACTIVIDAD Y SEXO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

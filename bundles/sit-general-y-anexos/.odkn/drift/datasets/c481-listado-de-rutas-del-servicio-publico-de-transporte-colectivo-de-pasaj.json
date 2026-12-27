@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c481-listado-de-rutas-del-servicio-publico-de-transporte-colectivo-de-pasaj",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 130779,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 2977
+      },
+      "target_ref": "nodes/c481-listado-de-rutas-del-servicio-publico-de-transporte-colectivo-de-pasaj/data.csv",
+      "target_sha256": "58d4b0883cc4c2c43dce8812e660ab32723941bfca62279e7ee56a7c2e6ae9e2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

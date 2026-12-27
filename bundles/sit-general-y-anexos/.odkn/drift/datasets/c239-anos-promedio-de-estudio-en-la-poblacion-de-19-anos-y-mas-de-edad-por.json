@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c239-anos-promedio-de-estudio-en-la-poblacion-de-19-anos-y-mas-de-edad-por",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 10442,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 297
+      },
+      "target_ref": "nodes/c239-anos-promedio-de-estudio-en-la-poblacion-de-19-anos-y-mas-de-edad-por/data.csv",
+      "target_sha256": "315970bb83742e5350a530c470c7824f3682c8bbd9142325a4e60815b5d61078"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

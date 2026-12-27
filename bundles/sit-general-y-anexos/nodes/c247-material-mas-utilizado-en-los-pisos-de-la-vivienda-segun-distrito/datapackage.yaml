@@ -1,0 +1,21 @@
+name: c247-material-mas-utilizado-en-los-pisos-de-la-vivienda-segun-distrito
+title: MATERIAL MÁS UTILIZADO EN LOS PISOS DE LA VIVIENDA SEGÚN DISTRITO
+description: 'MATERIAL MÁS UTILIZADO EN LOS PISOS DE LA VIVIENDA SEGÚN DISTRITO. Unidad:
+  (En porcentaje). Fuente: Instituto Nacional de Estadística. Censo Nacional de Población
+  y Vivienda 1992, 2001 - Secretaría Municipal de Planificación. Encuesta Municipal
+  de Hogares 2018 y 2023.'
+resources:
+- name: c247-material-mas-utilizado-en-los-pisos-de-la-vivienda-segun-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: categoria
+      type: string
+    - name: valor
+      type: string

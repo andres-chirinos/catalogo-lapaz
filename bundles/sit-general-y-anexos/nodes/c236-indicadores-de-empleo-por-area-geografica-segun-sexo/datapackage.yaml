@@ -1,0 +1,23 @@
+name: c236-indicadores-de-empleo-por-area-geografica-segun-sexo
+title: INDICADORES DE EMPLEO POR ÁREA GEOGRÁFICA SEGÚN SEXO
+description: 'MUNICIPIO DE LA PAZ: INDICADORES DE EMPLEO POR ÁREA GEOGRÁFICA SEGÚN
+  SEXO, 2012 Y 2018. Unidad: (En porcentaje). Fuente: Secretaría Municipal de Planificación
+  - Dirección de Investigación, Información y Estadísticas Municipales - Encuesta
+  de Empleo 2012. Encuesta Municipal de Hogares 2018 y 2023.'
+resources:
+- name: c236-indicadores-de-empleo-por-area-geografica-segun-sexo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: INDICADORES DE EMPLEO
+      type: string
+    - name: subcategoria
+      type: string
+    - name: valor
+      type: string

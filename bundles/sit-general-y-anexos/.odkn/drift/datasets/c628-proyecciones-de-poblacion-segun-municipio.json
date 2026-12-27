@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c628-proyecciones-de-poblacion-segun-municipio",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3849,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 121
+      },
+      "target_ref": "nodes/c628-proyecciones-de-poblacion-segun-municipio/data.csv",
+      "target_sha256": "643f3cbc035fb3d8704f3fa3825b95f82c28234970c58ac2826d5fc416d20e73"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

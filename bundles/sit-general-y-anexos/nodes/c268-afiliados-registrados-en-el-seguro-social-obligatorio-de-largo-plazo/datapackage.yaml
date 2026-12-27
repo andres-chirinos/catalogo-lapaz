@@ -1,0 +1,20 @@
+name: c268-afiliados-registrados-en-el-seguro-social-obligatorio-de-largo-plazo
+title: AFILIADOS REGISTRADOS EN EL SEGURO SOCIAL OBLIGATORIO DE LARGO PLAZO
+description: 'BOLIVIA: AFILIADOS REGISTRADOS EN EL SEGURO SOCIAL OBLIGATORIO DE LARGO
+  PLAZO, 2010 - 2021 (p). Unidad: (En número de afiliados). Fuente: Gestora Pública
+  de la Seguridad Social de Largo Plazo.'
+resources:
+- name: c268-afiliados-registrados-en-el-seguro-social-obligatorio-de-largo-plazo
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: GESTIÓN
+      type: string
+    - name: valor
+      type: string

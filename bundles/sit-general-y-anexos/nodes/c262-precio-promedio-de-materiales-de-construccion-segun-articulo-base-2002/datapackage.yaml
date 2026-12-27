@@ -1,0 +1,20 @@
+name: c262-precio-promedio-de-materiales-de-construccion-segun-articulo-base-2002
+title: PRECIO PROMEDIO DE MATERIALES DE CONSTRUCCIÓN SEGÚN ARTÍCULO (BASE 2002)
+description: 'MUNICIPIO DE LA PAZ: PRECIO PROMEDIO DE MATERIALES DE CONSTRUCCIÓN SEGÚN
+  ARTÍCULO, 2010 - 2021 (p). Unidad: (En bolivianos). Fuente: Instituto Nacional de
+  Estadística.'
+resources:
+- name: c262-precio-promedio-de-materiales-de-construccion-segun-articulo-base-2002
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: ARTÍCULO
+      type: string
+    - name: valor
+      type: string

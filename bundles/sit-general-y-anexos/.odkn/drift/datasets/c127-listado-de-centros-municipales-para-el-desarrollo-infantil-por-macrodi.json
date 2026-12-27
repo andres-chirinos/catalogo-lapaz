@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c127-listado-de-centros-municipales-para-el-desarrollo-infantil-por-macrodi",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 11608,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 105
+      },
+      "target_ref": "nodes/c127-listado-de-centros-municipales-para-el-desarrollo-infantil-por-macrodi/data.csv",
+      "target_sha256": "1e5cc9ba967e5a6c42a31ef1e09b8a353941389af86dee9891ad06770f3ef6ba"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T05:25:10Z",
+  "concept_id": "datasets/c228-poblacion-en-condicion-de-pobreza-por-ingreso-segun-macrodistrito-y-di",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 14633,
+        "profiled_at": "2026-12-06T05:25:10Z",
+        "row_count": 264
+      },
+      "target_ref": "nodes/c228-poblacion-en-condicion-de-pobreza-por-ingreso-segun-macrodistrito-y-di/data.csv",
+      "target_sha256": "d2482e26d541304e087ee470699c9a882ff2da7e942f0d14922703ef3744ea55"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

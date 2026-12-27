@@ -1,0 +1,19 @@
+name: c613-cantidad-de-hidrantes-segun-macrodistrito-y-distrito
+title: CANTIDAD DE HIDRANTES SEGÚN MACRODISTRITO Y DISTRITO
+description: 'MUNICIPIO DE LAPAZ: CANTIDAD DE HIDRANTES SEGÚN MACRODISTRITO Y DISTRITO,
+  2022 (p). Unidad: (En Cantidad). Fuente: Empresa Pública Social de Agua y Saneamiento.'
+resources:
+- name: c613-cantidad-de-hidrantes-segun-macrodistrito-y-distrito
+  type: table
+  path: ./data.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  schema:
+    fields:
+    - name: gestion
+      type: string
+    - name: MACRODISTRITO
+      type: string
+    - name: valor
+      type: string

@@ -1,0 +1,392 @@
+DISTRITO,Nº,NOMBRE DEL CAMPO DEPORTIVO,CARACTERÍSTICAS GENERALES,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12
+DISTRITO 1,1,Final Clavijo,1,Cancha multiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 1,2,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 1,3,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,4,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,5,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,6,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,7,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,8,Av. del Poeta,1,Fútbol de salón,Si,No,Si,Césped sintético,Malla,Sin techo,Si
+DISTRITO 1,9,Parque Urbano Central Área 19,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,10,Parque Urbano Central Área 19,1,Mini Fútbol,Si,No,Si,Césped sintético,Malla,Sin techo,No
+DISTRITO 1,11,Parque Urbano Central Área 19,1,Fútbol de salón,Si,No,Si,Césped sintético,Malla,Sin techo,No
+DISTRITO 1,12,Parque Urbano Central Área 19,1,Fútbol de salón,Si,Si,No,Césped sintético,Malla,Sin techo,No
+DISTRITO 1,13,Parque Urbano Central Área 19,1,Fútbol de salón,Si,Si,Si,Césped sintético,Malla,Sin techo,No
+DISTRITO 1,14,Parque Urbano Central Área 12,1,Fútbol de salón,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,15,Parque Urbano Central Área 12,1,Fútbol de salón,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,16,Complejo Cancha Zapata,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,17,Complejo Cancha Zapata,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 1,17,Complejo Cancha Zapata,2,Fútbol,Si,No,Si,Césped sintético,Malla,Sin techo,Si
+DISTRITO 1,18,Av. del Poeta,1,Beach Vóley,Si,No,Si,Arena,Malla,Sin techo,No
+DISTRITO 1,19,Av. del Poeta,1,Básquet,Si,No,Si,Césped sintético,Malla,Sin techo,No
+DISTRITO 1,20,Av. del Poeta,1,Básquet,Si,No,Si,Césped sintético,Malla,Sin techo,No
+DISTRITO 2,1,Bajo San Juan,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Tinglado,Si
+DISTRITO 2,2,Los Guindales,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 2,3,Los Guindales,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 2,4,Los Guindales,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 2,5,Los Guindales,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 2,6,Polifuncional Orkojahuira,1,Cancha múltiple,Si,No,No,Cemento,Adobe,Sin techo,No
+DISTRITO 2,7,Piscina Orkojahuira,1,Piscina,Si,No,Si,Cerámica,Ladrillo,Tinglado,Si
+DISTRITO 2,8,Cancha Plaza Villarroel,1,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 2,8,Cancha Plaza Villarroel,2,Beach Vóley,No,No,No,Arena,No tiene,Sin techo,Si
+DISTRITO 2,9,Beach Vóley Orkojahuira,1,Beach Vóley,Si,No,No,Arena,No tiene,Sin techo,No
+DISTRITO 3,1,Palacio del Deporte Luis Lastra,1,Raquetbol,Si,No,Si,Parquet,Ladrillo,Calamina,No
+DISTRITO 3,,,2,Raquetbol,Si,No,Si,Parquet,Ladrillo,Calamina,No
+DISTRITO 3,2,Complejo San Luis,1,Cancha múltiple,Si,No,No,Parquet,Ladrillo,Tinglado,Si
+DISTRITO 3,3,Fígaro - Tinglado,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Tinglado,Si
+DISTRITO 3,4,Kantutani,1,Cancha múltiple,Si,Si,No,Césped sintético,Malla,Tinglado,Si
+DISTRITO 3,5,Palacio del Deporte Luis Lastra,1,Gimnasio,No,No corresponde,No,Alfombrado,Ladrillo,Tinglado,No
+DISTRITO 3,6,Palacio del Deporte Luis Lastra,1,Piscina,No,No,No,Cerámica,Ladrillo,Tinglado,Si
+DISTRITO 3,7,Palacio del Deporte Luis Lastra,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 3,8,Palacio del Deporte Luis Lastra,1,Frontón,Si,Si,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 3,9,Palacio del Deporte Luis Lastra,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 3,10,Complejo San Luis,1,Fútbol de salón,Si,No,No,Cemento,Ladrillo,Sin techo,No
+DISTRITO 3,11,Jinchupallita,1,Fútbol de salón,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 3,12,Complejo San Luis,1,Fútbol,Si,No,No,Césped sintético,Malla,Sin techo,Si
+DISTRITO 3,13,Complejo Deportivo Sopocachi Bajo,1,Fútbol,Si,No,No,Césped sintético,Malla,Sin techo,Si
+DISTRITO 3,14,Jinchupalla,1,Fútbol,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 4,1,Alto Inca Llojeta,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 4,2,Calamarca,1,Cancha múltiple,No,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 4,3,Complejo Tembladerani,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 4,4,El Rosal,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 4,5,Jukumarini,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 4,,,2,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 4,6,Kilometro 7,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 4,7,Las Lomas Lorituni,1,Cancha múltiple,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 4,8,Las Nieves,1,Cancha múltiple,º,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 4,9,Melchuco Pasankeri B. Norte,1,Cancha múltiple,No,No,No,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 4,10,Pasankeri Sur,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 4,11,Residencial Torres,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 4,12,San Miguel de Alpacoma,1,Cancha múltiple,Si,Si,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 4,13,Víctor Agustín Ugarte,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 4,14,El Vergel 1,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 4,15,El Rosal Central,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 4,16,Melchuco,1,Mini Fútbol,Si,No corresponde,No,Cemento,No tiene,Sin techo,No
+DISTRITO 4,17,Tiwiña 3 Marías,1,Mini Fútbol,Si,No corresponde,No,Tierra,No tiene,Sin techo,No
+DISTRITO 4,18,Abra Pasankeri,1,Fútbol de salón,No,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 4,19,Complejo Tembladerani,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 4,,,2,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 4,20,El Guindal,1,Fútbol de salón,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 4,,,2,Cancha múltiple,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 4,21,Bajo Llojeta Central,1,Fútbol,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 4,22,Bombonerita,1,Fútbol,No,No,No,Tierra,Malla,Sin techo,Si
+DISTRITO 4,23,Inca Alto Llojeta,1,Fútbol,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 5,1,Arco Punku,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 5,2,Chimba - Final Bustamante,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,3,Complejo Lak'a Uta,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 5,4,Faro Murillo,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,5,Final Alcoreza,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,6,Kenani Pata,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,7,San Cristóbal,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,,,2,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,8,16 de Julio,1,Cancha múltiple,No,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,9,Biblioteca 2,1,Mini Fútbol,Si,No corresponde,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,,,2,Fútbol,Si,No,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 5,10,Biblioteca,1,Fútbol de salón,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,11,Conchupata,1,Fútbol de salón,Si,No,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 5,12,Cooperativas,1,Fútbol de salón,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,13,San Juan Alto Tembladerani,1,Fútbol de salón,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 5,14,Niño Kollo,1,Fútbol,No,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 5,15,Axchami,1,Mini Fútbol,Si,No corresponde,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 5,16,Alto Villa Nueva Potosí,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 6,1,Bello Horizonte Km 7,1,Cancha múltiple,Si,No,Si,Cemento,Ladrillo,Calamina,Si
+DISTRITO 7,1,9 de Abril Sagrado Corazón de Jesús,1,Cancha múltiple,Si,No,Si,Cemento,Adobe,Sin techo,Si
+DISTRITO 7,2,Barrio Lindo,1,Cancha múltiple,Si,No,Si,Cemento,Adobe,Sin techo,Si
+DISTRITO 7,3,Colodro Avaroa - Basuritas,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 7,4,Los Andes,1,Cancha múltiple,No,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 7,5,Polifuncional Poke Poke,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 7,6,Uruguay,1,Cancha múltiple,No,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 7,,,2,Fútbol,No,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 7,7,23 de Marzo,1,Mini Fútbol,Si,No corresponde,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 7,8,Chamoco Chico,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 7,9,Chamoco Chico Kala Kalitas,1,Fútbol,Si,No,No,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 8,1,Huallparrimachi,1,Cancha múltiple,Si,Si,Si,Cemento,Piedra,Sin techo,Si
+DISTRITO 8,2,Independiente - Complejo Deportivo Villa Victoria,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 8,3,Mariscal Santa Cruz,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 8,4,Segundo Bascones,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 8,5,Tupiza,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 8,6,1º de Mayo,1,Fútbol,Si,No,Si,Cemento,Ladrillo,Tinglado,Si
+DISTRITO 9,1,1ra. Curva,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,2,Alto Santiago de Munaypata Jacha Apacheta,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 9,3,Alto Villa Victoria,1,Cancha múltiple,Si,Si,No,Cemento,No tiene,Sin techo,No
+DISTRITO 9,4,Chualluma,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,5,Huacataqui,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,6,Parque Central,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,7,Rincón La Portada,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,8,Villani,1,Cancha múltiple,No,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,9,Cusicancha,1,Mini Fútbol,Si,No corresponde,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 9,10,Cancha Sur,1,Fútbol de salón,Si,Si,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 9,11,La Portada Central,1,Fútbol,No,No,Si,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 9,12,Palacio del deporte Munaypata,1,Fútbol,Si,No,No,Césped sintético,No tiene,Sin techo,Si
+,,,2,Fútbol de salón,Si,Si,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 10,1,Alto Ciudadela,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 10,2,Alto Pura Pura,1,Cancha múltiple,Si,No,Si,Cemento,Piedra,Sin techo,No
+DISTRITO 10,3,Ampliación Alto Ciudadela,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 10,4,Avenida Troncal Julio Mantilla,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 10,5,Complejo deportivo 21 de Enero 1,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 10,,,2,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,No
+DISTRITO 10,6,Ferrocaja,1,Fútbol,Si,No,Si,Césped sintético,Malla,Sin techo,Si
+DISTRITO 10,,,2,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 10,7,Ferroviario,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 10,8,Hernando Siles,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 10,9,La Bombonera II- David Garzón,1,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 10,10,San Francisco Quinto Sector,1,Cancha múltiple,No,Si,No,Cemento,Malla,Sin techo,Si
+DISTRITO 10,11,San Martín - Sector Poma,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 10,12,San Sebastián,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 10,13,Sector Samapa,1,Cancha múltiple,Si,Si,Si,Cemento,Ladrillo,Tinglado,Si
+DISTRITO 10,14,Virgen El Carmen,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 10,15,San Lorenzo,1,Mini Fútbol,Si,No corresponde,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 10,16,Alto San Pedro,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 10,17,Fé y Alegría,1,Fútbol de salón,Si,No,Si,Cemento,Adobe,Tinglado,Si
+DISTRITO 10,18,San Martín - Sector Quispe,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 10,19,Trinidad,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 10,20,Kilometro 7,1,Fútbol,Si,Si,Si,Tierra,Malla,Sin techo,Si
+DISTRITO 10,21,Parque Ecológico Recreacional deportivo Pura Pura,1,Fútbol,Si,No,Si,Césped sintético,Malla,Sin techo,Si
+DISTRITO 10,22,Parque Ecológico Recreacional deportivo Pura Pura,1,Fútbol,Si,No,No,Césped sintético,Malla,Sin techo,Si
+DISTRITO 10,23,Parque Ecológico Recreacional deportivo Pura Pura,1,Beach Volley,Si,No,No,Arena,No tiene,Sin techo,No
+DISTRITO 10,24,Parque Ecológico Recreacional deportivo Pura Pura,1,Beach Volley,Si,No,No,Arena,No tiene,Sin techo,No
+DISTRITO 11,1,Plan Autopista,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 11,2,Achachicala Viviendas Said,1,Cancha múltiple,Si,No,No,Cemento,Ladrillo,Tinglado,Si
+DISTRITO 11,3,Juancito Pinto 1 (Parte Baja),1,Cancha múltiple,Si,No,No,Cemento,No tiene,Tinglado,Si
+DISTRITO 11,4,Juancito Pinto 2 Av. R. Gavilán,1,Cancha múltiple,Si,Si,No,Cemento,No tiene,Sin techo,No
+DISTRITO 11,5,Polifuncional Germán Busch,1,Cancha múltiple,Si,Si,Si,Cemento,Cemento,Sin techo,No
+DISTRITO 11,6,Maracaná,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,7,Zarzuela Sector Forno,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 11,8,Ampliación 18 de Mayo,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,9,"Zarzuela, Sector Triangular",1,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,10,Polifuncional Sector Matadero,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,11,Challapampa,1,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,12,Víctor Agustín Ugarte,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 11,13,Humahuaca Calvario,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,14,Final Colón,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 11,15,Las Nieves Anexo Salomé,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,16,Villa Pabón,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 11,17,Polifuncional Achachicala Sector 3,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,18,Final Ramos Gavilán,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 11,19,Luis Espinal,1,Fútbol de salón,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 11,20,Matadero Municipal,1,Fútbol de salón,Si,Si,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 11,21,Humahuaca Villa de La Cruz,1,Fútbol de salón,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 11,22,Agua de La Vida - Futsal (Techo del Mundo),1,Fútbol de salón,Si,No,Si,Cemento,Malla,Tinglado,Si
+DISTRITO 11,23,Complejo deportivo Camiri 2,1,Fútbol de salón,Si,No,No,Cemento,Malla,Tinglado,Si
+DISTRITO 11,24,Cancha Tangani,1,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 11,25,Cancha Alto Las Delicias,1,Fútbol de salón,Si,Si,No,Tierra,Malla,Sin techo,Si
+DISTRITO 11,26,La Merced Fabril,1,Fútbol de salón,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 11,27,Las Nieves Km 8,1,Fútbol,Si,No,Si,Tierra,Malla,Sin techo,Si
+DISTRITO 11,28,Achachicala Mejillones,1,Fútbol,Si,No,No,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 11,29,Litoral - Germán Busch,1,Fútbol,Si,No,Si,Césped sintético,Ladrillo,Sin techo,Si
+DISTRITO 11,30,IV Centenario,1,Fútbol,Si,No,Si,Tierra,Malla,Sin techo,No
+DISTRITO 11,31,Agua de La Vida - Techo del Mundo,1,Fútbol,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 11,32,Polifuncional Kamirpata,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,33,Cristo Rey 1,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,Si
+DISTRITO 11,34,Villa Las Nieves,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 11,35,Frontón Matadero Municipal,1,Frontón,Si,Si,Si,Cemento,Adobe,Sin techo,No
+DISTRITO 11,36,Cristo Rey 2,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 11,37,Las Nieves 2,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 11,38,Hoyada Norte Alto Calvario 2,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 12,1,Santa Rosa Grande,1,Cancha múltiple,Si,No,No,Cemento,Malla,Tinglado,Si
+DISTRITO 12,2,Ferroviario,1,Cancha múltiple,Si,No,Si,Césped sintético,Malla,Sin techo,Si
+DISTRITO 12,3,Mundialito,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 12,4,2da Taca,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 12,5,La Hoyada,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 12,6,Av. Delicias 1,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 12,7,Av. Delicias 2,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 12,8,Av. Delicias 3,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 12,9,Av. Delicias 4,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 12,10,Cupilupaca Norte,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 12,11,Santa Rosa Tiji,1,Cancha múltiple,Si,No,No,Tierra,Malla,Sin techo,No
+DISTRITO 12,12,Alto San Juan Lazareto,1,Cancha múltiple,Si,No,No,Cemento,Malla,Tinglado,Si
+DISTRITO 12,13,Alto Miraflores - Sector Mojón,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Tinglado,Si
+DISTRITO 12,14,Polifuncional Stgo. de Lacaya,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 12,15,Sambo Salvito,1,Fútbol de salón,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 12,16,Juan Lechín,1,Fútbol,Si,No,No,Cemento,Malla,Tinglado,Si
+DISTRITO 12,17,Alto Delicias,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 13,1,Parque La Merced 1,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 13,2,Parque La Merced 2,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 13,3,Polifuncional Chuquiaguillo,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 13,4,Polifuncional Kalajahuira,1,Cancha múltiple,Si,Si,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 13,5,Hogares Fátima,1,Cancha múltiple,Si,No,No,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 13,6,Minasa,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 13,7,Covendo (Campo deportivo Natividad),1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 13,8,Polifuncional Unión San José,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 13,9,Complejo deportivo Camiri 1,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 13,10,Polifuncional Plaza Humberto Arandia,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 13,11,El Rosal,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 13,12,Polifuncional Metropolitana,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 13,13,Polifuncional Rosasani,1,Fútbol de salón,Si,No,No,Cemento,Adobe,Sin techo,Si
+DISTRITO 13,14,Cancha de Fútbol Rosasani,1,Fútbol de salón,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 13,15,Polifuncional Rolando Díaz,1,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 13,16,Polifuncional Huaychani,1,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 13,17,3 de Mayo,1,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 13,18,Cancha de Fútbol Flores Morelli,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,Si
+DISTRITO 13,19,Cancha de Fútbol Chuquiaguillo,1,Fútbol,Si,No,Si,Césped sintético,No tiene,Sin techo,No
+DISTRITO 13,20,Cancha de Fútbol Kochapampa,1,Fútbol,Si,No,No,Tierra,Malla,Sin techo,No
+DISTRITO 14,1,Villa Copacabana,1,Cancha múltiple,Si,Si,No,Tierra,No tiene,Sin techo,No
+DISTRITO 14,2,Valle Hermoso,1,Cancha múltiple,Si,No,Si,Cemento,Ladrillo,Calamina,Si
+DISTRITO 14,3,San Antonio,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 14,4,Viscachani,1,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 14,5,Río Viscachani,1,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 14,6,Final Burgaleta,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 14,7,Armando Escobar Uría,1,Fútbol de salón,Si,Si,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 14,8,Sector Forno,1,Fútbol de salón,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 14,9,24 de Junio,1,Fútbol de salón,Si,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 14,,,2,Minifútbol,Si,No corresponde,No,Parquet,No tiene,Sin techo,No
+DISTRITO 14,10,Villa Copacabana,1,Fútbol,Si,Si,Si,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 14,11,Pacasa,1,Fútbol,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 14,12,Buenas Peras,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 14,13,Pulpituni,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 15,1,Raquetbol San Antonio,1,Raquet,Si,No,Si,Parquet,Vidrio,Con cielo de estuco,Si
+,,,2,Raquet,Si,No,Si,Parquet,Vidrio,Con cielo de estuco,Si
+,,,3,Raquet,Si,No,Si,Parquet,Ladrillo,Con cielo de estuco,No
+,,,4,Raquet,Si,No,Si,Parquet,Ladrillo,Con cielo de estuco,No
+,,,5,Raquet,Si,No,Si,Parquet,Ladrillo,Con cielo de estuco,No
+DISTRITO 15,2,San Antonio,1,Cancha múltiple,Si,No,Si,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 15,3,Plaza Niño Jesús,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 15,4,San Antonio Plato Plazuela del Folklorista,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 15,5,Federico Ávila,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 15,6,Armando Escobar Uría Bajo,1,Fútbol,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 15,7,San Antonio Alto (Bateítas),1,Fútbol,Si,Si,Si,Tierra,No tiene,Sin techo,Si
+DISTRITO 15,8,"San Antonio Parada ""J""",1,Fútbol,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 15,9,Escobar Uría 2,1,Fútbol,Si,No,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 16,1,Sector Guardia A. Pampahasi,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 16,2,Cosmos 85,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 16,3,Los Guindales Tihuanacu,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 16,4,Venus,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 16,5,Villa San Juan,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 16,6,Gimnasio San Juan,1,Gimnasio,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 16,7,Antenas Entel,1,Fútbol de salón,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 16,8,10 de Enero,1,Fútbol de salón,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 16,9,Chicani,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 16,10,Villa Salomé Sector Gráfico,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 16,11,Venus,1,Fútbol,Si,No,Si,Césped,No tiene,Sin techo,Si
+DISTRITO 16,12,Valle de Las Flores,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 17,1,San Isidro Alto,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 17,2,Kupini,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 17,3,Kupini 2,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 17,4,Santo Domingo Litoral,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 17,5,Kupini 2 - 9 de Septiembre,1,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 17,6,Cuarto Centenario,1,Cancha múltiple,Si,No,No,Tierra,Malla,Sin techo,Si
+DISTRITO 17,7,Kupini,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 17,8,Las Retamas,1,Cancha múltiple,Si,No,Si,Tierra,Malla,Sin techo,Si
+DISTRITO 17,9,Eduardo Avaroa,1,Cancha múltiple,Si,No,Si,Cemento,Rejas,Sin techo,Si
+DISTRITO 17,10,Picapiedra,1,Fútbol de salón,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 17,11,Kupini,1,Fútbol,No,Si,No,Tierra,Malla,Sin techo,No
+DISTRITO 17,12,Las Retamas,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 18,1,Aldeas Infantiles SOS,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 18,,,2,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 18,2,Urbanización Libertad,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 18,3,Bolognia,1,Cancha múltiple,Si,No,No,Cemento,Piedra,Sin techo,No
+DISTRITO 18,4,De La Juventud,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 18,5,De Las Banderas,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 18,6,Ingeniero Miguel Tejada Velasco,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 18,,,2,Basquet,Si,Si,Si,Cemento,Malla,Sin techo,No
+DISTRITO 18,7,Jaime Sáenz (Las Bermudas),1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 18,8,Moto Méndez,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 18,9,Parque El Paraíso,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 18,10,Parque Noel Kempff,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 18,11,Peña Azul,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 18,12,Polifuncional Irpavi,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 18,13,20 de Abril,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 18,14,Caliri,1,Fútbol,Si,Si,No,Tierra,No tiene,Sin techo,No
+DISTRITO 18,,,2,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 18,15,Huayllani,1,Fútbol,Si,No,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 18,16,Characharani,1,Fútbol,Si,No,Si,Césped sintético,Malla,Sin techo,No
+DISTRITO 18,17,Achumani Central,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 19,1,Chasquipampa,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 19,2,Complejo deportivo San Miguel,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 19,,,2,Fútbol,Si,Si,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,,,3,Cancha múltiple,Si,Si,Si,Cemento,Ladrillo,Sin techo,No
+DISTRITO 19,3,Kallpani,1,Cancha múltiple,Si,Si,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 19,4,Rosas de Calacalani,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 19,5,Virgen de Copacabana,1,Cancha múltiple,Si,No,No,Tierra,Malla,Sin techo,No
+DISTRITO 19,6,Cokeni,1,Mini Fútbol,Si,No corresponde,Si,Tierra,Malla,Sin techo,Si
+DISTRITO 19,7,Jillusaya,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,8,Los Rosales,1,Mini Fútbol,Si,No corresponde,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,9,Los Rosales Bajo - Petrolero,1,Mini Fútbol,Si,No corresponde,Si,Tierra,Malla,Sin techo,Si
+DISTRITO 19,10,Kesini,1,Cancha múltiple,No,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 19,11,Las Cholas,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,12,Las Cholas,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,13,Las Cholas,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,14,Las Cholas,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,15,Las Cholas,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,16,Chasquipampa,1,Fútbol,Si,No,Si,Tierra,Malla,Sin techo,No
+DISTRITO 19,17,La Trincha,1,Fútbol de salón,Si,No,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 19,18,Nuevo Amanecer,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 19,19,Los Almendros,1,Fútbol,Si,No,Si,Tierra,Malla,Sin techo,No
+DISTRITO 19,20,Las Cholas,1,Beach Volley,No,No,No,Arena,No tiene,Sin techo,Si
+DISTRITO 19,21,Las Cholas,1,Beach Volley,Si,No,No,Arena,No tiene,Sin techo,Si
+DISTRITO 19,22,Las Cholas,1,Beach Volley,Si,No,No,Arena,No tiene,Sin techo,Si
+DISTRITO 19,23,Las Cholas,1,Beach Volley,Si,No,No,Arena,No tiene,Sin techo,Si
+DISTRITO 19,24,Alto La Florida,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,25,La Trincha Casegural 2,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 19,26,Nuevo Amanecer 2,1,Mini Fútbol,Si,No corresponde,No,Tierra,No tiene,Sin techo,No
+DISTRITO 19,27,Las Cholas,1,Fútbol de salón,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 19,28,Las Cholas,1,Fútbol de salón,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 21,1,Adesu,1,Fútbol,Si,No,Si,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 21,2,Adesu,1,Cancha múltiple,No,Si,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 21,3,Bajo Següencoma,1,Beach Volley,Si,No,No,Arena,No tiene,Sin techo,No
+DISTRITO 21,,,2,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 21,4,Barrio Municipal,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 21,5,Bella Vista,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 21,6,Bella Vista Central II,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 21,7,Reyes Carvajal,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 21,8,Complejo José Rolando Jiménez,1,Fútbol,Si,No,Si,Tierra,Ladrillo,Sin techo,Si
+DISTRITO 21,,,2,Cancha múltiple,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 21,9,Conavi,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,No
+DISTRITO 21,10,Huanu Huanuni,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 21,11,Illimani El Rosario,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 21,12,Parque del Ingeniero,1,Mini Fútbol,Si,No corresponde,Si,Césped sintético,No tiene,Sin techo,No
+DISTRITO 21,13,Parque del Ingeniero,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 21,14,Parque del Ingeniero,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 21,15,Parque del Ingeniero,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 21,16,Piscina Obrajes,1,Aeróbicos,Si,No corresponde,No,Cerámica,Ladrillo,Paneles,No
+DISTRITO 21,,,2,Tae Kwon Do,Si,No corresponde,No,Cerámica,Ladrillo,Paneles,No
+DISTRITO 21,,,3,Piscina,Si,No,No,Cerámica,Ladrillo,Tinglado,Si
+DISTRITO 21,,,4,Gimnasio,No,No corresponde,No,Cerámica,Ladrillo,Paneles,No
+DISTRITO 21,17,La Ventilla,1,Mini Fútbol,Si,No corresponde,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 21,18,Bajo Següencoma,1,Fútbol,Si,No,Si,Césped sintético,No tiene,Sin techo,Si
+DISTRITO 21,19,Campo deportivo Urbanización El Carmen,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 21,20,La Rinconada Primera Meseta,1,Fútbol,Si,No,Si,Tierra,No tiene,Sin techo,Si
+DISTRITO 21,21,Río Remedio,1,Fútbol,No,No,No,Tierra,No tiene,Sin techo,Si
+DISTRITO 21,22,Ufao,1,Basquet,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 21,23,S/N,1,Basquet,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 20,1,Bartolina Sisa,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 20,2,Mallasa 2 de Febrero,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 20,3,Aranjuez,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 20,4,Polifuncional Parque Valle del Sol,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,No
+,,,2,Piscina,Si,No,Si,Cemento,No tiene,Sin techo,No
+,,,3,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,No
+,,,4,Beach Volley,Si,Si,No,Arena,No tiene,Sin techo,No
+,,,5,Cancha múltiple,Si,Si,Si,Cemento,No tiene,Sin techo,No
+,,,6,Piscina,Si,No,Si,Cemento,No tiene,Sin techo,No
+DISTRITO 20,5,Amor de Dios,1,Fútbol,Si,No,Si,Tierra,No tiene,Sin techo,Si
+DISTRITO 20,6,Cancha de Fútbol Jupapina,1,Fútbol,No,No,Si,Tierra,Malla,Sin techo,No
+DISTRITO 20,7,Mallasilla,1,Cancha múltiple,Si,No,Si,Cemento,Ladrillo,Sin techo,Si
+DISTRITO 20,,,2,Fútbol,No,Si,No,Tierra,Malla,Sin techo,Si
+DISTRITO 20,8,Circuito de Bicicross,1,Bicicross,No,No corresponde,No,Tierra,No tiene,Sin techo,No
+DISTRITO 22,1,Cancha Cumaravi,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+,,,2,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,Si
+DISTRITO 22,2,Cancha de Chicani,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 22,3,Chinchaya Cheka,1,Cancha múltiple,Si,No,Si,Cemento,No tiene,Sin techo,Si
+DISTRITO 22,4,Multifuncional Hampaturi Chico,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 22,5,Apaña,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 22,6,Wilacota,1,Cancha múltiple,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 22,7,Achachicala Centro,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,Si
+DISTRITO 22,8,Achumani 2da Sección,1,Fútbol,No,No,Si,Tierra,No tiene,Sin techo,No
+DISTRITO 22,9,Cancha de Chicani,1,Fútbol,Si,Si,No,Tierra,No tiene,Sin techo,No
+DISTRITO 22,10,Cancha Rosario - Lorokota,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 22,11,Chinchaya,1,Fútbol,Si,No,No,Tierra,Malla,Sin techo,No
+DISTRITO 22,12,Chinchaya Cheka,1,Fútbol,Si,No,No,Tierra,Malla,Sin techo,Si
+DISTRITO 22,13,Chuquiaguillo II,1,Fútbol,Si,No,Si,Cemento,Malla,Sin techo,No
+DISTRITO 22,14,Huayllara,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 22,15,Multifuncional Apaña,1,Fútbol,No,No,,,No tiene,Sin techo,No
+DISTRITO 22,16,Palcoma,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 22,17,Wilacota 2,1,Fútbol,Si,No,Si,Tierra,Malla,Sin techo,No
+DISTRITO 23,1,Coscapa,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 23,2,Huaylipaya,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 23,3,Cañaviri,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 23,4,Zongo Choro,1,Cancha múltiple,Si,No,No,Cemento,Malla,Sin techo,Si
+DISTRITO 23,5,Zongo Choro,1,Fútbol,Si,No,No,Césped,No tiene,Sin techo,No
+DISTRITO 23,6,Cahua Grande,1,Cancha múltiple,Si,No,No,Tierra,No tiene,Sin techo,No
+DISTRITO 23,7,Llaullini,1,Cancha múltiple,Si,No,No,Cemento,No tiene,Sin techo,No
+DISTRITO 23,8,Huarinilla,1,Cancha múltiple,No,No,No,Césped,No tiene,Sin techo,No
+DISTRITO 23,9,Ajjani,1,Fútbol,Si,No,No,Tierra,No tiene,Sin techo,No
