@@ -1,0 +1,60 @@
+name: ODKN Bundle Validation
+
+on:
+  push:
+    branches: [test-odkn-datos-bolivia-lpz, main]
+  pull_request:
+
+jobs:
+  validate-odkn:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ODKN CLI from PyPI
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Validate all ODKN bundles
+        run: |
+          python3 - <<'EOF'
+          import json, subprocess, sys
+
+          bundles = [
+              "knowledge",
+              "bundles/sit-general-y-anexos",
+              "bundles/sit-grandes-cifras-parte-1",
+              "bundles/sit-grandes-cifras-parte-2",
+          ]
+          failed = False
+          for b in bundles:
+              res = subprocess.run(
+                  ["odkn", "validate", b, "--json"],
+                  capture_output=True,
+                  text=True,
+                  check=False,
+              )
+              issues = json.loads(res.stdout or "[]")
+              print(f"{b}: {len(issues)} issues (exit={res.returncode})")
+              if res.returncode != 0 or issues:
+                  print(res.stdout)
+                  print(res.stderr, file=sys.stderr)
+                  failed = True
+          sys.exit(1 if failed else 0)
+          EOF
+
+      - name: Verify offline deterministic packaging (odkn pack)
+        run: |
+          mkdir -p /tmp/odkn-packs
+          for b in knowledge bundles/sit-general-y-anexos bundles/sit-grandes-cifras-parte-1 bundles/sit-grandes-cifras-parte-2; do
+            name=$(basename "$b")
+            odkn pack "$b" -o "/tmp/odkn-packs/${name}.tar.gz"
+          done
+          ls -lh /tmp/odkn-packs/

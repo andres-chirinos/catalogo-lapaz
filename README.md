@@ -40,18 +40,24 @@ python3 scripts/sync_sit_lapaz.py extract-cuadro 215 --insecure
 
 *(Nota: `--insecure` permite operar cuando el servidor del SIT omite un certificado intermedio en su cadena TLS.)*
 
-## Validación y Empaquetado ODKN
+## Instalación, Validación y Empaquetado ODKN
 
 ```bash
+# Instalar el CLI oficial de ODKN desde PyPI
+pip install odkn
+# o usando requirements.txt
+pip install -r requirements.txt
+
 # Perfilar distribuciones locales en .odkn/drift/
 odkn profile knowledge
 
-# Validar conformancia ODKN v0.4 (debe retornar [])
-odkn validate knowledge --json
-
-# Validar conformancia OKF v0.3 estricta (0 errores, 0 warnings)
-python3 path/to/odkn/skills/okf-generate/scripts/validate.py --strict knowledge
+# Validar conformancia ODKN en todos los bundles (debe retornar [])
+for b in knowledge bundles/sit-general-y-anexos bundles/sit-grandes-cifras-parte-1 bundles/sit-grandes-cifras-parte-2; do
+  odkn validate "$b" --json
+done
 
 # Empaquetar release offline determinístico
 odkn pack knowledge -o catalogo-lapaz-odkn.tar.gz
 ```
+
+La validación automática de los 4 bundles y su empaquetado `odkn pack` se ejecuta en CI mediante [`.github/workflows/odkn-validate.yml`](.github/workflows/odkn-validate.yml).
